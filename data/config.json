@@ -1,0 +1,132 @@
+{
+  "repoName": "awesome-gemini-4-krypton-videos",
+  "name": "Awesome Gemini 4 Krypton Videos",
+  "primaryCtaUrl": "https://beatapi.io/gemini-4-neon-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-gemini-4-krypton-videos",
+  "categories": [
+    {
+      "id": "motion-svg",
+      "en": "SVG, Canvas & Motion Graphics (Baseline)",
+      "zh": "SVG、Canvas 与代码动效（基线）"
+    },
+    {
+      "id": "3d-webgl",
+      "en": "3D, Voxel & WebGL Worlds (Baseline)",
+      "zh": "3D、体素与 WebGL 场景（基线）"
+    },
+    {
+      "id": "games-interactive",
+      "en": "Games, Simulations & Interactive UI (Baseline)",
+      "zh": "小游戏、物理仿真与交互界面（基线）"
+    }
+  ],
+  "en": {
+    "title": "Awesome Gemini 4 Krypton Videos",
+    "tagline": "Curated **Gemini 4 Krypton** (`krypton-a`) creative coding videos, 3D WebGL worlds, SVG animations, and interactive demos — starting with verified **Gemini 4 Neon & Argon** baselines by [BeatAPI](https://beatapi.io).",
+    "statusBadge": "Pre-Release Tracker · Blind-Test Codename `krypton-a` · Gemini 4 Neon / Argon Baselines Ready",
+    "statusNote": "**Transparency note:** Google has shipped Gemini 4 Argon, Hydrogen, Carbon, and Neon (Nov 2026), but has **not** officially announced a public `gemini-4-krypton` SKU yet — `krypton-a` stems from community blind-test traces showing deep 3D/SVG coding & >22k thinking-token runs. Google's final commercial name may differ. All 24 source-linked prompts below are **Gemini 4 Neon / Argon baselines** ready for Day-1 testing.",
+    "ctaLinks": [
+      {
+        "label": "Gemini 4 Neon API on BeatAPI",
+        "url": "https://beatapi.io/gemini-4-neon-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-gemini-4-krypton-videos"
+      },
+      {
+        "label": "Gemini 4 Carbon API",
+        "url": "https://beatapi.io/gemini-4-carbon-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-gemini-4-krypton-videos"
+      },
+      {
+        "label": "Full JSON Catalog",
+        "url": "./data/cases.json"
+      },
+      {
+        "label": "Submit a Krypton Case",
+        "url": "https://github.com/BeatAPI/awesome-gemini-4-krypton-videos/issues/new?template=prompt.yml"
+      }
+    ],
+    "trackerTable": {
+      "heading": "Gemini 4 Lineup & Krypton Watchlist",
+      "headers": [
+        "Model / Codename",
+        "Status (as of 2026-11-30)",
+        "Notes"
+      ],
+      "rows": [
+        [
+          "Gemini 4 Argon / Hydrogen / Carbon / Neon",
+          "Official & Live on BeatAPI",
+          "Full 1M context, native multimodal & high-effort coding"
+        ],
+        [
+          "`krypton-a` (Gemini 4 Krypton)",
+          "Community blind-test leak (unconfirmed)",
+          "Reportedly excels at spatial 3D geometry, complex SVG & long thinking chains"
+        ],
+        [
+          "`TIER_HELIUM` (Gemini 4 Helium)",
+          "Frontend string sighting (unconfirmed)",
+          "Speculated budget/Flash-Lite tier for early 2027"
+        ]
+      ]
+    },
+    "howToUse": [
+      "Open any prompt below and copy the exact instruction shared by the creator on X.",
+      "Run it today on [Gemini 4 Neon](https://beatapi.io/gemini-4-neon-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-gemini-4-krypton-videos) or [Gemini 4 Carbon](https://beatapi.io/gemini-4-carbon-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-gemini-4-krypton-videos) via BeatAPI.",
+      "Save the rendered HTML/Three.js/SVG artifact as a baseline so you can compare it directly when Google launches the next Gemini 4 flagship."
+    ],
+    "credits": "All entries link directly to the original creators' public X posts without redistributing third-party media. Tooling is MIT-licensed; see [LICENSE.md](./LICENSE.md)."
+  },
+  "zh": {
+    "title": "Awesome Gemini 4 Krypton Videos（中文版）",
+    "tagline": "由 [BeatAPI](https://beatapi.io) 维护的 **Gemini 4 Krypton**（盲测代号 `krypton-a`）创意编程视频、3D WebGL、SVG 动效与交互演示追踪库——当前先收录 **Gemini 4 Neon 与 Argon** 核验基线。",
+    "statusBadge": "预发布追踪中 · 盲测代号 `krypton-a` · Gemini 4 Neon / Argon 基线已就绪",
+    "statusNote": "**透明说明：** Google 目前正式发布的 Gemini 4 系列为 Argon、Hydrogen、Carbon 与 Neon（2026 年 11 月刚上线），AI Studio / Vertex AI 尚未公布 `gemini-4-krypton` 正式 SKU；`krypton-a` 来自社区盲测与思考链日志（传闻擅长 3D 几何与复杂 SVG 编码），正式发布时商用名可能存在变化。下方 24 条均为 **Gemini 4 Neon / Argon 真实开源提示词基线**。",
+    "ctaLinks": [
+      {
+        "label": "BeatAPI Gemini 4 Neon API",
+        "url": "https://beatapi.io/zh/gemini-4-neon-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-gemini-4-krypton-videos"
+      },
+      {
+        "label": "BeatAPI Gemini 4 Carbon API",
+        "url": "https://beatapi.io/zh/gemini-4-carbon-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-gemini-4-krypton-videos"
+      },
+      {
+        "label": "JSON 数据源",
+        "url": "./data/cases.json"
+      },
+      {
+        "label": "投稿 Krypton 案例",
+        "url": "https://github.com/BeatAPI/awesome-gemini-4-krypton-videos/issues/new?template=prompt.yml"
+      }
+    ],
+    "trackerTable": {
+      "heading": "Gemini 4 家族与 Krypton 追踪表",
+      "headers": [
+        "型号 / 代号",
+        "当前状态（2026-11-30）",
+        "说明"
+      ],
+      "rows": [
+        [
+          "Gemini 4 Argon / Hydrogen / Carbon / Neon",
+          "官方已上线（BeatAPI 均可调用）",
+          "支持 1M 上下文与高强度创意/工程编码"
+        ],
+        [
+          "`krypton-a`（Gemini 4 Krypton）",
+          "社区盲测泄露（未官宣）",
+          "传闻在空间 3D 几何、SVG 渲染与超长思考链表现突出"
+        ],
+        [
+          "`TIER_HELIUM`（Gemini 4 Helium）",
+          "前端代码字符串线索（未官宣）",
+          "推测为面向 2027 初的轻量低价档"
+        ]
+      ]
+    },
+    "howToUse": [
+      "展开下方任意条目复制创作者在 X 上公开的原始指令。",
+      "现在即可通过 [BeatAPI Gemini 4 Neon](https://beatapi.io/zh/gemini-4-neon-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-gemini-4-krypton-videos) 或 [Carbon API](https://beatapi.io/zh/gemini-4-carbon-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-gemini-4-krypton-videos) 跑出基线 HTML / Three.js / SVG 作品。",
+      "Google 官宣新一代 Gemini 4 旗舰当天，我们将第一时间补齐实测对比案例。"
+    ],
+    "credits": "所有条目均直链原作者公开 X 帖子，不擅自二次托管第三方媒体。脚本代码采用 MIT 协议，详见 [LICENSE.md](./LICENSE.md)。"
+  }
+}

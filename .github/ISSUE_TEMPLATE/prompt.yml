@@ -1,0 +1,43 @@
+name: Submit a Gemini 4 Krypton Prompt / Case
+description: Share a verified prompt, demo, or before/after comparison for Gemini 4 Krypton.
+title: "[Case]: "
+labels: ["community-submission"]
+body:
+  - type: input
+    id: title
+    attributes:
+      label: Case title
+      placeholder: Short descriptive title of the output
+    validations:
+      required: true
+  - type: dropdown
+    id: model_version
+    attributes:
+      label: Model version used
+      options:
+        - "Gemini 4 Krypton (new release / stealth)"
+        - "Previous generation baseline"
+        - "Side-by-side comparison"
+    validations:
+      required: true
+  - type: input
+    id: source_url
+    attributes:
+      label: Primary source URL (X / YouTube / GitHub / official post)
+      placeholder: https://x.com/...
+    validations:
+      required: true
+  - type: textarea
+    id: prompt
+    attributes:
+      label: Exact prompt or creative coding instruction
+      placeholder: Paste the exact prompt shared by the creator (or note if prompt is unavailable)
+    validations:
+      required: true
+  - type: input
+    id: creator
+    attributes:
+      label: Creator handle or name
+      placeholder: "@creator"
+    validations:
+      required: true

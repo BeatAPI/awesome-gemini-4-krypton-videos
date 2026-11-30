@@ -1,0 +1,8 @@
+{
+  "name": "awesome-gemini-4-krypton-videos",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node scripts/build.mjs"
+  }
+}
