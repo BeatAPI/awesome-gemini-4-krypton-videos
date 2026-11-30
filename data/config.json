@@ -128,5 +128,6 @@
       "Google 官宣新一代 Gemini 4 旗舰当天，我们将第一时间补齐实测对比案例。"
     ],
     "credits": "全部预览图均自托管在本仓库内并保留原作者署名，不含任何第三方链接。详见 [LICENSE.md](./LICENSE.md)。"
-  }
+  },
+  "heroMediaUrl": "https://media.beatapi.io/showcase/awesome-gemini-4-krypton-videos/readme-hero.webp"
 }
