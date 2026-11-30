@@ -8,10 +8,10 @@
 
 由 [BeatAPI](https://beatapi.io) 维护的 **Gemini 4 Krypton**（盲测代号 `krypton-a`）创意编程视频、3D WebGL、SVG 动效与交互演示追踪库——当前先收录 **Gemini 4 Neon 与 Argon** 核验基线。
 
-**[BeatAPI Gemini 4 Neon API](https://beatapi.io/zh/gemini-4-neon-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-gemini-4-krypton-videos)** · **[BeatAPI Gemini 4 Carbon API](https://beatapi.io/zh/gemini-4-carbon-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-gemini-4-krypton-videos)** · **[JSON 数据源](./data/cases.json)** · **[投稿 Krypton 案例](https://github.com/BeatAPI/awesome-gemini-4-krypton-videos/issues/new?template=prompt.yml)**
+**54 条自托管精选案例** · **[BeatAPI Gemini 4 Neon API](https://beatapi.io/zh/gemini-4-neon-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-gemini-4-krypton-videos)** · **[BeatAPI Gemini 4 Carbon API](https://beatapi.io/zh/gemini-4-carbon-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-gemini-4-krypton-videos)** · **[JSON 数据源](./data/cases.json)** · **[投稿 Krypton 案例](https://github.com/BeatAPI/awesome-gemini-4-krypton-videos/issues/new?template=prompt.yml)**
 
 > **预发布追踪中 · 盲测代号 `krypton-a` · Gemini 4 Neon / Argon 基线已就绪**
-> **透明说明：** Google 目前正式发布的 Gemini 4 系列为 Argon、Hydrogen、Carbon 与 Neon（2026 年 11 月刚上线），AI Studio / Vertex AI 尚未公布 `gemini-4-krypton` 正式 SKU；`krypton-a` 来自社区盲测与思考链日志（传闻擅长 3D 几何与复杂 SVG 编码），正式发布时商用名可能存在变化。下方 24 条均为 **Gemini 4 Neon / Argon 真实开源提示词基线**。
+> **透明说明：** Google 目前正式发布的 Gemini 4 系列为 Argon、Hydrogen、Carbon 与 Neon，`krypton-a` 来自社区盲测轨迹。下方全部可视化卡片均已由 BeatAPI 下载并自托管在本仓库内（无外部链接），并如实标注为 **Gemini 4 Neon / Argon 基线**。
 
 ## Gemini 4 家族与 Krypton 追踪表
 
@@ -23,508 +23,285 @@
 
 ## 目录
 
-- [SVG、Canvas 与代码动效（基线）](#svg-canvas) (8)
-- [3D、体素与 WebGL 场景（基线）](#3d-webgl) (8)
-- [小游戏、物理仿真与交互界面（基线）](#) (8)
+- [SVG、Canvas 与代码动效（基线）](#svg-canvas) (14)
+- [3D、体素与 WebGL 场景（基线）](#3d-webgl) (27)
+- [小游戏、物理仿真与交互界面（基线）](#) (13)
+- [查看全部提示词索引表](./prompts/README.md) (54)
 - [如何使用提示词](#)
 - [BeatAPI 预占位与常青开源矩阵](#beatapi)
 - [版权与署名说明](#)
 
 ## SVG、Canvas 与代码动效（基线）
 
-### 1. [鹈鹕SVG矢量图](./prompts/g4neon-2122954421050933355.md)
-
-<details>
-<summary><strong>查看提示词</strong> — Is this Gemini 4 Neon ? Prompt: Make a pelican SVG</summary>
-
-~~~~text
-Is this Gemini 4 Neon ?
-Prompt: Make a pelican SVG
-~~~~
-
-</details>
-
-**模型基线:** Gemini 4 Neon Baseline · gemini-4-neon · motion-svg · **来源:** [@Inmerson](https://x.com/Inmerson/status/2122954421050933355) · [详情页](./prompts/g4neon-2122954421050933355.md)
-
----
-
-### 2. [闹鬼吸血鬼大教堂模型对比](./prompts/g4neon-2123205954649100424.md)
-
-<details>
-<summary><strong>查看提示词</strong> — Gemini 4 Neon vs GPT-6.2 Sol, same prompt: &quot;Build a huge haunted vampire cathedral&quot; Neon $2.67, Sol $1.69. Honestly can't pick a winner, which one wo…</summary>
-
-~~~~text
-Gemini 4 Neon vs GPT-6.2 Sol, same prompt: "Build a huge haunted vampire cathedral"
-
-Neon $2.67, Sol $1.69. Honestly can't pick a winner, which one would you take?
-~~~~
-
-</details>
-
-**模型基线:** Gemini 4 Neon Baseline · gemini-4-neon · motion-svg · **来源:** [@jan_volad](https://x.com/jan_volad/status/2123205954649100424) · [详情页](./prompts/g4neon-2123205954649100424.md)
-
----
-
-### 3. [Gemini 4 neon 的15秒宣传片](./prompts/g4neon-2123246994496077998.md)
-
-<details>
-<summary><strong>查看提示词</strong> — 你敢信？我看到了小团队的春天！ 让Gemini 4 neon 给 Gemini 4 neon写一个15秒的宣传片 自己写提示词，自己写视频，单页HTML，全程无介入。。。 这个效果你觉得如何？ 提示词在评论区</summary>
-
-~~~~text
-你敢信？我看到了小团队的春天！
-
-让Gemini 4 neon 给 Gemini 4 neon写一个15秒的宣传片
-自己写提示词，自己写视频，单页HTML，全程无介入。。。
-
-这个效果你觉得如何？
-
-提示词在评论区
-~~~~
-
-</details>
-
-**模型基线:** Gemini 4 Neon Baseline · gemini-4-neon · motion-svg · **来源:** [@cfenghub](https://x.com/cfenghub/status/2123246994496077998) · [详情页](./prompts/g4neon-2123246994496077998.md)
-
----
-
-### 4. [介绍 Gemini 4 Neon 的动态设计宣传片](./prompts/g4neon-2123291668875235452.md)
-
-<details>
-<summary><strong>查看提示词</strong> — Gemini 4 Neon created this using this prompt which was a variation of another that I've seen on X previously. Using only code create a dynamic motion…</summary>
-
-~~~~text
-Gemini 4 Neon created this using this prompt which was a variation of another that I've seen on X previously.
-
-Using only code create a dynamic motion graphics video introducing Gemini 4 Neon to the world. This video should show what an incredible motion designer you are, like it's your showreel for a resume. Go all out. No external assets.
-~~~~
-
-</details>
-
-**模型基线:** Gemini 4 Neon Baseline · gemini-4-neon · motion-svg · **来源:** [@atomtanstudio](https://x.com/atomtanstudio/status/2123291668875235452) · [详情页](./prompts/g4neon-2123291668875235452.md)
-
----
-
-### 5. [展示视觉动效表达力的动态图形短片](./prompts/g4neon-2123367292042203600.md)
-
-<details>
-<summary><strong>查看提示词</strong> — 谷歌疯了，发模型的速度快的惊人。 一度怀疑这发布的是大模型吗？发布大模型的节奏是这样的？ 总体体验下来，neno 很不错，速度快，不像 carbon 那么龟速，干活质量也可以，达到了综合平衡，主要还有就是量足，感觉怎么用都用不完。推荐。 下面这个视频也是 neno 一键出的，也把提示词给到大家，后…</summary>
-
-~~~~text
-谷歌疯了，发模型的速度快的惊人。
-
-一度怀疑这发布的是大模型吗？发布大模型的节奏是这样的？  
-
-总体体验下来，neno 很不错，速度快，不像 carbon 那么龟速，干活质量也可以，达到了综合平衡，主要还有就是量足，感觉怎么用都用不完。推荐。  
-
-下面这个视频也是 neno 一键出的，也把提示词给到大家，后面新模型出来了，想看这个模型的视频能力怎么样，直接可以用这句提示词测试。  
-
-提示词：请从零创作并导出一部约 20 秒的 16:9（1920×1080，60fps）Motion Graphics 概念短片，主题围绕你作为「Gemini 4  Neon」的视觉与动效表达力，具体创意、分镜和音乐编排由你自主导演。
-~~~~
-
-</details>
-
-**模型基线:** Gemini 4 Neon Baseline · gemini-4-neon · motion-svg · **来源:** [@walter201230pro](https://x.com/walter201230pro/status/2123367292042203600) · [详情页](./prompts/g4neon-2123367292042203600.md)
-
----
-
-### 6. [开源项目的动态发布视频](./prompts/g4neon-2123745410405831123.md)
-
-<details>
-<summary><strong>查看提示词</strong> — ok, Gemini 4 Neon is unreal at making videos. Threw it at my open-source project, jev-browser-skill. The motion, the pacing, the transitions all land…</summary>
-
-~~~~text
-ok, Gemini 4 Neon is unreal at making videos.
-
-Threw it at my open-source project, jev-browser-skill. The motion, the pacing, the transitions all landed on the first try. It even picked a soundtrack that fits.
-
-The prompt:
-"Make a dynamic 20-second motion graphics launch video for my open-source project jev-browser-skill ('Give a site. Write a goal. Jev clicks.'), like it's the hero video on its GitHub README. Go all out."
-~~~~
-
-</details>
-
-**模型基线:** Gemini 4 Neon Baseline · gemini-4-neon · motion-svg · **来源:** [@hqmank](https://x.com/hqmank/status/2123745410405831123) · [详情页](./prompts/g4neon-2123745410405831123.md)
-
----
-
-### 7. [街头风动漫角色的动态图形预告片](./prompts/g4neon-2123868990720410043.md)
-
-<details>
-<summary><strong>查看提示词</strong> — Motion designers, bookmark this before a client hits you with “tiny budget, need it yesterday” lol. Gemini 4 Neon prompt is a lifesaver. Prompt: 1️⃣C…</summary>
-
-~~~~text
-Motion designers, bookmark this before a client hits you with “tiny budget, need it yesterday” lol. Gemini 4 Neon prompt is a lifesaver.
-
-Prompt:
-1️⃣Create an explosive, motion-graphics-driven character reveal trailer in 16:9, exactly 13 distinct cuts, 24fps. AO is a cool, composed anime streetwear girl with a chin-length vivid blue bob with messy bangs, sharp ice-blue eyes, a light-blue knit beanie, an oversized white zip-up hooded windbreaker with blue drawstrings and a blue utility pocket on the left sleeve, a white crop top, light-blue drawstring shorts with a small barcode tag, and chunky white-and-blue platform sneakers. Preserve her exact face, proportions, hairstyle, outfit, materials, accessories and colors throughout; never redesign her. This film is 80% bold graphic design in motion and 20% character action: giant kinetic typography, hard-edged shapes, split-screens, flat color fields, barcode strips, UI ticks, halftone, speed lines and shutter flashes. Palette: ice blue, cobalt, white, silver-grey, black. Style: premium AAA motion-graphics title sequence x streetwear campaign film. Every graphic element moves fast and snaps hard on the beat.
-
-2️⃣ CUT 01 | 0.00-1.00s - Pure graphics: a massive cobalt circle slams onto a white field, two black bars wipe across, tiny UI ticks and a barcode strip flicker; the letters A and O punch in one after another with heavy impact shake. CUT 02 | 1.00-2.00s - The O becomes a porthole: extreme close-up of her ice-blue eye inside it, glancing up; RGB split flash, then the circle shatters into shards of flat color. CUT 03 | 2.00-3.10s - Black frame with an enormous white AO; she sprints in from frame left and power-slides across the baseline of the typography, speed lines and ice-blue streaks trailing, shards of the letters kicked up like sparks. Whip-pan out. CUT 04 | 3.10-4.00s - Split-screen triptych of flat cobalt/white/ice-blue panels; in each panel her silhouette performs a different move in stroboscopic freeze: takeoff, tuck, landing. Huge vertical text FULL SPEED scrolls behind the panels. CUT 05 | 4.00-5.10s - She leaps through a giant rotating ring of typography reading NO BRAKES NO LIMITS; camera tracks her mid-air spin in slow motion as the letters scatter, then snap-zoom on her confident face. CUT 06 | 5.10-6.00s - Hard cut: white editorial card, huge black JUMP with a cobalt slash; she vaults over the word itself, palm planted on the J, legs whipping across frame; the word compresses like a spring under her hand and rebounds.
-
-Start there if you’re looking for motion refs 👇
-https://github.com/cheercheung/awesome-gemini-4-neon-use-cases
-~~~~
-
-</details>
-
-**模型基线:** Gemini 4 Neon Baseline · gemini-4-neon · motion-svg · **来源:** [@learnwithcheer](https://x.com/learnwithcheer/status/2123868990720410043) · [详情页](./prompts/g4neon-2123868990720410043.md)
-
----
-
-### 8. [带有动画和微交互的网页落地页](./prompts/g4neon-2124558621782495548.md)
-
-<details>
-<summary><strong>查看提示词</strong> — Probé Gemini 4 Neon con Antigravity CLI usando la suscripción de Google AI Pro que ya pago. Le pedí esto: &quot;armame una landing de prueba simple html y…</summary>
-
-~~~~text
-Probé Gemini 4 Neon con Antigravity CLI usando la suscripción de Google AI Pro que ya pago.
-
-Le pedí esto:
-
-"armame una landing de prueba simple html y css con animaciones y microinteracciones para entender todas las capacidades de tu modelo, elegi el tema que mas quieras sorprendeme"
-~~~~
-
-</details>
-
-**模型基线:** Gemini 4 Neon Baseline · gemini-4-neon · motion-svg · **来源:** [@niachito](https://x.com/niachito/status/2124558621782495548) · [详情页](./prompts/g4neon-2124558621782495548.md)
-
----
-
+<table>
+<tr>
+<td width="33%" valign="top">
+<a href="./prompts/g4-2123246994496077998.md"><img src="./assets/previews/g4-2123246994496077998.webp" alt="Gemini 4 neon 的15秒宣传片" width="100%"></a><br><a href="./prompts/g4-2123246994496077998.md"><strong>Gemini 4 neon 的15秒宣传片</strong></a><br>
+@cfenghub · <a href="./prompts/g4-2123246994496077998.md">完整提示词</a><br><sub>Gemini 4 Neon Baseline · neon · motion-svg</sub>
+</td>
+<td width="33%" valign="top">
+<a href="./prompts/g4-2123745410405831123.md"><img src="./assets/previews/g4-2123745410405831123.webp" alt="开源项目的动态发布视频" width="100%"></a><br><a href="./prompts/g4-2123745410405831123.md"><strong>开源项目的动态发布视频</strong></a><br>
+@hqmank · <a href="./prompts/g4-2123745410405831123.md">完整提示词</a><br><sub>Gemini 4 Neon Baseline · neon · motion-svg</sub>
+</td>
+<td width="33%" valign="top">
+<a href="./prompts/g4-2124892615946678458.md"><img src="./assets/previews/g4-2124892615946678458.webp" alt="关于黄仁勋回归的短片" width="100%"></a><br><a href="./prompts/g4-2124892615946678458.md"><strong>关于黄仁勋回归的短片</strong></a><br>
+@vipinxtwt · <a href="./prompts/g4-2124892615946678458.md">完整提示词</a><br><sub>Gemini 4 Neon Baseline · neon · motion-svg</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="./prompts/g4-2125602472022393242.md"><img src="./assets/previews/g4-2125602472022393242.webp" alt="单个光点演化为视觉宇宙的动态影像" width="100%"></a><br><a href="./prompts/g4-2125602472022393242.md"><strong>单个光点演化为视觉宇宙的动态影像</strong></a><br>
+@ediz_mercan · <a href="./prompts/g4-2125602472022393242.md">完整提示词</a><br><sub>Gemini 4 Neon Baseline · neon · motion-svg</sub>
+</td>
+<td width="33%" valign="top">
+<a href="./prompts/g4-2125537542368039245.md"><img src="./assets/previews/g4-2125537542368039245.webp" alt="定格动画风毛线海盗大战毛毡巨怪" width="100%"></a><br><a href="./prompts/g4-2125537542368039245.md"><strong>定格动画风毛线海盗大战毛毡巨怪</strong></a><br>
+@Dav338876 · <a href="./prompts/g4-2125537542368039245.md">完整提示词</a><br><sub>Gemini 4 Neon Baseline · neon · motion-svg</sub>
+</td>
+<td width="33%" valign="top">
+<a href="./prompts/g4-2125277048528879634.md"><img src="./assets/previews/g4-2125277048528879634.webp" alt="三款不同模型的动态设计效果对比" width="100%"></a><br><a href="./prompts/g4-2125277048528879634.md"><strong>三款不同模型的动态设计效果对比</strong></a><br>
+@hsprafrique · <a href="./prompts/g4-2125277048528879634.md">完整提示词</a><br><sub>Gemini 4 Neon Baseline · neon · motion-svg</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="./prompts/g4-2126251647969960307.md"><img src="./assets/previews/g4-2126251647969960307.webp" alt="两款AI模型的动态设计作品集对比" width="100%"></a><br><a href="./prompts/g4-2126251647969960307.md"><strong>两款AI模型的动态设计作品集对比</strong></a><br>
+@sunset_evm · <a href="./prompts/g4-2126251647969960307.md">完整提示词</a><br><sub>Gemini 4 Neon Baseline · neon · motion-svg</sub>
+</td>
+<td width="33%" valign="top">
+<a href="./prompts/g4-2125980828572234161.md"><img src="./assets/previews/g4-2125980828572234161.webp" alt="Grok与Gemini Neon的多智能体工作流" width="100%"></a><br><a href="./prompts/g4-2125980828572234161.md"><strong>Grok与Gemini Neon的多智能体工作流</strong></a><br>
+@scryxnda · <a href="./prompts/g4-2125980828572234161.md">完整提示词</a><br><sub>Gemini 4 Neon Baseline · neon · motion-svg</sub>
+</td>
+<td width="33%" valign="top">
+<a href="./prompts/g4-2126033985226805250.md"><img src="./assets/previews/g4-2126033985226805250.webp" alt="雪天卧室怀旧场景模型对比" width="100%"></a><br><a href="./prompts/g4-2126033985226805250.md"><strong>雪天卧室怀旧场景模型对比</strong></a><br>
+@0xOrionVega · <a href="./prompts/g4-2126033985226805250.md">完整提示词</a><br><sub>Gemini 4 Neon Baseline · neon · motion-svg</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="./prompts/g4-2126591745131786427.md"><img src="./assets/previews/g4-2126591745131786427.webp" alt="不同模型制作相机镜头电影短片的对比" width="100%"></a><br><a href="./prompts/g4-2126591745131786427.md"><strong>不同模型制作相机镜头电影短片的对比</strong></a><br>
+@karankendre · <a href="./prompts/g4-2126591745131786427.md">完整提示词</a><br><sub>Gemini 4 Neon Baseline · neon · motion-svg</sub>
+</td>
+<td width="33%" valign="top">
+<a href="./prompts/g4-2126374228475723924.md"><img src="./assets/previews/g4-2126374228475723924.webp" alt="Blender 中潜水头盔建模效果对比" width="100%"></a><br><a href="./prompts/g4-2126374228475723924.md"><strong>Blender 中潜水头盔建模效果对比</strong></a><br>
+@0xRhinoX · <a href="./prompts/g4-2126374228475723924.md">完整提示词</a><br><sub>Gemini 4 Neon Baseline · neon · motion-svg</sub>
+</td>
+<td width="33%" valign="top">
+<a href="./prompts/g4-2110045963951956250.md"><img src="./assets/previews/g4-2110045963951956250.webp" alt="Fourier Epicycles — Mona Lisa" width="100%"></a><br><a href="./prompts/g4-2110045963951956250.md"><strong>Fourier Epicycles — Mona Lisa</strong></a><br>
+@fofrAI · <a href="./prompts/g4-2110045963951956250.md">完整提示词</a><br><sub>Gemini 4 Argon Baseline · argon · motion-svg</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="./prompts/g4-2110042135127109754.md"><img src="./assets/previews/g4-2110042135127109754.webp" alt="JavaScript Art of Argon" width="100%"></a><br><a href="./prompts/g4-2110042135127109754.md"><strong>JavaScript Art of Argon</strong></a><br>
+@HarshithLucky3 · <a href="./prompts/g4-2110042135127109754.md">完整提示词</a><br><sub>Gemini 4 Argon Baseline · argon · motion-svg</sub>
+</td>
+<td width="33%" valign="top">
+<a href="./prompts/g4-2110048380412199047.md"><img src="./assets/previews/g4-2110048380412199047.webp" alt="SVG Pelican Cycling — Devin Test" width="100%"></a><br><a href="./prompts/g4-2110048380412199047.md"><strong>SVG Pelican Cycling — Devin Test</strong></a><br>
+@LiuweijiaVip · <a href="./prompts/g4-2110048380412199047.md">完整提示词</a><br><sub>Gemini 4 Argon Baseline · argon · motion-svg</sub>
+</td>
+<td width="33%" valign="top"></td>
+</tr>
+</table>
 
 ## 3D、体素与 WebGL 场景（基线）
 
-### 1. [Three.js 中骑自行车的鹈鹕](./prompts/g4neon-2123160089854898346.md)
-
-<details>
-<summary><strong>查看提示词</strong> — Gemini 4 Neon: &quot;Pelican riding a bicycle&quot; in Three.js.</summary>
-
-~~~~text
-Gemini 4 Neon: "Pelican riding a bicycle" in Three.js.
-~~~~
-
-</details>
-
-**模型基线:** Gemini 4 Neon Baseline · gemini-4-neon · 3d-webgl · **来源:** [@StatsWire](https://x.com/StatsWire/status/2123160089854898346) · [详情页](./prompts/g4neon-2123160089854898346.md)
-
----
-
-### 2. [Three.js与GLSL生成的场景](./prompts/g4neon-2123162154132242885.md)
-
-<details>
-<summary><strong>查看提示词</strong> — Gemini 4 Neon 实测 Three.js + GLSL 代码直出 耗时 2分40秒 提示词在评论区</summary>
-
-~~~~text
-Gemini 4 Neon 实测
-
-Three.js + GLSL 代码直出 耗时 2分40秒
-
-提示词在评论区
-~~~~
-
-</details>
-
-**模型基线:** Gemini 4 Neon Baseline · gemini-4-neon · 3d-webgl · **来源:** [@cfenghub](https://x.com/cfenghub/status/2123162154132242885) · [详情页](./prompts/g4neon-2123162154132242885.md)
-
----
-
-### 3. [Three.js地球可视化模型对比](./prompts/g4neon-2123183353436475636.md)
-
-<details>
-<summary><strong>查看提示词</strong> — Gemini 4 Neon vs. Gemini 4 Carbon. One prompt. One HTML file. Pure Three.js. Genuinely looks like Google Earth until you remember an LLM just one sho…</summary>
-
-~~~~text
-Gemini 4 Neon vs. Gemini 4 Carbon.
-
-One prompt. One HTML file. Pure Three.js.
-
-Genuinely looks like Google Earth until you remember an LLM just one shotted the code.
-
-And the new Artificial Analysis numbers just dropped
-
-Gemini 4 Neon just hit 61 on the Artificial Analysis Intelligence Index (up from Carbon's 60) beating Claude Opus 5.5 (59) and sitting right behind GPT-6.2 Astra (62) and Claude Fable 5.2 (65).
-
-The real story is the cost chart:
-
-Claude Fable 5.2 Max: $26.54
-Claude Opus 5.5 Max: $10.04
-Gemini 4 Neon: $6.44
-GPT 6.2 Astra Max: $4.00
-
-Higher score than Opus 5.5 for 36% less. Over 4x cheaper than Fable. Check out the replies for benchmarks.
-
-Prompt: 
-Create a very realistic high quality earth as seen from the space. camera should auto zoom in to the statue of liberty. Make sure the entire zoom is smooth, the earth, clouds, city and the statue is highly detailed and realistic. single html file. use any libs via cdn.
-
-Are we even going to need game engines in 2 years or is it already over?
-~~~~
-
-</details>
-
-**模型基线:** Gemini 4 Neon Baseline · gemini-4-neon · 3d-webgl · **来源:** [@analogalok](https://x.com/analogalok/status/2123183353436475636) · [详情页](./prompts/g4neon-2123183353436475636.md)
-
----
-
-### 4. [Three.js 制作的鹈鹕骑自行车场景](./prompts/g4neon-2123222507977375770.md)
-
-<details>
-<summary><strong>查看提示词</strong> — 就刚才，订阅了 Google AI Ultra 用 Gemini 4 Neon Extra 先走个鹈鹕骑车 我的鹈鹕，看上去好像有点奇怪！ 提示词： 使用 Three.js 创作一个“一只正在骑自行车的鹈鹕”的3D互动网页场景，直接输出完整可运行的单文件HTML代码。</summary>
-
-~~~~text
-就刚才，订阅了 Google AI Ultra
-
-用 Gemini 4 Neon Extra 先走个鹈鹕骑车
-
-我的鹈鹕，看上去好像有点奇怪！
-
-提示词：
-使用 Three.js 创作一个“一只正在骑自行车的鹈鹕”的3D互动网页场景，直接输出完整可运行的单文件HTML代码。
-~~~~
-
-</details>
-
-**模型基线:** Gemini 4 Neon Baseline · gemini-4-neon · 3d-webgl · **来源:** [@tspy](https://x.com/tspy/status/2123222507977375770) · [详情页](./prompts/g4neon-2123222507977375770.md)
-
----
-
-### 5. [纯代码生成的动态视觉作品集](./prompts/g4neon-2123256843313270910.md)
-
-<details>
-<summary><strong>查看提示词</strong> — Gemini 4 Neon (Extra Effort) &quot;Build a 15s 60FPS motion graphics showreel in one pure code file (HTML/CSS/JS + WebGL/Canvas). Zero external libraries…</summary>
-
-~~~~text
-Gemini 4 Neon (Extra Effort)
-
-"Build a 15s 60FPS motion graphics showreel in one pure code file (HTML/CSS/JS + WebGL/Canvas). Zero external libraries or assets. Go all out with 3D camera transitions, kinetic typography, procedural shaders, physics particles, and beat-synced SFX."
-~~~~
-
-</details>
-
-**模型基线:** Gemini 4 Neon Baseline · gemini-4-neon · 3d-webgl · **来源:** [@IshanJX](https://x.com/IshanJX/status/2123256843313270910) · [详情页](./prompts/g4neon-2123256843313270910.md)
-
----
-
-### 6. [一个基于HTML的着色器渲染游戏](./prompts/g4neon-2125001629850345678.md)
-
-<details>
-<summary><strong>查看提示词</strong> — Shader-rendered game in a 100KB HTML file, playable in the browser. Made with Gemini 4 Neon using @loktar00's prompt. https://kevintngo.github.io/dun…</summary>
-
-~~~~text
-Shader-rendered game in a 100KB HTML file, playable in the browser. Made with Gemini 4 Neon using @loktar00's prompt.
-
-https://kevintngo.github.io/dungeon-game/
-~~~~
-
-</details>
-
-**模型基线:** Gemini 4 Neon Baseline · gemini-4-neon · 3d-webgl · **来源:** [@kevin_t_ngo](https://x.com/kevin_t_ngo/status/2125001629850345678) · [详情页](./prompts/g4neon-2125001629850345678.md)
-
----
-
-### 7. [悬浮深海生态缸模型生成效果对比](./prompts/g4neon-2125132455032316136.md)
-
-<details>
-<summary><strong>查看提示词</strong> — 🔥 兄弟们帮我评评，这局我真选不出来了 👀 手搓一座「悬浮深海生态缸」 ⬆️ GPT-6.2 Astra（37 分 28 秒） 博物馆级克制设计：水下那头座头鲸的吻部结节、喉褶和胸鳍写实得像手雕出来的，四层剖面直接把玻璃缸切成了四个悬浮水匣，左边还配了物种图鉴卡 ⬇️ Gemini 4 Neo…</summary>
-
-~~~~text
-🔥 兄弟们帮我评评，这局我真选不出来了 👀
-
-手搓一座「悬浮深海生态缸」
-
-⬆️ GPT-6.2 Astra（37 分 28 秒）
-博物馆级克制设计：水下那头座头鲸的吻部结节、喉褶和胸鳍写实得像手雕出来的，四层剖面直接把玻璃缸切成了四个悬浮水匣，左边还配了物种图鉴卡
-
-⬇️ Gemini 4 Neon（33 分 38 秒）
-全屏光学氛围直接拉满：波浪弯月水线、丁达尔光柱、铺满沙床的焦散网纹和熔岩热液喷口极通透，第 12 秒声呐波扫过海底还会亮起一圈圈等高线光环
-
-前面几局还能一眼看出谁占上风，这局是真难分伯仲了
-
-已发布到我的测评馆，直接可玩，含提示词，链接放下面了 ⬇️
-#GPT62Astra #Gemini4Neon #Threejs #WebGL #VibeCoding
-~~~~
-
-</details>
-
-**模型基线:** Gemini 4 Neon Baseline · gemini-4-neon · 3d-webgl · **来源:** [@FiniYang](https://x.com/FiniYang/status/2125132455032316136) · [详情页](./prompts/g4neon-2125132455032316136.md)
-
----
-
-### 8. [火山岛爆发模拟代码对比](./prompts/g4neon-2125132741427507214.md)
-
-<details>
-<summary><strong>查看提示词</strong> — GEMINI 4 NEON VS OPUS 5.5 Gave both the same prompt: Render a 3-second, 1080x1920, 30 fps three.js + Remotion video of a dusk volcanic island that ru…</summary>
-
-~~~~text
-GEMINI 4 NEON VS OPUS 5.5
-
-Gave both the same prompt: Render a 3-second, 1080x1920, 30 fps three.js + Remotion video of a dusk volcanic island that rumbles, then erupts with a lava fountain, glowing bombs, lava rivers and a rising ash plume, ending on a soft hold, saved as out/volcano.mp4.
-
-• opus 5.5: 19mins, 1.4m tokens, ~$5.60
-• gemini 4 neon: 31 mins, 1.5m tokens, ~$6.1
-
-This is my first test on neon and contrary to what's out there, sure enough neon is an excellent model in compatible to gpt-6.2 astra but it is no way the same with opus 5.5.
-
-Nevertheless, this is a very excellent upgrade from Google.
-~~~~
-
-</details>
-
-**模型基线:** Gemini 4 Neon Baseline · gemini-4-neon · 3d-webgl · **来源:** [@BreezeOg1](https://x.com/BreezeOg1/status/2125132741427507214) · [详情页](./prompts/g4neon-2125132741427507214.md)
-
----
-
+<table>
+<tr>
+<td width="33%" valign="top">
+<a href="./prompts/g4-2123291668875235452.md"><img src="./assets/previews/g4-2123291668875235452.webp" alt="介绍 Gemini 4 Neon 的动态设计宣传片" width="100%"></a><br><a href="./prompts/g4-2123291668875235452.md"><strong>介绍 Gemini 4 Neon 的动态设计宣传片</strong></a><br>
+@atomtanstudio · <a href="./prompts/g4-2123291668875235452.md">完整提示词</a><br><sub>Gemini 4 Neon Baseline · neon · 3d-webgl</sub>
+</td>
+<td width="33%" valign="top">
+<a href="./prompts/g4-2123256843313270910.md"><img src="./assets/previews/g4-2123256843313270910.webp" alt="纯代码生成的动态视觉作品集" width="100%"></a><br><a href="./prompts/g4-2123256843313270910.md"><strong>纯代码生成的动态视觉作品集</strong></a><br>
+@IshanJX · <a href="./prompts/g4-2123256843313270910.md">完整提示词</a><br><sub>Gemini 4 Neon Baseline · neon · 3d-webgl</sub>
+</td>
+<td width="33%" valign="top">
+<a href="./prompts/g4-2123162154132242885.md"><img src="./assets/previews/g4-2123162154132242885.webp" alt="Three.js与GLSL生成的场景" width="100%"></a><br><a href="./prompts/g4-2123162154132242885.md"><strong>Three.js与GLSL生成的场景</strong></a><br>
+@cfenghub · <a href="./prompts/g4-2123162154132242885.md">完整提示词</a><br><sub>Gemini 4 Neon Baseline · neon · 3d-webgl</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="./prompts/g4-2123222507977375770.md"><img src="./assets/previews/g4-2123222507977375770.webp" alt="Three.js 制作的鹈鹕骑自行车场景" width="100%"></a><br><a href="./prompts/g4-2123222507977375770.md"><strong>Three.js 制作的鹈鹕骑自行车场景</strong></a><br>
+@tspy · <a href="./prompts/g4-2123222507977375770.md">完整提示词</a><br><sub>Gemini 4 Neon Baseline · neon · 3d-webgl</sub>
+</td>
+<td width="33%" valign="top">
+<a href="./prompts/g4-2123183353436475636.md"><img src="./assets/previews/g4-2123183353436475636.webp" alt="Three.js地球可视化模型对比" width="100%"></a><br><a href="./prompts/g4-2123183353436475636.md"><strong>Three.js地球可视化模型对比</strong></a><br>
+@analogalok · <a href="./prompts/g4-2123183353436475636.md">完整提示词</a><br><sub>Gemini 4 Neon Baseline · neon · 3d-webgl</sub>
+</td>
+<td width="33%" valign="top">
+<a href="./prompts/g4-2123160089854898346.md"><img src="./assets/previews/g4-2123160089854898346.webp" alt="Three.js 中骑自行车的鹈鹕" width="100%"></a><br><a href="./prompts/g4-2123160089854898346.md"><strong>Three.js 中骑自行车的鹈鹕</strong></a><br>
+@StatsWire · <a href="./prompts/g4-2123160089854898346.md">完整提示词</a><br><sub>Gemini 4 Neon Baseline · neon · 3d-webgl</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="./prompts/g4-2125001629850345678.md"><img src="./assets/previews/g4-2125001629850345678.webp" alt="一个基于HTML的着色器渲染游戏" width="100%"></a><br><a href="./prompts/g4-2125001629850345678.md"><strong>一个基于HTML的着色器渲染游戏</strong></a><br>
+@kevin_t_ngo · <a href="./prompts/g4-2125001629850345678.md">完整提示词</a><br><sub>Gemini 4 Neon Baseline · neon · 3d-webgl</sub>
+</td>
+<td width="33%" valign="top">
+<a href="./prompts/g4-2125132741427507214.md"><img src="./assets/previews/g4-2125132741427507214.webp" alt="火山岛爆发模拟代码对比" width="100%"></a><br><a href="./prompts/g4-2125132741427507214.md"><strong>火山岛爆发模拟代码对比</strong></a><br>
+@BreezeOg1 · <a href="./prompts/g4-2125132741427507214.md">完整提示词</a><br><sub>Gemini 4 Neon Baseline · neon · 3d-webgl</sub>
+</td>
+<td width="33%" valign="top">
+<a href="./prompts/g4-2125247620667105761.md"><img src="./assets/previews/g4-2125247620667105761.webp" alt="两款模型生成 3D 追逐游戏的对比" width="100%"></a><br><a href="./prompts/g4-2125247620667105761.md"><strong>两款模型生成 3D 追逐游戏的对比</strong></a><br>
+@fekdaoui · <a href="./prompts/g4-2125247620667105761.md">完整提示词</a><br><sub>Gemini 4 Neon Baseline · neon · 3d-webgl</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="./prompts/g4-2125282916871938272.md"><img src="./assets/previews/g4-2125282916871938272.webp" alt="基于房源照片的3D公寓重建" width="100%"></a><br><a href="./prompts/g4-2125282916871938272.md"><strong>基于房源照片的3D公寓重建</strong></a><br>
+@0xMfox · <a href="./prompts/g4-2125282916871938272.md">完整提示词</a><br><sub>Gemini 4 Neon Baseline · neon · 3d-webgl</sub>
+</td>
+<td width="33%" valign="top">
+<a href="./prompts/g4-2125132455032316136.md"><img src="./assets/previews/g4-2125132455032316136.webp" alt="悬浮深海生态缸模型生成效果对比" width="100%"></a><br><a href="./prompts/g4-2125132455032316136.md"><strong>悬浮深海生态缸模型生成效果对比</strong></a><br>
+@FiniYang · <a href="./prompts/g4-2125132455032316136.md">完整提示词</a><br><sub>Gemini 4 Neon Baseline · neon · 3d-webgl</sub>
+</td>
+<td width="33%" valign="top">
+<a href="./prompts/g4-2125774501925556373.md"><img src="./assets/previews/g4-2125774501925556373.webp" alt="带有物理模拟的80年代风格街机机关" width="100%"></a><br><a href="./prompts/g4-2125774501925556373.md"><strong>带有物理模拟的80年代风格街机机关</strong></a><br>
+@lbang_2580 · <a href="./prompts/g4-2125774501925556373.md">完整提示词</a><br><sub>Gemini 4 Neon Baseline · neon · 3d-webgl</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="./prompts/g4-2125680336944402750.md"><img src="./assets/previews/g4-2125680336944402750.webp" alt="包含Boss战的3D动作游戏" width="100%"></a><br><a href="./prompts/g4-2125680336944402750.md"><strong>包含Boss战的3D动作游戏</strong></a><br>
+@defileo · <a href="./prompts/g4-2125680336944402750.md">完整提示词</a><br><sub>Gemini 4 Neon Baseline · neon · 3d-webgl</sub>
+</td>
+<td width="33%" valign="top">
+<a href="./prompts/g4-2125792726692266222.md"><img src="./assets/previews/g4-2125792726692266222.webp" alt="巨型机甲空中对决的电影级片段" width="100%"></a><br><a href="./prompts/g4-2125792726692266222.md"><strong>巨型机甲空中对决的电影级片段</strong></a><br>
+@bozzxyz · <a href="./prompts/g4-2125792726692266222.md">完整提示词</a><br><sub>Gemini 4 Neon Baseline · neon · 3d-webgl</sub>
+</td>
+<td width="33%" valign="top">
+<a href="./prompts/g4-2126005657140641960.md"><img src="./assets/previews/g4-2126005657140641960.webp" alt="浏览器内运行的交互式3D建筑场景" width="100%"></a><br><a href="./prompts/g4-2126005657140641960.md"><strong>浏览器内运行的交互式3D建筑场景</strong></a><br>
+@0xLupenn · <a href="./prompts/g4-2126005657140641960.md">完整提示词</a><br><sub>Gemini 4 Neon Baseline · neon · 3d-webgl</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="./prompts/g4-2126251704807297338.md"><img src="./assets/previews/g4-2126251704807297338.webp" alt="Three.js 交互式磁奇点实验室" width="100%"></a><br><a href="./prompts/g4-2126251704807297338.md"><strong>Three.js 交互式磁奇点实验室</strong></a><br>
+@sonuv_dev · <a href="./prompts/g4-2126251704807297338.md">完整提示词</a><br><sub>Gemini 4 Neon Baseline · neon · 3d-webgl</sub>
+</td>
+<td width="33%" valign="top">
+<a href="./prompts/g4-2126321395160568002.md"><img src="./assets/previews/g4-2126321395160568002.webp" alt="Blender中奥术风格的运河地下城" width="100%"></a><br><a href="./prompts/g4-2126321395160568002.md"><strong>Blender中奥术风格的运河地下城</strong></a><br>
+@Motion_Viz · <a href="./prompts/g4-2126321395160568002.md">完整提示词</a><br><sub>Gemini 4 Neon Baseline · neon · 3d-webgl</sub>
+</td>
+<td width="33%" valign="top">
+<a href="./prompts/g4-2126747785533780311.md"><img src="./assets/previews/g4-2126747785533780311.webp" alt="Three.js中程序化生成的游戏技能法术特效" width="100%"></a><br><a href="./prompts/g4-2126747785533780311.md"><strong>Three.js中程序化生成的游戏技能法术特效</strong></a><br>
+@Vexo200 · <a href="./prompts/g4-2126747785533780311.md">完整提示词</a><br><sub>Gemini 4 Neon Baseline · neon · 3d-webgl</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="./prompts/g4-2126387773015810285.md"><img src="./assets/previews/g4-2126387773015810285.webp" alt="3D瘟疫医生面具模型生成对比" width="100%"></a><br><a href="./prompts/g4-2126387773015810285.md"><strong>3D瘟疫医生面具模型生成对比</strong></a><br>
+@0xOrionVega · <a href="./prompts/g4-2126387773015810285.md">完整提示词</a><br><sub>Gemini 4 Neon Baseline · neon · 3d-webgl</sub>
+</td>
+<td width="33%" valign="top">
+<a href="./prompts/g4-2126772668603277458.md"><img src="./assets/previews/g4-2126772668603277458.webp" alt="3D头盔模型的效果对比" width="100%"></a><br><a href="./prompts/g4-2126772668603277458.md"><strong>3D头盔模型的效果对比</strong></a><br>
+@0xOrionVega · <a href="./prompts/g4-2126772668603277458.md">完整提示词</a><br><sub>Gemini 4 Neon Baseline · neon · 3d-webgl</sub>
+</td>
+<td width="33%" valign="top">
+<a href="./prompts/g4-2126764014004793356.md"><img src="./assets/previews/g4-2126764014004793356.webp" alt="Blender中的复古怀表3D建模对比" width="100%"></a><br><a href="./prompts/g4-2126764014004793356.md"><strong>Blender中的复古怀表3D建模对比</strong></a><br>
+@0xRhinoX · <a href="./prompts/g4-2126764014004793356.md">完整提示词</a><br><sub>Gemini 4 Neon Baseline · neon · 3d-webgl</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="./prompts/g4-2110039909851685300.md"><img src="./assets/previews/g4-2110039909851685300.webp" alt="Millennium Falcon Main Hold in Blender" width="100%"></a><br><a href="./prompts/g4-2110039909851685300.md"><strong>Millennium Falcon Main Hold in Blender</strong></a><br>
+@jackcheng · <a href="./prompts/g4-2110039909851685300.md">完整提示词</a><br><sub>Gemini 4 Argon Baseline · argon · 3d-webgl</sub>
+</td>
+<td width="33%" valign="top">
+<a href="./prompts/g4-2110045402544341180.md"><img src="./assets/previews/g4-2110045402544341180.webp" alt="Voxel Dragon Flying over a Temple" width="100%"></a><br><a href="./prompts/g4-2110045402544341180.md"><strong>Voxel Dragon Flying over a Temple</strong></a><br>
+@HarshithLucky3 · <a href="./prompts/g4-2110045402544341180.md">完整提示词</a><br><sub>Gemini 4 Argon Baseline · argon · 3d-webgl</sub>
+</td>
+<td width="33%" valign="top">
+<a href="./prompts/g4-2110048102321365205.md"><img src="./assets/previews/g4-2110048102321365205.webp" alt="Voxel Mercedes AMG F1 Car" width="100%"></a><br><a href="./prompts/g4-2110048102321365205.md"><strong>Voxel Mercedes AMG F1 Car</strong></a><br>
+@HarshithLucky3 · <a href="./prompts/g4-2110048102321365205.md">完整提示词</a><br><sub>Gemini 4 Argon Baseline · argon · 3d-webgl</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="./prompts/g4-2110049836204687857.md"><img src="./assets/previews/g4-2110049836204687857.webp" alt="3D Animation Principles Loop" width="100%"></a><br><a href="./prompts/g4-2110049836204687857.md"><strong>3D Animation Principles Loop</strong></a><br>
+@fanxing321 · <a href="./prompts/g4-2110049836204687857.md">完整提示词</a><br><sub>Gemini 4 Argon Baseline · argon · 3d-webgl</sub>
+</td>
+<td width="33%" valign="top">
+<a href="./prompts/g4-2110074338846331065.md"><img src="./assets/previews/g4-2110074338846331065.webp" alt="Interface morph at 120 BPM" width="100%"></a><br><a href="./prompts/g4-2110074338846331065.md"><strong>Interface morph at 120 BPM</strong></a><br>
+@Che0dan · <a href="./prompts/g4-2110074338846331065.md">完整提示词</a><br><sub>Gemini 4 Argon Baseline · argon · 3d-webgl</sub>
+</td>
+<td width="33%" valign="top">
+<a href="./prompts/g4-2110074371545223273.md"><img src="./assets/previews/g4-2110074371545223273.webp" alt="Trojan horse chess" width="100%"></a><br><a href="./prompts/g4-2110074371545223273.md"><strong>Trojan horse chess</strong></a><br>
+@njmarko · <a href="./prompts/g4-2110074371545223273.md">完整提示词</a><br><sub>Gemini 4 Argon Baseline · argon · 3d-webgl</sub>
+</td>
+</tr>
+</table>
 
 ## 小游戏、物理仿真与交互界面（基线）
 
-### 1. [阿尔卑斯雪山木屋场景模型对比](./prompts/g4neon-2123220446074253768.md)
-
-<details>
-<summary><strong>查看提示词</strong> — Gemini 4 Neon by @GoogleDeepMind is now available on DesignArena! Gemini 4 Neon is Google DeepMind’s fast new model for coding and science, priced at…</summary>
-
-~~~~text
-Gemini 4 Neon by @GoogleDeepMind is now available on DesignArena!
-
-Gemini 4 Neon is Google DeepMind’s fast new model for coding and science, priced at $3 per million input tokens, $15 per million output tokens, and $0.15 per million cached input tokens.
-
-At launch, Google DeepMind showed Gemini 4 Neon building a Mont Blanc ski simulator. We gave Gemini 4 Neon and Gemini 4 Argon a similar setting, asking both to generate a detailed one-shot scene set in the Alps: a wooden hut on a snowy ridge at sunset, with glowing windows, chimney smoke, and skis leaning by the door. A lift climbs up to the hut, a few pine trees stand in the snow below, and jagged mountains rise in the background.
-
-Gemini 4 Neon’s pine trees look more realistic, while Gemini 4 Argon’s snow sits in layers that fit perfectly around its trees. In the background, Gemini 4 Neon’s mountains are sharp and conical, while Gemini 4 Argon’s have more texture. Gemini 4 Neon also adds light snowfall unprompted.
-
-Congrats to the @GoogleDeepMind team on the launch!
-~~~~
-
-</details>
-
-**模型基线:** Gemini 4 Neon Baseline · gemini-4-neon · games-interactive · **来源:** [@DesignArena](https://x.com/DesignArena/status/2123220446074253768) · [详情页](./prompts/g4neon-2123220446074253768.md)
-
----
-
-### 2. [带有物理模拟的80年代风格街机机关](./prompts/g4neon-2125774501925556373.md)
-
-<details>
-<summary><strong>查看提示词</strong> — Gemini 4 Neon + Antigravity + Lyria 3.5 手搓的 80 年代街机机关。 小球一路闯关点亮「Gemini 4 Neon」灯牌。 物理模拟、电音配乐、TPU 和 1998→2026 彩蛋一步到位。 完整复刻 Prompt 丢评论区了👇</summary>
-
-~~~~text
-Gemini 4 Neon + Antigravity + Lyria 3.5 手搓的 80 年代街机机关。
-
-小球一路闯关点亮「Gemini 4 Neon」灯牌。
-
-物理模拟、电音配乐、TPU 和 1998→2026 彩蛋一步到位。
-
-完整复刻 Prompt 丢评论区了👇
-~~~~
-
-</details>
-
-**模型基线:** Gemini 4 Neon Baseline · gemini-4-neon · games-interactive · **来源:** [@lbang_2580](https://x.com/lbang_2580/status/2125774501925556373) · [详情页](./prompts/g4neon-2125774501925556373.md)
-
----
-
-### 3. [单键滑雪游戏开发多模型对比](./prompts/g4neon-2126036406372082082.md)
-
-<details>
-<summary><strong>查看提示词</strong> — We gave 4 models the same prompt: build a one-button ski game. GPT-6.2 Sol: done in 2:51, $0.72 Gemini 4 Neon: 8:04, $1.09 DeepSeek V4.1 Flash: 2:41,…</summary>
-
-~~~~text
-We gave 4 models the same prompt: build a one-button ski game.
-
-GPT-6.2 Sol: done in 2:51, $0.72
-Gemini 4 Neon: 8:04, $1.09
-DeepSeek V4.1 Flash: 2:41, $0.015
-Claude Opus 5.5: still polishing when we cut it off at 25 min
-
-All 4 games are playable. Which one wins?
-~~~~
-
-</details>
-
-**模型基线:** Gemini 4 Neon Baseline · gemini-4-neon · games-interactive · **来源:** [@qspro_ai](https://x.com/qspro_ai/status/2126036406372082082) · [详情页](./prompts/g4neon-2126036406372082082.md)
-
----
-
-### 4. [在 GTA 6 中生成高帧率游戏画面](./prompts/g4neon-2126290568418406844.md)
-
-<details>
-<summary><strong>查看提示词</strong> — f*ck yes this worked, i hooked Gemini 4 Neon up to GTA 6 and the game went to 240 fps the console renders 30 frames, the agent builds the other 210 b…</summary>
-
-~~~~text
-f*ck yes this worked, i hooked Gemini 4 Neon up to GTA 6 and the game went to 240 fps
-
-the console renders 30 frames, the agent builds the other 210 between them by reading motion vectors out of every frame
-
-3.8 ms per frame, which means it finishes drawing faster than the screen can refresh
-
-water, reflections and draw distance stop collapsing on turns, because the agent holds detail exactly where the camera is looking
-
-all of it from one prompt, not a single line of code, while the Rockstar patch is still two years out
-
-prompt in the comments ↓
-~~~~
-
-</details>
-
-**模型基线:** Gemini 4 Neon Baseline · gemini-4-neon · games-interactive · **来源:** [@noisyb0y1](https://x.com/noisyb0y1/status/2126290568418406844) · [详情页](./prompts/g4neon-2126290568418406844.md)
-
----
-
-### 5. [Animated Personal Website](./prompts/g4argon-2110037859294159072.md)
-
-<details>
-<summary><strong>查看提示词</strong> — Create a clean website about yourself, it should be modern, avoid ai slop and use clean animation</summary>
-
-~~~~text
-Create a clean website about yourself, it should be modern, avoid ai slop and use clean animation
-~~~~
-
-</details>
-
-**模型基线:** Gemini 4 Argon Baseline · gemini-4-argon · games-interactive · **来源:** [@LexnLin](https://x.com/LexnLin/status/2110037859294159072) · [详情页](./prompts/g4argon-2110037859294159072.md)
-
----
-
-### 6. [Windows 98 Retro UI](./prompts/g4argon-2110048324325896220.md)
-
-<details>
-<summary><strong>查看提示词</strong> — make me a windows 98 retro UI</summary>
-
-~~~~text
-make me a windows 98 retro UI
-~~~~
-
-</details>
-
-**模型基线:** Gemini 4 Argon Baseline · gemini-4-argon · games-interactive · **来源:** [@fanxing321](https://x.com/fanxing321/status/2110048324325896220) · [详情页](./prompts/g4argon-2110048324325896220.md)
-
----
-
-### 7. [Personal website](./prompts/g4argon-2110053269162864842.md)
-
-<details>
-<summary><strong>查看提示词</strong> — Create a clean website about yourself, it should be modern, avoid ai slop and use clean animation</summary>
-
-~~~~text
-Create a clean website about yourself, it should be modern, avoid ai slop and use clean animation
-~~~~
-
-</details>
-
-**模型基线:** Gemini 4 Argon Baseline · gemini-4-argon · games-interactive · **来源:** [@fanxing321](https://x.com/fanxing321/status/2110053269162864842) · [详情页](./prompts/g4argon-2110053269162864842.md)
-
----
-
-### 8. [Ant colony](./prompts/g4argon-2110094984837742931.md)
-
-<details>
-<summary><strong>查看提示词</strong> — Let's build an ultradetailed real life ant colony simulation with ability to speed up and control the sandbox env. ultracode ultrathink</summary>
-
-~~~~text
-Let's build an ultradetailed real life ant colony simulation with ability to speed up and control the sandbox env. ultracode ultrathink
-~~~~
-
-</details>
-
-**模型基线:** Gemini 4 Argon Baseline · gemini-4-argon · games-interactive · **来源:** [@staskulesh](https://x.com/staskulesh/status/2110094984837742931) · [详情页](./prompts/g4argon-2110094984837742931.md)
-
----
-
+<table>
+<tr>
+<td width="33%" valign="top">
+<a href="./prompts/g4-2123220446074253768.md"><img src="./assets/previews/g4-2123220446074253768.webp" alt="阿尔卑斯雪山木屋场景模型对比" width="100%"></a><br><a href="./prompts/g4-2123220446074253768.md"><strong>阿尔卑斯雪山木屋场景模型对比</strong></a><br>
+@DesignArena · <a href="./prompts/g4-2123220446074253768.md">完整提示词</a><br><sub>Gemini 4 Neon Baseline · neon · games-interactive</sub>
+</td>
+<td width="33%" valign="top">
+<a href="./prompts/g4-2123205954649100424.md"><img src="./assets/previews/g4-2123205954649100424.webp" alt="闹鬼吸血鬼大教堂模型对比" width="100%"></a><br><a href="./prompts/g4-2123205954649100424.md"><strong>闹鬼吸血鬼大教堂模型对比</strong></a><br>
+@jan_volad · <a href="./prompts/g4-2123205954649100424.md">完整提示词</a><br><sub>Gemini 4 Neon Baseline · neon · games-interactive</sub>
+</td>
+<td width="33%" valign="top">
+<a href="./prompts/g4-2123868990720410043.md"><img src="./assets/previews/g4-2123868990720410043.webp" alt="街头风动漫角色的动态图形预告片" width="100%"></a><br><a href="./prompts/g4-2123868990720410043.md"><strong>街头风动漫角色的动态图形预告片</strong></a><br>
+@learnwithcheer · <a href="./prompts/g4-2123868990720410043.md">完整提示词</a><br><sub>Gemini 4 Neon Baseline · neon · games-interactive</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="./prompts/g4-2124558621782495548.md"><img src="./assets/previews/g4-2124558621782495548.webp" alt="带有动画和微交互的网页落地页" width="100%"></a><br><a href="./prompts/g4-2124558621782495548.md"><strong>带有动画和微交互的网页落地页</strong></a><br>
+@niachito · <a href="./prompts/g4-2124558621782495548.md">完整提示词</a><br><sub>Gemini 4 Neon Baseline · neon · games-interactive</sub>
+</td>
+<td width="33%" valign="top">
+<a href="./prompts/g4-2125206633722601572.md"><img src="./assets/previews/g4-2125206633722601572.webp" alt="多洛米蒂高山野花图文网页设计展示" width="100%"></a><br><a href="./prompts/g4-2125206633722601572.md"><strong>多洛米蒂高山野花图文网页设计展示</strong></a><br>
+@_philschmid · <a href="./prompts/g4-2125206633722601572.md">完整提示词</a><br><sub>Gemini 4 Neon Baseline · neon · games-interactive</sub>
+</td>
+<td width="33%" valign="top">
+<a href="./prompts/g4-2125643669021593735.md"><img src="./assets/previews/g4-2125643669021593735.webp" alt="多智能体自动解决 GitHub 问题的开发工作流" width="100%"></a><br><a href="./prompts/g4-2125643669021593735.md"><strong>多智能体自动解决 GitHub 问题的开发工作流</strong></a><br>
+@0xRafy · <a href="./prompts/g4-2125643669021593735.md">完整提示词</a><br><sub>Gemini 4 Neon Baseline · neon · games-interactive</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="./prompts/g4-2126036406372082082.md"><img src="./assets/previews/g4-2126036406372082082.webp" alt="单键滑雪游戏开发多模型对比" width="100%"></a><br><a href="./prompts/g4-2126036406372082082.md"><strong>单键滑雪游戏开发多模型对比</strong></a><br>
+@qspro_ai · <a href="./prompts/g4-2126036406372082082.md">完整提示词</a><br><sub>Gemini 4 Neon Baseline · neon · games-interactive</sub>
+</td>
+<td width="33%" valign="top">
+<a href="./prompts/g4-2126032096959627757.md"><img src="./assets/previews/g4-2126032096959627757.webp" alt="Gemini 4 Neon 与 Opus 水上飞机场景对比" width="100%"></a><br><a href="./prompts/g4-2126032096959627757.md"><strong>Gemini 4 Neon 与 Opus 水上飞机场景对比</strong></a><br>
+@0xchromium · <a href="./prompts/g4-2126032096959627757.md">完整提示词</a><br><sub>Gemini 4 Neon Baseline · neon · games-interactive</sub>
+</td>
+<td width="33%" valign="top">
+<a href="./prompts/g4-2126290568418406844.md"><img src="./assets/previews/g4-2126290568418406844.webp" alt="在 GTA 6 中生成高帧率游戏画面" width="100%"></a><br><a href="./prompts/g4-2126290568418406844.md"><strong>在 GTA 6 中生成高帧率游戏画面</strong></a><br>
+@noisyb0y1 · <a href="./prompts/g4-2126290568418406844.md">完整提示词</a><br><sub>Gemini 4 Neon Baseline · neon · games-interactive</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="./prompts/g4-2126383071322677400.md"><img src="./assets/previews/g4-2126383071322677400.webp" alt="AI编程智能体合并前检查流程演示" width="100%"></a><br><a href="./prompts/g4-2126383071322677400.md"><strong>AI编程智能体合并前检查流程演示</strong></a><br>
+@HarryTandy · <a href="./prompts/g4-2126383071322677400.md">完整提示词</a><br><sub>Gemini 4 Neon Baseline · neon · games-interactive</sub>
+</td>
+<td width="33%" valign="top">
+<a href="./prompts/g4-2110037859294159072.md"><img src="./assets/previews/g4-2110037859294159072.webp" alt="Animated Personal Website" width="100%"></a><br><a href="./prompts/g4-2110037859294159072.md"><strong>Animated Personal Website</strong></a><br>
+@LexnLin · <a href="./prompts/g4-2110037859294159072.md">完整提示词</a><br><sub>Gemini 4 Argon Baseline · argon · games-interactive</sub>
+</td>
+<td width="33%" valign="top">
+<a href="./prompts/g4-2126781640240480562.md"><img src="./assets/previews/g4-2126781640240480562.webp" alt="使用智能体集群自动构建完整应用程序" width="100%"></a><br><a href="./prompts/g4-2126781640240480562.md"><strong>使用智能体集群自动构建完整应用程序</strong></a><br>
+@defileo · <a href="./prompts/g4-2126781640240480562.md">完整提示词</a><br><sub>Gemini 4 Neon Baseline · neon · games-interactive</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="./prompts/g4-2126744146434269381.md"><img src="./assets/previews/g4-2126744146434269381.webp" alt="用代码渲染的六十帧发布片" width="100%"></a><br><a href="./prompts/g4-2126744146434269381.md"><strong>用代码渲染的六十帧发布片</strong></a><br>
+@shmidtqq · <a href="./prompts/g4-2126744146434269381.md">完整提示词</a><br><sub>Gemini 4 Neon Baseline · neon · games-interactive</sub>
+</td>
+<td width="33%" valign="top"></td>
+<td width="33%" valign="top"></td>
+</tr>
+</table>
 
 ## 如何使用提示词
 
@@ -534,14 +311,14 @@ Let's build an ultradetailed real life ant colony simulation with ability to spe
 
 ## BeatAPI 预占位与常青开源矩阵
 
-- [Awesome Seedance 3.0 Prompts](https://github.com/BeatAPI/awesome-seedance-3-prompts) — Seedance 2.5 baseline → 3.0 video prompt tracker
-- [Awesome Opus 5.6 Videos](https://github.com/BeatAPI/awesome-opus-5-6-videos) — Claude Opus 5.5 / Fable 5.2 creative coding baseline → 5.6
-- [Awesome Nano Banana 3 Prompts](https://github.com/BeatAPI/awesome-nano-banana-3-prompts) — Nano Banana 2.1 / Pro baseline → Nano Banana 3 / Pro 2 (`paper-volcano`)
-- [Awesome Midjourney V9 Prompts](https://github.com/BeatAPI/awesome-midjourney-v9-prompts) — Midjourney V8.2 prompt blueprints → V9 release tracker
-- [Awesome Gemini 4 Krypton Videos](https://github.com/BeatAPI/awesome-gemini-4-krypton-videos) — Gemini 4 Neon / Argon creative coding baseline → Krypton
-- [Awesome 3D Prompts (Evergreen)](https://github.com/BeatAPI/awesome-3d-prompts) — 300+ source-backed 3D prompts for Blender, Three.js & WebGL
+- [Awesome Seedance 3.0 Prompts](https://github.com/BeatAPI/awesome-seedance-3-prompts) — 60 self-hosted Seedance 2.5 baseline → 3.0 video prompts
+- [Awesome Opus 5.6 Videos](https://github.com/BeatAPI/awesome-opus-5-6-videos) — 60 self-hosted Claude Opus 5.5 / Fable 5.2 creative coding videos → 5.6
+- [Awesome Nano Banana 3 Prompts](https://github.com/BeatAPI/awesome-nano-banana-3-prompts) — 60 self-hosted Nano Banana 2.1 / Pro baseline → Nano Banana 3 / Pro 2 (`paper-volcano`)
+- [Awesome Midjourney V9 Prompts](https://github.com/BeatAPI/awesome-midjourney-v9-prompts) — 60 self-hosted Midjourney V8.x visual prompts → V9 release tracker
+- [Awesome Gemini 4 Krypton Videos](https://github.com/BeatAPI/awesome-gemini-4-krypton-videos) — 54+ self-hosted Gemini 4 Neon / Argon creative coding demos → Krypton
+- [Awesome 3D Prompts (Evergreen)](https://github.com/BeatAPI/awesome-3d-prompts) — 300+ self-hosted 3D prompts for Blender, Three.js & WebGL
 - [Awesome MiniMax H3 Prompts](https://github.com/BeatAPI/awesome-minimax-h3-prompts) — 550+ MiniMax H3 video generation prompts
 
 ## 版权与署名说明
 
-所有条目均直链原作者公开 X 帖子，不擅自二次托管第三方媒体。脚本代码采用 MIT 协议，详见 [LICENSE.md](./LICENSE.md)。
+全部预览图均自托管在本仓库内并保留原作者署名，不含任何第三方链接。详见 [LICENSE.md](./LICENSE.md)。

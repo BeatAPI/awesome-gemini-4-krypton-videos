@@ -1,434 +1,920 @@
 [
   {
-    "id": "g4neon-2122954421050933355",
-    "slug": "g4neon-2122954421050933355",
-    "title": "An SVG illustration of a pelican",
-    "titleZh": "鹈鹕SVG矢量图",
-    "categoryId": "motion-svg",
-    "category": "Motion-Graphics",
-    "modelTag": "Gemini 4 Neon Baseline",
-    "tags": [
-      "gemini-4-neon",
-      "motion-svg"
-    ],
-    "author": "@Inmerson",
-    "sourceUrl": "https://x.com/Inmerson/status/2122954421050933355",
-    "thumbnailUrl": "",
-    "videoUrl": "",
-    "prompt": "Is this Gemini 4 Neon ?\nPrompt: Make a pelican SVG"
-  },
-  {
-    "id": "g4neon-2123205954649100424",
-    "slug": "g4neon-2123205954649100424",
-    "title": "Haunted vampire cathedral model comparison",
-    "titleZh": "闹鬼吸血鬼大教堂模型对比",
-    "categoryId": "motion-svg",
-    "category": "Comparison",
-    "modelTag": "Gemini 4 Neon Baseline",
-    "tags": [
-      "gemini-4-neon",
-      "motion-svg"
-    ],
-    "author": "@jan_volad",
-    "sourceUrl": "https://x.com/jan_volad/status/2123205954649100424",
-    "thumbnailUrl": "",
-    "videoUrl": "",
-    "prompt": "Gemini 4 Neon vs GPT-6.2 Sol, same prompt: \"Build a huge haunted vampire cathedral\"\n\nNeon $2.67, Sol $1.69. Honestly can't pick a winner, which one would you take?"
-  },
-  {
-    "id": "g4neon-2123246994496077998",
-    "slug": "g4neon-2123246994496077998",
-    "title": "A 15 second promo video for Gemini 4 neon",
-    "titleZh": "Gemini 4 neon 的15秒宣传片",
-    "categoryId": "motion-svg",
-    "category": "Launch-Film",
-    "modelTag": "Gemini 4 Neon Baseline",
-    "tags": [
-      "gemini-4-neon",
-      "motion-svg"
-    ],
-    "author": "@cfenghub",
-    "sourceUrl": "https://x.com/cfenghub/status/2123246994496077998",
-    "thumbnailUrl": "",
-    "videoUrl": "",
-    "prompt": "你敢信？我看到了小团队的春天！\n\n让Gemini 4 neon 给 Gemini 4 neon写一个15秒的宣传片\n自己写提示词，自己写视频，单页HTML，全程无介入。。。\n\n这个效果你觉得如何？\n\n提示词在评论区"
-  },
-  {
-    "id": "g4neon-2123291668875235452",
-    "slug": "g4neon-2123291668875235452",
+    "id": "g4-2123291668875235452",
+    "slug": "g4-2123291668875235452",
     "title": "Motion graphics showreel introducing Gemini 4 Neon",
     "titleZh": "介绍 Gemini 4 Neon 的动态设计宣传片",
-    "categoryId": "motion-svg",
-    "category": "Launch-Film",
+    "categoryId": "3d-webgl",
+    "category": "3D & WebGL",
     "modelTag": "Gemini 4 Neon Baseline",
     "tags": [
-      "gemini-4-neon",
-      "motion-svg"
+      "neon",
+      "3d-webgl"
     ],
     "author": "@atomtanstudio",
-    "sourceUrl": "https://x.com/atomtanstudio/status/2123291668875235452",
-    "thumbnailUrl": "",
+    "localPreview": "./assets/previews/g4-2123291668875235452.webp",
     "videoUrl": "",
     "prompt": "Gemini 4 Neon created this using this prompt which was a variation of another that I've seen on X previously.\n\nUsing only code create a dynamic motion graphics video introducing Gemini 4 Neon to the world. This video should show what an incredible motion designer you are, like it's your showreel for a resume. Go all out. No external assets."
   },
   {
-    "id": "g4neon-2123367292042203600",
-    "slug": "g4neon-2123367292042203600",
-    "title": "Motion graphics concept short film showcasing visual capabilities",
-    "titleZh": "展示视觉动效表达力的动态图形短片",
+    "id": "g4-2123246994496077998",
+    "slug": "g4-2123246994496077998",
+    "title": "A 15 second promo video for Gemini 4 neon",
+    "titleZh": "Gemini 4 neon 的15秒宣传片",
     "categoryId": "motion-svg",
-    "category": "Motion-Graphics",
+    "category": "SVG & Motion Graphics",
     "modelTag": "Gemini 4 Neon Baseline",
     "tags": [
-      "gemini-4-neon",
+      "neon",
       "motion-svg"
     ],
-    "author": "@walter201230pro",
-    "sourceUrl": "https://x.com/walter201230pro/status/2123367292042203600",
-    "thumbnailUrl": "",
+    "author": "@cfenghub",
+    "localPreview": "./assets/previews/g4-2123246994496077998.webp",
     "videoUrl": "",
-    "prompt": "谷歌疯了，发模型的速度快的惊人。\n\n一度怀疑这发布的是大模型吗？发布大模型的节奏是这样的？  \n\n总体体验下来，neno 很不错，速度快，不像 carbon 那么龟速，干活质量也可以，达到了综合平衡，主要还有就是量足，感觉怎么用都用不完。推荐。  \n\n下面这个视频也是 neno 一键出的，也把提示词给到大家，后面新模型出来了，想看这个模型的视频能力怎么样，直接可以用这句提示词测试。  \n\n提示词：请从零创作并导出一部约 20 秒的 16:9（1920×1080，60fps）Motion Graphics 概念短片，主题围绕你作为「Gemini 4  Neon」的视觉与动效表达力，具体创意、分镜和音乐编排由你自主导演。"
+    "prompt": "你敢信？我看到了小团队的春天！\n\n让Gemini 4 neon 给 Gemini 4 neon写一个15秒的宣传片\n自己写提示词，自己写视频，单页HTML，全程无介入。。。\n\n这个效果你觉得如何？\n\n提示词在评论区"
   },
   {
-    "id": "g4neon-2123745410405831123",
-    "slug": "g4neon-2123745410405831123",
+    "id": "g4-2123745410405831123",
+    "slug": "g4-2123745410405831123",
     "title": "Launch video for an open-source project",
     "titleZh": "开源项目的动态发布视频",
     "categoryId": "motion-svg",
-    "category": "Launch-Film",
+    "category": "SVG & Motion Graphics",
     "modelTag": "Gemini 4 Neon Baseline",
     "tags": [
-      "gemini-4-neon",
+      "neon",
       "motion-svg"
     ],
     "author": "@hqmank",
-    "sourceUrl": "https://x.com/hqmank/status/2123745410405831123",
-    "thumbnailUrl": "",
+    "localPreview": "./assets/previews/g4-2123745410405831123.webp",
     "videoUrl": "",
     "prompt": "ok, Gemini 4 Neon is unreal at making videos.\n\nThrew it at my open-source project, jev-browser-skill. The motion, the pacing, the transitions all landed on the first try. It even picked a soundtrack that fits.\n\nThe prompt:\n\"Make a dynamic 20-second motion graphics launch video for my open-source project jev-browser-skill ('Give a site. Write a goal. Jev clicks.'), like it's the hero video on its GitHub README. Go all out.\""
   },
   {
-    "id": "g4neon-2123868990720410043",
-    "slug": "g4neon-2123868990720410043",
-    "title": "Anime character reveal trailer with motion graphics",
-    "titleZh": "街头风动漫角色的动态图形预告片",
-    "categoryId": "motion-svg",
-    "category": "Motion-Graphics",
-    "modelTag": "Gemini 4 Neon Baseline",
-    "tags": [
-      "gemini-4-neon",
-      "motion-svg"
-    ],
-    "author": "@learnwithcheer",
-    "sourceUrl": "https://x.com/learnwithcheer/status/2123868990720410043",
-    "thumbnailUrl": "",
-    "videoUrl": "",
-    "prompt": "Motion designers, bookmark this before a client hits you with “tiny budget, need it yesterday” lol. Gemini 4 Neon prompt is a lifesaver.\n\nPrompt:\n1️⃣Create an explosive, motion-graphics-driven character reveal trailer in 16:9, exactly 13 distinct cuts, 24fps. AO is a cool, composed anime streetwear girl with a chin-length vivid blue bob with messy bangs, sharp ice-blue eyes, a light-blue knit beanie, an oversized white zip-up hooded windbreaker with blue drawstrings and a blue utility pocket on the left sleeve, a white crop top, light-blue drawstring shorts with a small barcode tag, and chunky white-and-blue platform sneakers. Preserve her exact face, proportions, hairstyle, outfit, materials, accessories and colors throughout; never redesign her. This film is 80% bold graphic design in motion and 20% character action: giant kinetic typography, hard-edged shapes, split-screens, flat color fields, barcode strips, UI ticks, halftone, speed lines and shutter flashes. Palette: ice blue, cobalt, white, silver-grey, black. Style: premium AAA motion-graphics title sequence x streetwear campaign film. Every graphic element moves fast and snaps hard on the beat.\n\n2️⃣ CUT 01 | 0.00-1.00s - Pure graphics: a massive cobalt circle slams onto a white field, two black bars wipe across, tiny UI ticks and a barcode strip flicker; the letters A and O punch in one after another with heavy impact shake. CUT 02 | 1.00-2.00s - The O becomes a porthole: extreme close-up of her ice-blue eye inside it, glancing up; RGB split flash, then the circle shatters into shards of flat color. CUT 03 | 2.00-3.10s - Black frame with an enormous white AO; she sprints in from frame left and power-slides across the baseline of the typography, speed lines and ice-blue streaks trailing, shards of the letters kicked up like sparks. Whip-pan out. CUT 04 | 3.10-4.00s - Split-screen triptych of flat cobalt/white/ice-blue panels; in each panel her silhouette performs a different move in stroboscopic freeze: takeoff, tuck, landing. Huge vertical text FULL SPEED scrolls behind the panels. CUT 05 | 4.00-5.10s - She leaps through a giant rotating ring of typography reading NO BRAKES NO LIMITS; camera tracks her mid-air spin in slow motion as the letters scatter, then snap-zoom on her confident face. CUT 06 | 5.10-6.00s - Hard cut: white editorial card, huge black JUMP with a cobalt slash; she vaults over the word itself, palm planted on the J, legs whipping across frame; the word compresses like a spring under her hand and rebounds.\n\nStart there if you’re looking for motion refs 👇\nhttps://github.com/cheercheung/awesome-gemini-4-neon-use-cases"
-  },
-  {
-    "id": "g4neon-2124558621782495548",
-    "slug": "g4neon-2124558621782495548",
-    "title": "Landing page with animations and microinteractions",
-    "titleZh": "带有动画和微交互的网页落地页",
-    "categoryId": "motion-svg",
-    "category": "Ui-Demo",
-    "modelTag": "Gemini 4 Neon Baseline",
-    "tags": [
-      "gemini-4-neon",
-      "motion-svg"
-    ],
-    "author": "@niachito",
-    "sourceUrl": "https://x.com/niachito/status/2124558621782495548",
-    "thumbnailUrl": "",
-    "videoUrl": "",
-    "prompt": "Probé Gemini 4 Neon con Antigravity CLI usando la suscripción de Google AI Pro que ya pago.\n\nLe pedí esto:\n\n\"armame una landing de prueba simple html y css con animaciones y microinteracciones para entender todas las capacidades de tu modelo, elegi el tema que mas quieras sorprendeme\""
-  },
-  {
-    "id": "g4neon-2123160089854898346",
-    "slug": "g4neon-2123160089854898346",
-    "title": "Pelican riding a bicycle in Three.js",
-    "titleZh": "Three.js 中骑自行车的鹈鹕",
-    "categoryId": "3d-webgl",
-    "category": "3D-Scene",
-    "modelTag": "Gemini 4 Neon Baseline",
-    "tags": [
-      "gemini-4-neon",
-      "3d-webgl"
-    ],
-    "author": "@StatsWire",
-    "sourceUrl": "https://x.com/StatsWire/status/2123160089854898346",
-    "thumbnailUrl": "",
-    "videoUrl": "",
-    "prompt": "Gemini 4 Neon: \"Pelican riding a bicycle\" in Three.js."
-  },
-  {
-    "id": "g4neon-2123162154132242885",
-    "slug": "g4neon-2123162154132242885",
-    "title": "A Three.js and GLSL scene",
-    "titleZh": "Three.js与GLSL生成的场景",
-    "categoryId": "3d-webgl",
-    "category": "3D-Scene",
-    "modelTag": "Gemini 4 Neon Baseline",
-    "tags": [
-      "gemini-4-neon",
-      "3d-webgl"
-    ],
-    "author": "@cfenghub",
-    "sourceUrl": "https://x.com/cfenghub/status/2123162154132242885",
-    "thumbnailUrl": "",
-    "videoUrl": "",
-    "prompt": "Gemini 4 Neon 实测\n\nThree.js + GLSL 代码直出 耗时 2分40秒\n\n提示词在评论区"
-  },
-  {
-    "id": "g4neon-2123183353436475636",
-    "slug": "g4neon-2123183353436475636",
-    "title": "Earth visualization comparison in Three.js",
-    "titleZh": "Three.js地球可视化模型对比",
-    "categoryId": "3d-webgl",
-    "category": "Comparison",
-    "modelTag": "Gemini 4 Neon Baseline",
-    "tags": [
-      "gemini-4-neon",
-      "3d-webgl"
-    ],
-    "author": "@analogalok",
-    "sourceUrl": "https://x.com/analogalok/status/2123183353436475636",
-    "thumbnailUrl": "",
-    "videoUrl": "",
-    "prompt": "Gemini 4 Neon vs. Gemini 4 Carbon.\n\nOne prompt. One HTML file. Pure Three.js.\n\nGenuinely looks like Google Earth until you remember an LLM just one shotted the code.\n\nAnd the new Artificial Analysis numbers just dropped\n\nGemini 4 Neon just hit 61 on the Artificial Analysis Intelligence Index (up from Carbon's 60) beating Claude Opus 5.5 (59) and sitting right behind GPT-6.2 Astra (62) and Claude Fable 5.2 (65).\n\nThe real story is the cost chart:\n\nClaude Fable 5.2 Max: $26.54\nClaude Opus 5.5 Max: $10.04\nGemini 4 Neon: $6.44\nGPT 6.2 Astra Max: $4.00\n\nHigher score than Opus 5.5 for 36% less. Over 4x cheaper than Fable. Check out the replies for benchmarks.\n\nPrompt: \nCreate a very realistic high quality earth as seen from the space. camera should auto zoom in to the statue of liberty. Make sure the entire zoom is smooth, the earth, clouds, city and the statue is highly detailed and realistic. single html file. use any libs via cdn.\n\nAre we even going to need game engines in 2 years or is it already over?"
-  },
-  {
-    "id": "g4neon-2123222507977375770",
-    "slug": "g4neon-2123222507977375770",
-    "title": "A pelican riding a bicycle in Three.js",
-    "titleZh": "Three.js 制作的鹈鹕骑自行车场景",
-    "categoryId": "3d-webgl",
-    "category": "3D-Scene",
-    "modelTag": "Gemini 4 Neon Baseline",
-    "tags": [
-      "gemini-4-neon",
-      "3d-webgl"
-    ],
-    "author": "@tspy",
-    "sourceUrl": "https://x.com/tspy/status/2123222507977375770",
-    "thumbnailUrl": "",
-    "videoUrl": "",
-    "prompt": "就刚才，订阅了 Google AI Ultra\n\n用 Gemini 4 Neon Extra 先走个鹈鹕骑车\n\n我的鹈鹕，看上去好像有点奇怪！\n\n提示词：\n使用 Three.js 创作一个“一只正在骑自行车的鹈鹕”的3D互动网页场景，直接输出完整可运行的单文件HTML代码。"
-  },
-  {
-    "id": "g4neon-2123256843313270910",
-    "slug": "g4neon-2123256843313270910",
+    "id": "g4-2123256843313270910",
+    "slug": "g4-2123256843313270910",
     "title": "Procedural motion graphics code showreel",
     "titleZh": "纯代码生成的动态视觉作品集",
     "categoryId": "3d-webgl",
-    "category": "Motion-Graphics",
+    "category": "3D & WebGL",
     "modelTag": "Gemini 4 Neon Baseline",
     "tags": [
-      "gemini-4-neon",
+      "neon",
       "3d-webgl"
     ],
     "author": "@IshanJX",
-    "sourceUrl": "https://x.com/IshanJX/status/2123256843313270910",
-    "thumbnailUrl": "",
+    "localPreview": "./assets/previews/g4-2123256843313270910.webp",
     "videoUrl": "",
     "prompt": "Gemini 4 Neon (Extra Effort)\n\n\"Build a 15s 60FPS motion graphics showreel in one pure code file (HTML/CSS/JS + WebGL/Canvas). Zero external libraries or assets. Go all out with 3D camera transitions, kinetic typography, procedural shaders, physics particles, and beat-synced SFX.\""
   },
   {
-    "id": "g4neon-2125001629850345678",
-    "slug": "g4neon-2125001629850345678",
-    "title": "A shader rendered game in HTML",
-    "titleZh": "一个基于HTML的着色器渲染游戏",
+    "id": "g4-2123162154132242885",
+    "slug": "g4-2123162154132242885",
+    "title": "A Three.js and GLSL scene",
+    "titleZh": "Three.js与GLSL生成的场景",
     "categoryId": "3d-webgl",
-    "category": "Game",
+    "category": "3D & WebGL",
     "modelTag": "Gemini 4 Neon Baseline",
     "tags": [
-      "gemini-4-neon",
+      "neon",
       "3d-webgl"
     ],
-    "author": "@kevin_t_ngo",
-    "sourceUrl": "https://x.com/kevin_t_ngo/status/2125001629850345678",
-    "thumbnailUrl": "",
+    "author": "@cfenghub",
+    "localPreview": "./assets/previews/g4-2123162154132242885.webp",
     "videoUrl": "",
-    "prompt": "Shader-rendered game in a 100KB HTML file, playable in the browser. Made with Gemini 4 Neon using @loktar00's prompt.\n\nhttps://kevintngo.github.io/dungeon-game/"
+    "prompt": "Gemini 4 Neon 实测\n\nThree.js + GLSL 代码直出 耗时 2分40秒\n\n提示词在评论区"
   },
   {
-    "id": "g4neon-2125132455032316136",
-    "slug": "g4neon-2125132455032316136",
-    "title": "Floating deep sea aquarium model comparison",
-    "titleZh": "悬浮深海生态缸模型生成效果对比",
-    "categoryId": "3d-webgl",
-    "category": "Comparison",
-    "modelTag": "Gemini 4 Neon Baseline",
-    "tags": [
-      "gemini-4-neon",
-      "3d-webgl"
-    ],
-    "author": "@FiniYang",
-    "sourceUrl": "https://x.com/FiniYang/status/2125132455032316136",
-    "thumbnailUrl": "",
-    "videoUrl": "",
-    "prompt": "🔥 兄弟们帮我评评，这局我真选不出来了 👀\n\n手搓一座「悬浮深海生态缸」\n\n⬆️ GPT-6.2 Astra（37 分 28 秒）\n博物馆级克制设计：水下那头座头鲸的吻部结节、喉褶和胸鳍写实得像手雕出来的，四层剖面直接把玻璃缸切成了四个悬浮水匣，左边还配了物种图鉴卡\n\n⬇️ Gemini 4 Neon（33 分 38 秒）\n全屏光学氛围直接拉满：波浪弯月水线、丁达尔光柱、铺满沙床的焦散网纹和熔岩热液喷口极通透，第 12 秒声呐波扫过海底还会亮起一圈圈等高线光环\n\n前面几局还能一眼看出谁占上风，这局是真难分伯仲了\n\n已发布到我的测评馆，直接可玩，含提示词，链接放下面了 ⬇️\n#GPT62Astra #Gemini4Neon #Threejs #WebGL #VibeCoding"
-  },
-  {
-    "id": "g4neon-2125132741427507214",
-    "slug": "g4neon-2125132741427507214",
-    "title": "Volcanic island eruption simulation comparison",
-    "titleZh": "火山岛爆发模拟代码对比",
-    "categoryId": "3d-webgl",
-    "category": "Comparison",
-    "modelTag": "Gemini 4 Neon Baseline",
-    "tags": [
-      "gemini-4-neon",
-      "3d-webgl"
-    ],
-    "author": "@BreezeOg1",
-    "sourceUrl": "https://x.com/BreezeOg1/status/2125132741427507214",
-    "thumbnailUrl": "",
-    "videoUrl": "",
-    "prompt": "GEMINI 4 NEON VS OPUS 5.5\n\nGave both the same prompt: Render a 3-second, 1080x1920, 30 fps three.js + Remotion video of a dusk volcanic island that rumbles, then erupts with a lava fountain, glowing bombs, lava rivers and a rising ash plume, ending on a soft hold, saved as out/volcano.mp4.\n\n• opus 5.5: 19mins, 1.4m tokens, ~$5.60\n• gemini 4 neon: 31 mins, 1.5m tokens, ~$6.1\n\nThis is my first test on neon and contrary to what's out there, sure enough neon is an excellent model in compatible to gpt-6.2 astra but it is no way the same with opus 5.5.\n\nNevertheless, this is a very excellent upgrade from Google."
-  },
-  {
-    "id": "g4neon-2123220446074253768",
-    "slug": "g4neon-2123220446074253768",
+    "id": "g4-2123220446074253768",
+    "slug": "g4-2123220446074253768",
     "title": "Comparison of an Alps mountain hut scene",
     "titleZh": "阿尔卑斯雪山木屋场景模型对比",
     "categoryId": "games-interactive",
-    "category": "Comparison",
+    "category": "Games & Interactive",
     "modelTag": "Gemini 4 Neon Baseline",
     "tags": [
-      "gemini-4-neon",
+      "neon",
       "games-interactive"
     ],
     "author": "@DesignArena",
-    "sourceUrl": "https://x.com/DesignArena/status/2123220446074253768",
-    "thumbnailUrl": "",
+    "localPreview": "./assets/previews/g4-2123220446074253768.webp",
     "videoUrl": "",
     "prompt": "Gemini 4 Neon by @GoogleDeepMind is now available on DesignArena!\n\nGemini 4 Neon is Google DeepMind’s fast new model for coding and science, priced at $3 per million input tokens, $15 per million output tokens, and $0.15 per million cached input tokens.\n\nAt launch, Google DeepMind showed Gemini 4 Neon building a Mont Blanc ski simulator. We gave Gemini 4 Neon and Gemini 4 Argon a similar setting, asking both to generate a detailed one-shot scene set in the Alps: a wooden hut on a snowy ridge at sunset, with glowing windows, chimney smoke, and skis leaning by the door. A lift climbs up to the hut, a few pine trees stand in the snow below, and jagged mountains rise in the background.\n\nGemini 4 Neon’s pine trees look more realistic, while Gemini 4 Argon’s snow sits in layers that fit perfectly around its trees. In the background, Gemini 4 Neon’s mountains are sharp and conical, while Gemini 4 Argon’s have more texture. Gemini 4 Neon also adds light snowfall unprompted.\n\nCongrats to the @GoogleDeepMind team on the launch!"
   },
   {
-    "id": "g4neon-2125774501925556373",
-    "slug": "g4neon-2125774501925556373",
-    "title": "An 80s arcade machine with physics simulation",
-    "titleZh": "带有物理模拟的80年代风格街机机关",
-    "categoryId": "games-interactive",
-    "category": "3D-Scene",
+    "id": "g4-2123222507977375770",
+    "slug": "g4-2123222507977375770",
+    "title": "A pelican riding a bicycle in Three.js",
+    "titleZh": "Three.js 制作的鹈鹕骑自行车场景",
+    "categoryId": "3d-webgl",
+    "category": "3D & WebGL",
     "modelTag": "Gemini 4 Neon Baseline",
     "tags": [
-      "gemini-4-neon",
+      "neon",
+      "3d-webgl"
+    ],
+    "author": "@tspy",
+    "localPreview": "./assets/previews/g4-2123222507977375770.webp",
+    "videoUrl": "",
+    "prompt": "就刚才，订阅了 Google AI Ultra\n\n用 Gemini 4 Neon Extra 先走个鹈鹕骑车\n\n我的鹈鹕，看上去好像有点奇怪！\n\n提示词：\n使用 Three.js 创作一个“一只正在骑自行车的鹈鹕”的3D互动网页场景，直接输出完整可运行的单文件HTML代码。"
+  },
+  {
+    "id": "g4-2123205954649100424",
+    "slug": "g4-2123205954649100424",
+    "title": "Haunted vampire cathedral model comparison",
+    "titleZh": "闹鬼吸血鬼大教堂模型对比",
+    "categoryId": "games-interactive",
+    "category": "Games & Interactive",
+    "modelTag": "Gemini 4 Neon Baseline",
+    "tags": [
+      "neon",
       "games-interactive"
     ],
+    "author": "@jan_volad",
+    "localPreview": "./assets/previews/g4-2123205954649100424.webp",
+    "videoUrl": "",
+    "prompt": "Gemini 4 Neon vs GPT-6.2 Sol, same prompt: \"Build a huge haunted vampire cathedral\"\n\nNeon $2.67, Sol $1.69. Honestly can't pick a winner, which one would you take?"
+  },
+  {
+    "id": "g4-2123183353436475636",
+    "slug": "g4-2123183353436475636",
+    "title": "Earth visualization comparison in Three.js",
+    "titleZh": "Three.js地球可视化模型对比",
+    "categoryId": "3d-webgl",
+    "category": "3D & WebGL",
+    "modelTag": "Gemini 4 Neon Baseline",
+    "tags": [
+      "neon",
+      "3d-webgl"
+    ],
+    "author": "@analogalok",
+    "localPreview": "./assets/previews/g4-2123183353436475636.webp",
+    "videoUrl": "",
+    "prompt": "Gemini 4 Neon vs. Gemini 4 Carbon.\n\nOne prompt. One HTML file. Pure Three.js.\n\nGenuinely looks like Google Earth until you remember an LLM just one shotted the code.\n\nAnd the new Artificial Analysis numbers just dropped\n\nGemini 4 Neon just hit 61 on the Artificial Analysis Intelligence Index (up from Carbon's 60) beating Claude Opus 5.5 (59) and sitting right behind GPT-6.2 Astra (62) and Claude Fable 5.2 (65).\n\nThe real story is the cost chart:\n\nClaude Fable 5.2 Max: $26.54\nClaude Opus 5.5 Max: $10.04\nGemini 4 Neon: $6.44\nGPT 6.2 Astra Max: $4.00\n\nHigher score than Opus 5.5 for 36% less. Over 4x cheaper than Fable. Check out the replies for benchmarks.\n\nPrompt: \nCreate a very realistic high quality earth as seen from the space. camera should auto zoom in to the statue of liberty. Make sure the entire zoom is smooth, the earth, clouds, city and the statue is highly detailed and realistic. single html file. use any libs via cdn.\n\nAre we even going to need game engines in 2 years or is it already over?"
+  },
+  {
+    "id": "g4-2123160089854898346",
+    "slug": "g4-2123160089854898346",
+    "title": "Pelican riding a bicycle in Three.js",
+    "titleZh": "Three.js 中骑自行车的鹈鹕",
+    "categoryId": "3d-webgl",
+    "category": "3D & WebGL",
+    "modelTag": "Gemini 4 Neon Baseline",
+    "tags": [
+      "neon",
+      "3d-webgl"
+    ],
+    "author": "@StatsWire",
+    "localPreview": "./assets/previews/g4-2123160089854898346.webp",
+    "videoUrl": "",
+    "prompt": "Gemini 4 Neon: \"Pelican riding a bicycle\" in Three.js."
+  },
+  {
+    "id": "g4-2124892615946678458",
+    "slug": "g4-2124892615946678458",
+    "title": "A video about Jensen Huang's comeback",
+    "titleZh": "关于黄仁勋回归的短片",
+    "categoryId": "motion-svg",
+    "category": "SVG & Motion Graphics",
+    "modelTag": "Gemini 4 Neon Baseline",
+    "tags": [
+      "neon",
+      "motion-svg"
+    ],
+    "author": "@vipinxtwt",
+    "localPreview": "./assets/previews/g4-2124892615946678458.webp",
+    "videoUrl": "",
+    "prompt": "Gemini 4 Neon is crazy good.\n\nI set it to Xhigh and asked for a video about Jensen huang’s comeback. That was the whole prompt.\n\n30 mins later, I had this clip. It used just 3% of my 5 hr limit."
+  },
+  {
+    "id": "g4-2123868990720410043",
+    "slug": "g4-2123868990720410043",
+    "title": "Anime character reveal trailer with motion graphics",
+    "titleZh": "街头风动漫角色的动态图形预告片",
+    "categoryId": "games-interactive",
+    "category": "Games & Interactive",
+    "modelTag": "Gemini 4 Neon Baseline",
+    "tags": [
+      "neon",
+      "games-interactive"
+    ],
+    "author": "@learnwithcheer",
+    "localPreview": "./assets/previews/g4-2123868990720410043.webp",
+    "videoUrl": "",
+    "prompt": "Motion designers, bookmark this before a client hits you with “tiny budget, need it yesterday” lol. Gemini 4 Neon prompt is a lifesaver.\n\nPrompt:\n1️⃣Create an explosive, motion-graphics-driven character reveal trailer in 16:9, exactly 13 distinct cuts, 24fps. AO is a cool, composed anime streetwear girl with a chin-length vivid blue bob with messy bangs, sharp ice-blue eyes, a light-blue knit beanie, an oversized white zip-up hooded windbreaker with blue drawstrings and a blue utility pocket on the left sleeve, a white crop top, light-blue drawstring shorts with a small barcode tag, and chunky white-and-blue platform sneakers. Preserve her exact face, proportions, hairstyle, outfit, materials, accessories and colors throughout; never redesign her. This film is 80% bold graphic design in motion and 20% character action: giant kinetic typography, hard-edged shapes, split-screens, flat color fields, barcode strips, UI ticks, halftone, speed lines and shutter flashes. Palette: ice blue, cobalt, white, silver-grey, black. Style: premium AAA motion-graphics title sequence x streetwear campaign film. Every graphic element moves fast and snaps hard on the beat.\n\n2️⃣ CUT 01 | 0.00-1.00s - Pure graphics: a massive cobalt circle slams onto a white field, two black bars wipe across, tiny UI ticks and a barcode strip flicker; the letters A and O punch in one after another with heavy impact shake. CUT 02 | 1.00-2.00s - The O becomes a porthole: extreme close-up of her ice-blue eye inside it, glancing up; RGB split flash, then the circle shatters into shards of flat color. CUT 03 | 2.00-3.10s - Black frame with an enormous white AO; she sprints in from frame left and power-slides across the baseline of the typography, speed lines and ice-blue streaks trailing, shards of the letters kicked up like sparks. Whip-pan out. CUT 04 | 3.10-4.00s - Split-screen triptych of flat cobalt/white/ice-blue panels; in each panel her silhouette performs a different move in stroboscopic freeze: takeoff, tuck, landing. Huge vertical text FULL SPEED scrolls behind the panels. CUT 05 | 4.00-5.10s - She leaps through a giant rotating ring of typography reading NO BRAKES NO LIMITS; camera tracks her mid-air spin in slow motion as the letters scatter, then snap-zoom on her confident face. CUT 06 | 5.10-6.00s - Hard cut: white editorial card, huge black JUMP with a cobalt slash; she vaults over the word itself, palm planted on the J, legs whipping across frame; the word compresses like a spring under her hand and rebounds.\n\nStart there if you’re looking for motion refs 👇"
+  },
+  {
+    "id": "g4-2125001629850345678",
+    "slug": "g4-2125001629850345678",
+    "title": "A shader rendered game in HTML",
+    "titleZh": "一个基于HTML的着色器渲染游戏",
+    "categoryId": "3d-webgl",
+    "category": "3D & WebGL",
+    "modelTag": "Gemini 4 Neon Baseline",
+    "tags": [
+      "neon",
+      "3d-webgl"
+    ],
+    "author": "@kevin_t_ngo",
+    "localPreview": "./assets/previews/g4-2125001629850345678.webp",
+    "videoUrl": "",
+    "prompt": "Shader-rendered game in a 100KB HTML file, playable in the browser. Made with Gemini 4 Neon using @loktar00's prompt."
+  },
+  {
+    "id": "g4-2124558621782495548",
+    "slug": "g4-2124558621782495548",
+    "title": "Landing page with animations and microinteractions",
+    "titleZh": "带有动画和微交互的网页落地页",
+    "categoryId": "games-interactive",
+    "category": "Games & Interactive",
+    "modelTag": "Gemini 4 Neon Baseline",
+    "tags": [
+      "neon",
+      "games-interactive"
+    ],
+    "author": "@niachito",
+    "localPreview": "./assets/previews/g4-2124558621782495548.webp",
+    "videoUrl": "",
+    "prompt": "Probé Gemini 4 Neon con Antigravity CLI usando la suscripción de Google AI Pro que ya pago.\n\nLe pedí esto:\n\n\"armame una landing de prueba simple html y css con animaciones y microinteracciones para entender todas las capacidades de tu modelo, elegi el tema que mas quieras sorprendeme\""
+  },
+  {
+    "id": "g4-2125602472022393242",
+    "slug": "g4-2125602472022393242",
+    "title": "A dot expanding into a visual universe",
+    "titleZh": "单个光点演化为视觉宇宙的动态影像",
+    "categoryId": "motion-svg",
+    "category": "SVG & Motion Graphics",
+    "modelTag": "Gemini 4 Neon Baseline",
+    "tags": [
+      "neon",
+      "motion-svg"
+    ],
+    "author": "@ediz_mercan",
+    "localPreview": "./assets/previews/g4-2125602472022393242.webp",
+    "videoUrl": "",
+    "prompt": "I finally got the chance to try Gemini 4 Neon.\n\nI gave it a single prompt: create a cinematic motion graphics film using HyperFrames, turning a single dot into an entire visual universe.\n\n20 seconds. 60 FPS.\n\nNo Blender.\nNo After Effects.\nNo AI video generation.\nNo human edits.\nJust code.\nHas Gemini finally caught up with Claude, or has it already surpassed it? 👀"
+  },
+  {
+    "id": "g4-2125132741427507214",
+    "slug": "g4-2125132741427507214",
+    "title": "Volcanic island eruption simulation comparison",
+    "titleZh": "火山岛爆发模拟代码对比",
+    "categoryId": "3d-webgl",
+    "category": "3D & WebGL",
+    "modelTag": "Gemini 4 Neon Baseline",
+    "tags": [
+      "neon",
+      "3d-webgl"
+    ],
+    "author": "@BreezeOg1",
+    "localPreview": "./assets/previews/g4-2125132741427507214.webp",
+    "videoUrl": "",
+    "prompt": "GEMINI 4 NEON VS OPUS 5.5\n\nGave both the same prompt: Render a 3-second, 1080x1920, 30 fps three.js + Remotion video of a dusk volcanic island that rumbles, then erupts with a lava fountain, glowing bombs, lava rivers and a rising ash plume, ending on a soft hold, saved as out/volcano.mp4.\n\n• opus 5.5: 19mins, 1.4m tokens, ~$5.60\n• gemini 4 neon: 31 mins, 1.5m tokens, ~$6.1\n\nThis is my first test on neon and contrary to what's out there, sure enough neon is an excellent model in compatible to gpt-6.2 astra but it is no way the same with opus 5.5.\n\nNevertheless, this is a very excellent upgrade from Google."
+  },
+  {
+    "id": "g4-2125247620667105761",
+    "slug": "g4-2125247620667105761",
+    "title": "Playable 3D police chase game comparison",
+    "titleZh": "两款模型生成 3D 追逐游戏的对比",
+    "categoryId": "3d-webgl",
+    "category": "3D & WebGL",
+    "modelTag": "Gemini 4 Neon Baseline",
+    "tags": [
+      "neon",
+      "3d-webgl"
+    ],
+    "author": "@fekdaoui",
+    "localPreview": "./assets/previews/g4-2125247620667105761.webp",
+    "videoUrl": "",
+    "prompt": "I gave Gemini 4 Neon and Claude Opus 5.5 the exact same prompt: build a playable 3D GTA VI police chase in one HTML file\n\nNeon took 10m 34s (4,096 lines) and kept GTA VI\n\nOpus took 39m 29s (2,104 lines) and renamed it \"Neon Coast\" to dodge copyright 😭"
+  },
+  {
+    "id": "g4-2125537542368039245",
+    "slug": "g4-2125537542368039245",
+    "title": "Stop-motion knitted pirate fighting a felt kraken",
+    "titleZh": "定格动画风毛线海盗大战毛毡巨怪",
+    "categoryId": "motion-svg",
+    "category": "SVG & Motion Graphics",
+    "modelTag": "Gemini 4 Neon Baseline",
+    "tags": [
+      "neon",
+      "motion-svg"
+    ],
+    "author": "@Dav338876",
+    "localPreview": "./assets/previews/g4-2125537542368039245.webp",
+    "videoUrl": "",
+    "prompt": "🔥Gemini 4 Neon 超火《章鱼 Vs 海盗》 小动画\n\n代码制作耗时：21 分 48 秒\n视频+BGM耗时：3 分 50 秒\n消耗额度：Gemini Pro 5 小时 15%\n预估费用：$0.21 – $0.35\n\n这个效果没想到意外的好啊！！🥰  提示词：👇\nA stop-motion knitted pirate captain sails a tiny patchwork ship across a sea made of layered blue fabric while a gigantic felt kraken wraps its tentacles around the mast, she swings from yarn ropes, cuts stitched tentacles with a tiny metal sabre and commands a crew of mismatched cloth sailors while the ship is pulled toward a whirlpool made from spinning fabric rings; tactile handcrafted stop motion, visible stitching, wool fibers, cloth waves, practical miniature wind, cotton foam and hand-painted wooden props, warm lantern light contrasted with stormy navy blue, playful swashbuckling energy, ending with the captain cutting the kraken’s central knot and the entire monster unraveling into hundreds of colorful threads that become a giant sail carrying the ship safely out of the whirlpool."
+  },
+  {
+    "id": "g4-2125282916871938272",
+    "slug": "g4-2125282916871938272",
+    "title": "3D apartment reconstruction from listing photos",
+    "titleZh": "基于房源照片的3D公寓重建",
+    "categoryId": "3d-webgl",
+    "category": "3D & WebGL",
+    "modelTag": "Gemini 4 Neon Baseline",
+    "tags": [
+      "neon",
+      "3d-webgl"
+    ],
+    "author": "@0xMfox",
+    "localPreview": "./assets/previews/g4-2125282916871938272.webp",
+    "videoUrl": "",
+    "prompt": "I almost signed a $2400 a month lease off 14 photos. Gemini 4 Neon rebuilt the apartment in 3D first, and the bedroom barely fits a bed.\n\nGoogle DeepMind just showed Neon rebuilding Alan Turing's 1936 room from old archive photos. So I gave it my listing.\n\nIt used the doors and outlets as a ruler and measured every room:\n\nbedroom: 97 sq ft, not \"spacious\"\nbed to wall: 12 inches\n\"garden view\": the neighbor's brick wall\n\nI brought a tape measure to the viewing. It was off by 2 inches.\n\nThat's $29K a year I didn't sign.\n\nThe prompt is below. Run it before you send a deposit."
+  },
+  {
+    "id": "g4-2125277048528879634",
+    "slug": "g4-2125277048528879634",
+    "title": "Motion design comparison across three different models",
+    "titleZh": "三款不同模型的动态设计效果对比",
+    "categoryId": "motion-svg",
+    "category": "SVG & Motion Graphics",
+    "modelTag": "Gemini 4 Neon Baseline",
+    "tags": [
+      "neon",
+      "motion-svg"
+    ],
+    "author": "@hsprafrique",
+    "localPreview": "./assets/previews/g4-2125277048528879634.webp",
+    "videoUrl": "",
+    "prompt": "Motion designing just got better with the release of the new Gemini 4 Neon ✨\n\nSame prompt was given to the three different models & I think Opus 5.5 has been surpassed. Prompt in the CS ⬇️"
+  },
+  {
+    "id": "g4-2125206633722601572",
+    "slug": "g4-2125206633722601572",
+    "title": "Illustrated web essay landing page for alpine wildflowers",
+    "titleZh": "多洛米蒂高山野花图文网页设计展示",
+    "categoryId": "games-interactive",
+    "category": "Games & Interactive",
+    "modelTag": "Gemini 4 Neon Baseline",
+    "tags": [
+      "neon",
+      "games-interactive"
+    ],
+    "author": "@_philschmid",
+    "localPreview": "./assets/previews/g4-2125206633722601572.webp",
+    "videoUrl": "",
+    "prompt": "We built an experimental frontend skill for Gemini 4 Neon to create fast, clean landing pages 🚀\n\nWhat the skill focuses on:\n1. Hero: full-bleed display type, no 50/50 split boxes\n2. Fonts: max 2 families, 3 body sizes, >=13px\n3. Color: subject-matched palette, no beige or purple\n4. Nano Banana: Custom visuals with clean contrast\n5. Anti-slop: No pill badges, eyebrow kickers, or nested cards\n\nPrompt: \"Create an illustrated long-form field web essay on alpine wildflowers of the Dolomites with elevation band notes.\""
+  },
+  {
+    "id": "g4-2125132455032316136",
+    "slug": "g4-2125132455032316136",
+    "title": "Floating deep sea aquarium model comparison",
+    "titleZh": "悬浮深海生态缸模型生成效果对比",
+    "categoryId": "3d-webgl",
+    "category": "3D & WebGL",
+    "modelTag": "Gemini 4 Neon Baseline",
+    "tags": [
+      "neon",
+      "3d-webgl"
+    ],
+    "author": "@FiniYang",
+    "localPreview": "./assets/previews/g4-2125132455032316136.webp",
+    "videoUrl": "",
+    "prompt": "🔥 兄弟们帮我评评，这局我真选不出来了 👀\n\n手搓一座「悬浮深海生态缸」\n\n⬆️ GPT-6.2 Astra（37 分 28 秒）\n博物馆级克制设计：水下那头座头鲸的吻部结节、喉褶和胸鳍写实得像手雕出来的，四层剖面直接把玻璃缸切成了四个悬浮水匣，左边还配了物种图鉴卡\n\n⬇️ Gemini 4 Neon（33 分 38 秒）\n全屏光学氛围直接拉满：波浪弯月水线、丁达尔光柱、铺满沙床的焦散网纹和熔岩热液喷口极通透，第 12 秒声呐波扫过海底还会亮起一圈圈等高线光环\n\n前面几局还能一眼看出谁占上风，这局是真难分伯仲了\n\n已发布到我的测评馆，直接可玩，含提示词，链接放下面了 ⬇️\n#GPT62Astra #Gemini4Neon #Threejs #WebGL #VibeCoding"
+  },
+  {
+    "id": "g4-2125774501925556373",
+    "slug": "g4-2125774501925556373",
+    "title": "An 80s arcade machine with physics simulation",
+    "titleZh": "带有物理模拟的80年代风格街机机关",
+    "categoryId": "3d-webgl",
+    "category": "3D & WebGL",
+    "modelTag": "Gemini 4 Neon Baseline",
+    "tags": [
+      "neon",
+      "3d-webgl"
+    ],
     "author": "@lbang_2580",
-    "sourceUrl": "https://x.com/lbang_2580/status/2125774501925556373",
-    "thumbnailUrl": "",
+    "localPreview": "./assets/previews/g4-2125774501925556373.webp",
     "videoUrl": "",
     "prompt": "Gemini 4 Neon + Antigravity + Lyria 3.5 手搓的 80 年代街机机关。\n\n小球一路闯关点亮「Gemini 4 Neon」灯牌。\n\n物理模拟、电音配乐、TPU 和 1998→2026 彩蛋一步到位。\n\n完整复刻 Prompt 丢评论区了👇"
   },
   {
-    "id": "g4neon-2126036406372082082",
-    "slug": "g4neon-2126036406372082082",
+    "id": "g4-2125680336944402750",
+    "slug": "g4-2125680336944402750",
+    "title": "A 3D action game with boss fight",
+    "titleZh": "包含Boss战的3D动作游戏",
+    "categoryId": "3d-webgl",
+    "category": "3D & WebGL",
+    "modelTag": "Gemini 4 Neon Baseline",
+    "tags": [
+      "neon",
+      "3d-webgl"
+    ],
+    "author": "@defileo",
+    "localPreview": "./assets/previews/g4-2125680336944402750.webp",
+    "videoUrl": "",
+    "prompt": "Game studios are really f*cked...\n\nGemini 4 Neon built a full 3D action game from ONE prompt, boss fight, magic wolf companion, and quests, no code written.\n\nspells, fire blasts, a multi-phase boss, a sky shifting pink to purple to blue as you clear the map, plus a void portal mission that traps you with a lightning wall.\n\ngames like this used to take a team, a budget, and months. now they can cost a few dollars in api credits.\n\nwhen a game costs less than a coffee, studios will ship weekly, and player prices will fall.\n\n(Psst... leaving prompt below)"
+  },
+  {
+    "id": "g4-2126251647969960307",
+    "slug": "g4-2126251647969960307",
+    "title": "Motion design comparison between two AI models",
+    "titleZh": "两款AI模型的动态设计作品集对比",
+    "categoryId": "motion-svg",
+    "category": "SVG & Motion Graphics",
+    "modelTag": "Gemini 4 Neon Baseline",
+    "tags": [
+      "neon",
+      "motion-svg"
+    ],
+    "author": "@sunset_evm",
+    "localPreview": "./assets/previews/g4-2126251647969960307.webp",
+    "videoUrl": "",
+    "prompt": "Gemini 4 Neon vs Claude Opus 5.5 in motion design🤯\nI used same prompt for both:\n\nmake a dynamic 15-second motion graphics video that shows what an incredible motion designer you are, like it's your showreel for a résumé. go all out\n\nwhat result will you choose?"
+  },
+  {
+    "id": "g4-2125980828572234161",
+    "slug": "g4-2125980828572234161",
+    "title": "Multi-Agent Workflow with Grok and Gemini Neon",
+    "titleZh": "Grok与Gemini Neon的多智能体工作流",
+    "categoryId": "motion-svg",
+    "category": "SVG & Motion Graphics",
+    "modelTag": "Gemini 4 Neon Baseline",
+    "tags": [
+      "neon",
+      "motion-svg"
+    ],
+    "author": "@scryxnda",
+    "localPreview": "./assets/previews/g4-2125980828572234161.webp",
+    "videoUrl": "",
+    "prompt": "F*CK YES. I PUT GOOGLE'S GEMINI 4 NEON UNDER MY GROK BOT AS THE PLANNER AND IT'S F*CKING WILD HOW CLEAN THE SPLIT IS\n\nstop running one bot.\n\none boss. one planner. a swarm of workers.\nand nothing counts as done without proof.\n\nmost people dump every task into a single chat and pray. that's why their agent forgets step 3, burns tokens and swears it finished something it never did\n\nthis fixes all three:\n\nTIER 1 → GROK BOT IS THE BOSS\npaste the prompt from the video into your main grok bot. it becomes your chief of staff. one-step jobs it does itself. anything with steps goes down a tier\n\nTIER 2 → NEON THINKS ONCE\nneon writes one plan.md with numbered steps. it costs $3 in / $15 out per 1M tokens, so it plans once and every worker reuses the same plan. you never pay for the thinking twice\n\nTIER 3 → HYDROGEN SWARMS\none worker per step. independent steps run in parallel. a step is done only with proof: test output, a diff or a link. no proof, no done. failed step goes back once with the log, then it asks you\n\nYOUR KEY STAYS YOURS\nthe gemini key goes in through the vault card. it never shows up in chat. grok bot calls neon from its own computer\n\nYOU STAY IN CHARGE\nmoney, posts, merges and deletes still wait for your ok. everything else just runs\n\nONE DIGEST A DAY\nwhat ran on each tier, what it cost, what needs you. that's the only thing you read\n\nlauren tan pairs grok bot with cursor for code. \nthis swaps neon into that seat and puts a worker swarm underneath\n\nthe full prompt is in the video. copy it, fill in the {{braces}}, done\n\npart 8 of lauren's bots\n\nfollow @scryxnda and bookmark this. part 9 drops next. don't miss the alpha"
+  },
+  {
+    "id": "g4-2125643669021593735",
+    "slug": "g4-2125643669021593735",
+    "title": "Automated GitHub issue workflow with multiple agents",
+    "titleZh": "多智能体自动解决 GitHub 问题的开发工作流",
+    "categoryId": "games-interactive",
+    "category": "Games & Interactive",
+    "modelTag": "Gemini 4 Neon Baseline",
+    "tags": [
+      "neon",
+      "games-interactive"
+    ],
+    "author": "@0xRafy",
+    "localPreview": "./assets/previews/g4-2125643669021593735.webp",
+    "videoUrl": "",
+    "prompt": "I plugged Gemini 4 Neon, Opus 5.5, Fable 5.2 into my GrokBot with T3 Code\n\nnow every GitHub issue goes like this:\n\n→ GrokBot wakes up and opens a T3 thread\n→ Fable 5.2 plans, max 8 steps\n→ Opus 5.5 builds + tests in a worktree\n→ Gemini 4 Neon gives a second opinion\n→ I get a PR. I merge\n\nhow to set up yours:\n\n1. T3 Code → Providers → Claude Code + Antigravity\n\n2. ⌘K → Use T3 Code in another app → Grok Bot\n\n3. paste the message to your Eng Lead bot → approve\n\n4. open an issue. watch it work\n\nyour machine, your subscriptions\n\nsave now, then read the full prompt + setup in the article below"
+  },
+  {
+    "id": "g4-2126036406372082082",
+    "slug": "g4-2126036406372082082",
     "title": "One button ski game code comparison",
     "titleZh": "单键滑雪游戏开发多模型对比",
     "categoryId": "games-interactive",
-    "category": "Comparison",
+    "category": "Games & Interactive",
     "modelTag": "Gemini 4 Neon Baseline",
     "tags": [
-      "gemini-4-neon",
+      "neon",
       "games-interactive"
     ],
     "author": "@qspro_ai",
-    "sourceUrl": "https://x.com/qspro_ai/status/2126036406372082082",
-    "thumbnailUrl": "",
+    "localPreview": "./assets/previews/g4-2126036406372082082.webp",
     "videoUrl": "",
     "prompt": "We gave 4 models the same prompt: build a one-button ski game.\n\nGPT-6.2 Sol: done in 2:51, $0.72\nGemini 4 Neon: 8:04, $1.09\nDeepSeek V4.1 Flash: 2:41, $0.015\nClaude Opus 5.5: still polishing when we cut it off at 25 min\n\nAll 4 games are playable. Which one wins?"
   },
   {
-    "id": "g4neon-2126290568418406844",
-    "slug": "g4neon-2126290568418406844",
+    "id": "g4-2125792726692266222",
+    "slug": "g4-2125792726692266222",
+    "title": "Giant mecha aerial combat cinematic scene",
+    "titleZh": "巨型机甲空中对决的电影级片段",
+    "categoryId": "3d-webgl",
+    "category": "3D & WebGL",
+    "modelTag": "Gemini 4 Neon Baseline",
+    "tags": [
+      "neon",
+      "3d-webgl"
+    ],
+    "author": "@bozzxyz",
+    "localPreview": "./assets/previews/g4-2125792726692266222.webp",
+    "videoUrl": "",
+    "prompt": "THE GOLD & BLACK MECCA\n\nDibuat di Wizstar dengan model Seedance 2.5 Text to Video, menggunakan prompt dari Gemini 4 Neon.\n\nCoba di sini: @WizstarAI\n\nSeedance 2.5 hanya seharga $2.50 melalui tautan eksklusif saya:\n\n\n#WizstarPartner #WizstarAI\n\nPrompt 👇\n\n【30秒 一镜到底 巨型机甲空中对决 · 好莱坞科幻大片】\n\n【总述】\n真实电影实拍质感的好莱坞科幻大片画面，16:9宽银幕，4K超高清，24帧，电影级动态模糊。整段30秒是一个连续不断、没有任何剪辑的长镜头（一镜到底），没有转场、没有叠化、没有跳切。一台虚拟航拍摄影机全程在高速运动：追逐、环绕、俯冲、螺旋上升、横移、甩镜、翻滚，碰撞的瞬间快速推近，需要展示巨大体量时又迅速拉远。从第一帧开始就是最高强度的空中对决，没有任何开场铺垫，没有安静的时刻。整体节奏极快、极密集、极其激烈，每一秒都有新的动作发生，但每一次出招、格挡和反击都清晰可辨，观众始终看得懂谁在攻击、谁在防守。开场0到3秒是一段“子弹时间”的光剑交锋，之后时间猛然恢复，进入超高速的连续对决，结尾金色机甲以闪电般的俯冲完成决定性的一击。\n\n【开场第一帧】\n视频的第一帧就是两把剑相撞的瞬间：画面中央是交叉的金色长光剑和黑色锯齿重剑，交点爆出一团凝固的白金色和深红色火花；左侧是金色机甲展开的金色翅膀，右侧是黑色机甲张开的刀片翅膀；背景是被夕阳染成金色的云海和远处城市的天际线，太阳正好在两把剑的后上方，形成一道水平光晕。没有任何空镜，没有任何铺垫，一开场观众就身处对决的最高潮。\n\n【角色一：金色机甲】\n一台约60米高的巨型人形机甲，相当于20层楼高，英勇、高贵、骑士风格。全身覆盖抛光的金色装甲，装甲边缘镶着银白色饰条，表面有精细的雕刻纹路和清晰的面板接缝，夕阳照在上面会反射出温暖耀眼的金光。头部是流线型头盔，额头有锋利的V字形头冠，面部是一条横向的白金色发光目镜，目光坚定。肩甲宽大厚重，像骑士的护肩，内部藏有可以打开的发射舱。胸口中央镶着一颗发光的白金色能量晶体，像一颗小太阳，能量充沛时会越来越亮。背后有两对巨大的分节机械翅膀，每片翼板由多层金色装甲叠成，翼缘发出白金色的能量光芒；翅膀可以展开成宽阔的光翼用于高速飞行，也可以收拢在身前组成一面发光的护盾，还可以把翼缘变成锋利的光刃进行劈砍。腰部、小腿和脚底都有推进器，喷出蓝白色的火焰。\n装备全部收在机体内部，从装甲中展开：右手握着一把发光的金色长光剑，剑身修长，剑刃流动着白金色的能量；手腕装甲可以翻开成能量发射口；肩部装甲打开后射出成群的金色能量光弹，拖着细长的白色光尾；胸口晶体可以射出一道粗大的白金色能量光束；翅膀边缘就是光刃。\n动作风格：迅捷、精准、优雅而有力量。全速移动时整台机甲化作一道金色闪电，身后留下明亮的金色光轨、一连串速度残影和噼啪作响的电火花，快得只剩一道光，每次加速都伴随一圈透明的音爆光环。\n飞行姿态：金色机甲飞行时身体前倾，双翼完全展开，翼尖拖出两道细长的金色光带，像一只金色的猎鹰；转向时整个身体侧倾，翅膀像飞机一样压坡，动作干净利落；悬停时翅膀缓慢开合，推进器向下喷出稳定的蓝白色火焰。\n\n【角色二：黑色机甲】\n一台同样约60米高的巨型人形机甲，棱角锋利、气势压迫、冷酷凶悍。全身覆盖哑光黑色装甲，装甲边缘像刀锋一样尖锐，层层叠叠，装甲缝隙中透出细细的深红色光线，像发热的熔岩纹路。头盔带有两只向后弯曲的尖角，面部只有一条细长的深红色发光目镜。肩甲是尖刺状的，尖刺之间藏着发射舱。胸口嵌着一颗深红色能量晶体，发出脉动般的红光。背后是一对巨大的锯齿状黑色机械翅膀，由一片片刀片状的黑色装甲层层组成，展开时像一排锋利的黑色刀刃，翼根的喷口发出深红色的光焰。脚底和背部推进器喷出暗红与蓝白交织的火焰。\n装备同样收在机体内部：双手握着一把巨大的黑色锯齿重剑，剑刃上有一排锯齿，刃口发出深红色的光；肩部发射舱射出拖着红色光尾的能量光弹；胸甲可以向两侧打开，射出一道深红色能量光束；前臂装甲可以翻开，展开一条由发光链节组成的能量光链鞭。\n动作风格：沉重、狂暴、压迫感强，每一剑都势大力沉。全速移动时留下深红色光轨和暗红残影。\n飞行姿态：黑色机甲飞行时像一头俯冲的猛禽，翅膀半收，身体压低，推进器喷出暗红色的火焰；它更喜欢正面硬冲和从高处砸下，转向时翅膀上的刀片状装甲会一片片张开再合拢，发出金属摩擦的声音。\n\n【两台机甲的共同细节】\n两台机甲都明显是机械结构，绝不是生物：清晰的装甲板、关节、液压杆、伺服电机、面板缝隙和铆接细节；散热口在剧烈运动后冒出白色热气；推进器持续喷射火焰，留下热浪扭曲；随着对决进行，装甲表面逐渐出现划痕、凹痕和灼烧的黑色痕迹，被光剑擦过的地方会发红发热。两台机甲的设计全程保持一致，金色始终是金色，黑色始终是黑色。\n\n【近景细节（摄影机掠过时可以看到）】\n金色机甲：头盔V字头冠的边缘有细细的银色刻线；白金色目镜里有流动的光纹；肩甲内侧是层层叠叠的精密机械结构；光剑剑柄上有金色的环形纹路，剑刃里的能量像液体一样流动；翅膀每一片翼板的连接处都有小型推进口，飞行时一起喷出细小的蓝白色火焰；装甲表面有细微的使用痕迹，让它看起来真实而有重量。\n黑色机甲：头盔两只尖角的表面有细密的划痕；深红色目镜像一道裂缝，时明时暗；装甲缝隙中的深红色光线随着动作一明一暗，像在呼吸；重剑的锯齿之间有暗红色的光在流动；翅膀刀片的边缘被打磨得极其锋利，反射着夕阳的金光；关节处的液压杆在每次挥剑时都会明显伸缩。\n\n【城市细节】\n城市是一座宏伟的现代都市：玻璃幕墙的摩天大楼高低错落，楼顶有停机坪和天线；宽阔的大道上停着空无一人的汽车，红绿灯还在闪烁；大河上横跨着几座钢结构大桥，桥上的路灯排成一条线；城市边缘是连绵的群山，在夕阳下呈现淡紫色的轮廓。整座城市安静、空旷，所有人都已提前撤离到远方，画面中看不到任何人。\n\n【结尾定格画面】\n最后一秒的画面要极具史诗感和海报感：画面下方是被尘土和金色光芒笼罩的城市，中央是正在缓缓升起的巨大圆顶云团，云团边缘被夕阳照成金红色；画面前景偏右，金色机甲展开两对翅膀悬停在空中，背对镜头，只有轮廓被金光勾勒，翅膀边缘的光刃仍在微微发亮，身边飘着细小的金色火花；天空从金黄过渡到深橙，最后一抹阳光从云团旁边射出，形成一道巨大的光柱。\n\n【一致性要求】\n整段30秒必须是同一个连续镜头，摄影机的运动轨迹连贯流畅，没有任何跳跃。两台机甲的外形、颜色、比例、装备在整段视频中保持完全一致，不会突然变形或换装。两台机甲始终是巨大的，城市和云层始终提供清晰的尺度参照。光线方向保持一致，太阳始终在同一侧。所有能量效果的颜色保持统一：金色属于金色机甲，深红色属于黑色机甲。\n\n【两台机甲的对抗关系】\n这是一场势均力敌、你来我往的宿命对决。金色机甲代表光明与速度，招式轻盈而精准，善于闪避和反击；黑色机甲代表力量与压迫，招式沉重而凶狠，善于正面硬碰和远程压制。前半段双方不分高下，攻守不断互换；中段黑色机甲用隐藏光链短暂占据上风；最后金色机甲抓住破绽，从太阳的方向发起闪电般的终极俯冲，一举分出胜负。整场对决让观众始终屏住呼吸，不知道下一秒谁会占上风。\n\n【场景】\n黄金时刻，一座现代化超大都市的上空。下方是密集的玻璃摩天大楼天际线，一座座高楼的玻璃幕墙反射着夕阳；城市中有宽阔的大道、几座横跨河面的大桥和一条蜿蜒的大河。整座城市已经提前完全清空，街道、桥梁和楼宇里没有任何人。天空中散布着层层叠叠的积云和薄雾，被低垂的夕阳染成金色和橙色；太阳挂在地平线上方不远处，在高楼之间闪耀，形成一道道金色光柱。高空有一层厚厚的云海，机甲可以穿过云层冲到云海之上。云海之上的天空干净通透，从地平线的金橙色渐变到头顶的淡青色，几缕高空卷云被夕阳照成粉金色；远处的地平线上还能看到连绵的山脉和一抹淡淡的海岸线，让整个世界显得辽阔无比。\n\n【画面与调色】\n好莱坞现代科幻大片风格，ARRI Alexa 65 大画幅摄影机配变形宽银幕镜头，IMAX级别的宏大画面。调色：黄金时刻浓郁的橙色和琥珀色高光，深青色和蓝绿色的暗部，经典的橙青对比，高对比度但暗部保留细节，高光柔和过渡。光线：强烈的逆光和装甲轮廓光，夕阳在金色装甲上形成耀眼的高光，在黑色装甲边缘勾出一圈细细的金边；穿过烟雾、云层和尘土的体积光；大气透视让远处的楼宇和机甲逐渐融入薄雾，营造巨大的体量感。镜头质感：水平的变形镜头光晕、椭圆形焦外光斑、轻微的边缘柔化和镜头呼吸、细腻的胶片颗粒、高光周围柔和的光晕。剪影摄影：很多时刻让两台机甲在耀眼的太阳、能量光芒和云层前呈现为纯黑色剪影，只有轮廓被金光勾勒。画面中最饱和、最醒目的颜色是金色能量与深红色能量的强烈对比。\n\n【色彩分级细节】\n高光：温暖的金色和琥珀色，带有柔和的胶片光晕，金色装甲和阳光是画面中最亮的部分。\n中间调：带一点暖橙色，云层和楼宇呈现层次丰富的金橙渐变。\n暗部：深青色和墨绿色，黑色机甲的暗面依然保留装甲细节，不会变成一片纯黑。\n饱和度：整体略微克制，只有金色能量、深红色能量和夕阳保持高饱和，形成强烈的视觉焦点。\n质感：模拟柯达2383电影胶片的色彩和颗粒，暗部有细腻的颗粒，高光边缘有淡淡的红色光晕。\n\n【节奏曲线】\n0–3秒：凝固与悬念，屏住呼吸；3–9秒：瞬间爆发，节奏最快的连续交锋；9–15秒：追逐与上升，速度感最强；15–2…"
+  },
+  {
+    "id": "g4-2126005657140641960",
+    "slug": "g4-2126005657140641960",
+    "title": "Interactive 3D architectural scene in browser",
+    "titleZh": "浏览器内运行的交互式3D建筑场景",
+    "categoryId": "3d-webgl",
+    "category": "3D & WebGL",
+    "modelTag": "Gemini 4 Neon Baseline",
+    "tags": [
+      "neon",
+      "3d-webgl"
+    ],
+    "author": "@0xLupenn",
+    "localPreview": "./assets/previews/g4-2126005657140641960.webp",
+    "videoUrl": "",
+    "prompt": "Autodesk charges $10,000 a year for a license and a team of 5 spends weeks rendering a single scene. Google's Gemini 4 Neon just replaced all of it with one prompt\n\nI gave it one image and said \"build it in 3D\" - it came back with a full interactive scene running in the browser, complete with wind physics, a day-to-night slider, X-ray interior, wireframe, exploded view across 7 layers and architectural elevations with exact dimensions in meters\n\n64 fireflies moving in real time, a waterfall with a 9-meter drop, lanterns that light up on click, sakura in full bloom and shoji screens that slide open. It even added wind chime audio and a live telemetry panel showing altitude, wind speed, time of day and bedrock type - things nobody asked for\n\nEverything orbits on mouse, switches between 6 camera angles and runs in the browser with zero lines of code\n\n45 seconds. Watch this video today. Autodesk, Blender, Unity - the entire 3D visualization industry just got a warning"
+  },
+  {
+    "id": "g4-2126032096959627757",
+    "slug": "g4-2126032096959627757",
+    "title": "Gemini 4 Neon vs Opus 5.5 Seaplane Scene",
+    "titleZh": "Gemini 4 Neon 与 Opus 水上飞机场景对比",
+    "categoryId": "games-interactive",
+    "category": "Games & Interactive",
+    "modelTag": "Gemini 4 Neon Baseline",
+    "tags": [
+      "neon",
+      "games-interactive"
+    ],
+    "author": "@0xchromium",
+    "localPreview": "./assets/previews/g4-2126032096959627757.webp",
+    "videoUrl": "",
+    "prompt": "GEMINI 4 NEON VS OPUS 5.5\n\nGemini 4 Neon is the middle tier model Google dropped last week, Opus 5.5 is the one most people still pay up for when the result matters\n\nsame prompt for both, a red seaplane coming in over an alpine lake with a waterfall in the back, and here's how it went:\n\n> Neon finished in 1 hour 31 minutes for $11.84\n> Opus needed 2 hours 45 minutes and $31.85\n\nwhat stands out here:\n\n> Neon came in almost 3x cheaper on the exact same task\n> it also wrapped up more than an hour earlier\n> Neon brings the plane right up close, Opus keeps it out on the water\n> Opus goes for the wide shot with mountain reflections across the lake\n> and Neon isn't even Google's top model, Carbon still sits above it\n\nis the Opus shot worth the extra $20 or did Neon take this one"
+  },
+  {
+    "id": "g4-2126251704807297338",
+    "slug": "g4-2126251704807297338",
+    "title": "Interactive magnetic singularity lab in Three.js",
+    "titleZh": "Three.js 交互式磁奇点实验室",
+    "categoryId": "3d-webgl",
+    "category": "3D & WebGL",
+    "modelTag": "Gemini 4 Neon Baseline",
+    "tags": [
+      "neon",
+      "3d-webgl"
+    ],
+    "author": "@sonuv_dev",
+    "localPreview": "./assets/previews/g4-2126251704807297338.webp",
+    "videoUrl": "",
+    "prompt": "I gave Gemini 4 Neon complete creative freedom with one instruction:\n\n\"Do whatever you like with Three.js and tools of your choice.\"\n\nIt built FERRO-08, an interactive magnetic singularity lab with 600 orbiting metallic droplets, 4 materials, 4 physics regimes and real-time audio-reactive shaders.\n\nAll inside a single HTML file.\n\nGiving AI creative freedom is becoming my favourite benchmark."
+  },
+  {
+    "id": "g4-2126033985226805250",
+    "slug": "g4-2126033985226805250",
+    "title": "Snow day bedroom scene comparison",
+    "titleZh": "雪天卧室怀旧场景模型对比",
+    "categoryId": "motion-svg",
+    "category": "SVG & Motion Graphics",
+    "modelTag": "Gemini 4 Neon Baseline",
+    "tags": [
+      "neon",
+      "motion-svg"
+    ],
+    "author": "@0xOrionVega",
+    "localPreview": "./assets/previews/g4-2126033985226805250.webp",
+    "videoUrl": "",
+    "prompt": "Opus 5.6 is finally a f*cking real candidate for Gemini 4 Neon. Nothing from Claude came close until now.\n\nSame prompt for both: my bedroom on a 2006 snow day.\n\nAnd they BOTH circled the date on the calendar. Gemini wrote \"NO SCHOOL!!\" under December 14. Opus wrote \"snow day!\" under January 12.\n\nBoth put the cat to sleep on the bed. Both put a platformer on the CRT. I got actual chills.\n\nThen they split:\n> Gemini spelled SNOW DAY in letters on the wall, put a frog on the TV and set the flip phone to 9:41\n> Opus hung wet mittens on the radiator and left sticky notes on the desk: \"call Miko!\", \"return DVDs\"\n\nTop or bottom, which room was yours?"
+  },
+  {
+    "id": "g4-2126290568418406844",
+    "slug": "g4-2126290568418406844",
     "title": "Generating high frame rate gameplay in GTA 6",
     "titleZh": "在 GTA 6 中生成高帧率游戏画面",
     "categoryId": "games-interactive",
-    "category": "Game",
+    "category": "Games & Interactive",
     "modelTag": "Gemini 4 Neon Baseline",
     "tags": [
-      "gemini-4-neon",
+      "neon",
       "games-interactive"
     ],
     "author": "@noisyb0y1",
-    "sourceUrl": "https://x.com/noisyb0y1/status/2126290568418406844",
-    "thumbnailUrl": "",
+    "localPreview": "./assets/previews/g4-2126290568418406844.webp",
     "videoUrl": "",
     "prompt": "f*ck yes this worked, i hooked Gemini 4 Neon up to GTA 6 and the game went to 240 fps\n\nthe console renders 30 frames, the agent builds the other 210 between them by reading motion vectors out of every frame\n\n3.8 ms per frame, which means it finishes drawing faster than the screen can refresh\n\nwater, reflections and draw distance stop collapsing on turns, because the agent holds detail exactly where the camera is looking\n\nall of it from one prompt, not a single line of code, while the Rockstar patch is still two years out\n\nprompt in the comments ↓"
   },
   {
-    "id": "g4argon-2110037859294159072",
-    "slug": "g4argon-2110037859294159072",
+    "id": "g4-2126321395160568002",
+    "slug": "g4-2126321395160568002",
+    "title": "Arcane-style canal undercity in Blender",
+    "titleZh": "Blender中奥术风格的运河地下城",
+    "categoryId": "3d-webgl",
+    "category": "3D & WebGL",
+    "modelTag": "Gemini 4 Neon Baseline",
+    "tags": [
+      "neon",
+      "3d-webgl"
+    ],
+    "author": "@Motion_Viz",
+    "localPreview": "./assets/previews/g4-2126321395160568002.webp",
+    "videoUrl": "",
+    "prompt": "Using Fable 5.2 & Gemini 4 Neon to Control Blender 5.3 EEVEE and Build an Arcane-Style Canal Undercity (Act II of 3)\n\n- PROMPT BELOW 🛑\n\nContinuation of Act I. The golden core falls off the sky citadel and drops into a rain-drenched brass canal canyon below.\nNight scenes in EEVEE are way harder than daylight because bad roughness and light settings instantly ruin the whole frame.\n\n【What I Learned】\n① Wet streets & dark water MUST be pure dielectric (Metallic = 0.0)\nWhenever I raised Metallic on dark wet cobblestones or canal water, EEVEE multiplied the reflections by the dark base color and turned the ground pitch black. Keeping `Metallic = 0.0` with `Coat Weight = 0.96-1.0`, `Coat Roughness = 0.008-0.025`, and `IOR = 1.92-2.02` turned the canal into a real liquid mirror reflecting the glowing tavern and steam barge.\n\n② Kill fake specular circles on wet floors with one light flag\nDefault Blender point and spot lights leave ugly circular white blobs across wet roads and water. Setting `specular_factor = 0.0` on every single point and spot light eliminated 100% of them while keeping real geometry and emissive window reflections crisp.\n\n③ Replace infinite World fog with a bounded local mist box\nPutting VolumeScatter on the World shader killed the midnight-blue sky slit between the tenements. Instead, I put a single wireframe box (`28m x 62m x 26m`) with `Density = 0.004` inside the canal canyon and set `volume_factor = 0.03` on point lights. Real atmospheric mist inside the street, crisp stormy blue sky overhead, zero glowing fog balls.\n\n④ Anchor overhead bridges solidly into side facades\nOn pass 1, the riveted copper pipe bridge abutments floated slightly in front of the tenements and a foreground street lamp blocked the tavern hero shot. Scaling the bridge span to embed cleanly into both tenement walls and checking a hero comparison still caught both before rendering a single animation frame.\n\n⑤ Add subtle life to static worlds\nAnimating the suspended rail-car gliding across the overhead pipe bridge and giving the moored brass steam barge a gentle water bob made the camera sweep feel alive instead of a frozen diorama.\n\nOverall build & cost for Act II (The Ember Canal)\nModel: Fable 5.2 & GEMINI 4 Neon (medium effort, 4 parallel builders + 1 assembler)\nReference generation: Codex GPT Image (23 PNGs, $0 extra API cost)\nMesh generation: 100% pure Blender Python (bpy). 0 paid 3D models.\nScene stats: 18 bespoke .blend assets (Ember Drop Tavern, Brass Steam Barge, Zaun tenements, clockwork foundry, apothecary, pipe bridges, rail-car, dock cranes, Abyssal Sluice Gate), 17,747 objects, 861,807 polygons, 24 scripts (10,627 LOC)\nHardware: Apple M5 MacBook (16GB), Blender 5.3 EEVEE\n\nThe full 3-world connected 4K film + Act III (The Sunken Sanctum) drops tomorrow at 10 PM IST.\n\nCopy-paste Prompt for the exact Blender 5.3 night/wet-reflection lighting rules is in the comment below ↓"
+  },
+  {
+    "id": "g4-2126591745131786427",
+    "slug": "g4-2126591745131786427",
+    "title": "A cinematic film comparison for a camera lens",
+    "titleZh": "不同模型制作相机镜头电影短片的对比",
+    "categoryId": "motion-svg",
+    "category": "SVG & Motion Graphics",
+    "modelTag": "Gemini 4 Neon Baseline",
+    "tags": [
+      "neon",
+      "motion-svg"
+    ],
+    "author": "@karankendre",
+    "localPreview": "./assets/previews/g4-2126591745131786427.webp",
+    "videoUrl": "",
+    "prompt": "I gave Gemini 4 Neon, Carbon and Hydrogen one prompt: make a cinematic film for a camera lens"
+  },
+  {
+    "id": "g4-2126383071322677400",
+    "slug": "g4-2126383071322677400",
+    "title": "Pre-merge check workflow for coding agents",
+    "titleZh": "AI编程智能体合并前检查流程演示",
+    "categoryId": "games-interactive",
+    "category": "Games & Interactive",
+    "modelTag": "Gemini 4 Neon Baseline",
+    "tags": [
+      "neon",
+      "games-interactive"
+    ],
+    "author": "@HarryTandy",
+    "localPreview": "./assets/previews/g4-2126383071322677400.webp",
+    "videoUrl": "",
+    "prompt": "Do this before you merge another AI-written PR\n\nGemini 4 Neon scored 12.8% on SWE-sweep in a bare mini-SWE run and 39.0% inside Google Antigravity\n\nThe article turns that jump into a 7-step pre-merge check:\n> ground every API call in current docs\n> approve the plan before files change\n> review test diffs before source diffs\n> use a Stop hook to send the agent back when tests are red\n\nReview the tests first: an agent can delete an assertion and still leave you with a green suite\n\nBefore merging, check the commands, outputs, and test diffs yourself\n\nFull demo attached. Prompts and setup are in the article"
+  },
+  {
+    "id": "g4-2126747785533780311",
+    "slug": "g4-2126747785533780311",
+    "title": "Procedural game spell effects in Three.js",
+    "titleZh": "Three.js中程序化生成的游戏技能法术特效",
+    "categoryId": "3d-webgl",
+    "category": "3D & WebGL",
+    "modelTag": "Gemini 4 Neon Baseline",
+    "tags": [
+      "neon",
+      "3d-webgl"
+    ],
+    "author": "@Vexo200",
+    "localPreview": "./assets/previews/g4-2126747785533780311.webp",
+    "videoUrl": "",
+    "prompt": "20 game spells in three.js, all pure code from Gemini 4 Neon.. and the method is now a free skill with 3,176 stars on github\n\nthe characters came from tripo. every spell around them is procedural meshes and glsl shaders, with particles only as accents\n\nhere's the workflow:\n\n- step 1: tripo + customuse: caster and enemy models, rigs and animations from mixamo\n- step 2: the prompt from the skill's readme, works in claude code, codex or antigravity: \"use threejs-aaa-vfx-builder to upgrade this game's spells, weapons, and impact effects with distinct 3d silhouettes, anticipation -> impact -> aftermath choreography, depth-softened particles, selective hdr bloom, and motion verification\"\n- step 3: every spell runs in 5 beats: buildup, telegraph, a 50-110 ms hold, the hit, cooling embers\n- step 4: no two spells share a shape. black hole, fire wall, chain cage, ice spikes, giant hands\n- step 5: budget: 45 extra draw calls on desktop, 20 on mobile, bloom only on the hottest cores\n\nwould you ship these in your game as is, or still pay a vfx artist?"
+  },
+  {
+    "id": "g4-2126374228475723924",
+    "slug": "g4-2126374228475723924",
+    "title": "Comparison of diving helmet models in Blender",
+    "titleZh": "Blender 中潜水头盔建模效果对比",
+    "categoryId": "motion-svg",
+    "category": "SVG & Motion Graphics",
+    "modelTag": "Gemini 4 Neon Baseline",
+    "tags": [
+      "neon",
+      "motion-svg"
+    ],
+    "author": "@0xRhinoX",
+    "localPreview": "./assets/previews/g4-2126374228475723924.webp",
+    "videoUrl": "",
+    "prompt": "Opus 5.6 sculpted a 1940s diving helmet in Blender. Gemini 4 Neon made a f*cking bath toy.\n\nSame reference. Same prompt. Same Blender.\n\nOpus kept the brass grilles, the glass ports, every bolt on the collar, even the little nameplate.\nNeon melted it into a yellow blob with two blue stickers.\n\nFull workflow, prompt and Blender setup in the article below"
+  },
+  {
+    "id": "g4-2126387773015810285",
+    "slug": "g4-2126387773015810285",
+    "title": "Comparison of 3D plague doctor mask models",
+    "titleZh": "3D瘟疫医生面具模型生成对比",
+    "categoryId": "3d-webgl",
+    "category": "3D & WebGL",
+    "modelTag": "Gemini 4 Neon Baseline",
+    "tags": [
+      "neon",
+      "3d-webgl"
+    ],
+    "author": "@0xOrionVega",
+    "localPreview": "./assets/previews/g4-2126387773015810285.webp",
+    "videoUrl": "",
+    "prompt": "gemini 4 neon was my favorite for 3D. opus 5.6 just f*cking embarrassed it\n\nsame plague doctor mask from 1650. same blender. both got the reference\n\nopus kept the brass goggles, every stitch on the beak, the rivets and the leather hood under the hat\n\ngemini made a bowling pin in a hat and painted the goggles on like a yellow marker\n\nwhich one would you put in your game?\n\nprompt and workflow placed below"
+  },
+  {
+    "id": "g4-2126772668603277458",
+    "slug": "g4-2126772668603277458",
+    "title": "A comparison of 3D helmet models",
+    "titleZh": "3D头盔模型的效果对比",
+    "categoryId": "3d-webgl",
+    "category": "3D & WebGL",
+    "modelTag": "Gemini 4 Neon Baseline",
+    "tags": [
+      "neon",
+      "3d-webgl"
+    ],
+    "author": "@0xOrionVega",
+    "localPreview": "./assets/previews/g4-2126772668603277458.webp",
+    "videoUrl": "",
+    "prompt": "gemini 4 neon was my favorite for 3D. opus 5.6 just f*cking DESTROYED it again\n\nsame greek corinthian helmet from 500 BC. same blender. both got the reference\n\nopus hammered the bronze, put green verdigris in the dents, cut the eye holes and the nose guard, and built the horsehair crest strand by strand\n\ngemini made a yellow blob with a flat orange fin and painted two eyebrows on it\n\nwhich one are you sending into battle?\n\nprompt in the replies"
+  },
+  {
+    "id": "g4-2110037859294159072",
+    "slug": "g4-2110037859294159072",
     "title": "Animated Personal Website",
     "titleZh": "Animated Personal Website",
     "categoryId": "games-interactive",
-    "category": "Interactive",
+    "category": "Games & Interactive",
     "modelTag": "Gemini 4 Argon Baseline",
     "tags": [
-      "gemini-4-argon",
+      "argon",
       "games-interactive"
     ],
     "author": "@LexnLin",
-    "sourceUrl": "https://x.com/LexnLin/status/2110037859294159072",
-    "thumbnailUrl": "",
+    "localPreview": "./assets/previews/g4-2110037859294159072.webp",
     "videoUrl": "",
     "prompt": "Create a clean website about yourself, it should be modern, avoid ai slop and use clean animation"
   },
   {
-    "id": "g4argon-2110048324325896220",
-    "slug": "g4argon-2110048324325896220",
-    "title": "Windows 98 Retro UI",
-    "titleZh": "Windows 98 Retro UI",
-    "categoryId": "games-interactive",
-    "category": "Interactive",
-    "modelTag": "Gemini 4 Argon Baseline",
+    "id": "g4-2126764014004793356",
+    "slug": "g4-2126764014004793356",
+    "title": "Pocket watch 3D model comparison in Blender",
+    "titleZh": "Blender中的复古怀表3D建模对比",
+    "categoryId": "3d-webgl",
+    "category": "3D & WebGL",
+    "modelTag": "Gemini 4 Neon Baseline",
     "tags": [
-      "gemini-4-argon",
-      "games-interactive"
+      "neon",
+      "3d-webgl"
     ],
-    "author": "@fanxing321",
-    "sourceUrl": "https://x.com/fanxing321/status/2110048324325896220",
-    "thumbnailUrl": "",
+    "author": "@0xRhinoX",
+    "localPreview": "./assets/previews/g4-2126764014004793356.webp",
     "videoUrl": "",
-    "prompt": "make me a windows 98 retro UI"
+    "prompt": "Opus 5.6 made a gold pocket watch from 1900. Gemini 4 Neon made a f*cking kitchen clock.\n\nRound 2 in Blender. Same reference, same prompt.\n\nOpus kept the Roman numerals, the blued steel hands, the tiny seconds dial and the engraved lines on the lid.\nNeon turned it into 12, 3, 6, 9 and two grey sticks.\n\nOpus 5.6 still isn't even out.\n\nFull workflow and prompt in the article below"
   },
   {
-    "id": "g4argon-2110053269162864842",
-    "slug": "g4argon-2110053269162864842",
-    "title": "Personal website",
-    "titleZh": "Personal website",
+    "id": "g4-2126781640240480562",
+    "slug": "g4-2126781640240480562",
+    "title": "Autonomous agent swarm building a working application",
+    "titleZh": "使用智能体集群自动构建完整应用程序",
     "categoryId": "games-interactive",
-    "category": "Interactive",
-    "modelTag": "Gemini 4 Argon Baseline",
+    "category": "Games & Interactive",
+    "modelTag": "Gemini 4 Neon Baseline",
     "tags": [
-      "gemini-4-argon",
+      "neon",
       "games-interactive"
     ],
-    "author": "@fanxing321",
-    "sourceUrl": "https://x.com/fanxing321/status/2110053269162864842",
-    "thumbnailUrl": "",
+    "author": "@defileo",
+    "localPreview": "./assets/previews/g4-2126781640240480562.webp",
     "videoUrl": "",
-    "prompt": "Create a clean website about yourself, it should be modern, avoid ai slop and use clean animation"
+    "prompt": "This should be f*cking illegal...\n\none /swarm prompt to gemini 4 neon, then i walked away for 18 minutes\n\nwhile i was gone:\n\n→ neon planned the whole build\n→ hydrogen workers wrote the frontend, backend and tests in parallel\n→ a verifier tried to break every change\n→ idle agents slept at 0 tokens\n\ncame back to a working app and a full report\n\nfull setup + exact prompt in the image ↓"
   },
   {
-    "id": "g4argon-2110094984837742931",
-    "slug": "g4argon-2110094984837742931",
-    "title": "Ant colony",
-    "titleZh": "Ant colony",
+    "id": "g4-2126744146434269381",
+    "slug": "g4-2126744146434269381",
+    "title": "A launch film rendered from code at sixty fps",
+    "titleZh": "用代码渲染的六十帧发布片",
     "categoryId": "games-interactive",
-    "category": "Interactive",
-    "modelTag": "Gemini 4 Argon Baseline",
+    "category": "Games & Interactive",
+    "modelTag": "Gemini 4 Neon Baseline",
     "tags": [
-      "gemini-4-argon",
+      "neon",
       "games-interactive"
     ],
-    "author": "@staskulesh",
-    "sourceUrl": "https://x.com/staskulesh/status/2110094984837742931",
-    "thumbnailUrl": "",
+    "author": "@shmidtqq",
+    "localPreview": "./assets/previews/g4-2126744146434269381.webp",
     "videoUrl": "",
-    "prompt": "Let's build an ultradetailed real life ant colony simulation with ability to speed up and control the sandbox env. ultracode ultrathink"
+    "prompt": "this f*cking gemini 4 neon prompt is actually insane\n\none message in the gemini app. 2 minutes later: 1,847 lines of code, a 60 fps launch film, the kind founders pay $500 for\n\nno editor. no stock. the film is the code: seek(t) draws every frame\n\n[the exact prompt is in the first reply]\n\n1/ open gemini, pick deeper analysis · 4 neon\n2/ paste the prompt, swap in your product, your look, one real number\n3/ save the answer as film.html, render it at 60 fps\n\nit needed 1 fix. one missing line. that was it\n\nthe plan is $19.99. one client is $500. that's 25 months of pro for one video\n\ngive this to your agent ↓"
+  },
+  {
+    "id": "g4-2110039909851685300",
+    "slug": "g4-2110039909851685300",
+    "title": "Millennium Falcon Main Hold in Blender",
+    "titleZh": "Millennium Falcon Main Hold in Blender",
+    "categoryId": "3d-webgl",
+    "category": "3D & WebGL",
+    "modelTag": "Gemini 4 Argon Baseline",
+    "tags": [
+      "argon",
+      "3d-webgl"
+    ],
+    "author": "@jackcheng",
+    "localPreview": "./assets/previews/g4-2110039909851685300.webp",
+    "videoUrl": "",
+    "prompt": "Create an accurate, hyper-realistic 3D model in Blender of the main hold of the Millennium Falcon as it appears in the original Star Wars trilogy."
+  },
+  {
+    "id": "g4-2110045963951956250",
+    "slug": "g4-2110045963951956250",
+    "title": "Fourier Epicycles — Mona Lisa",
+    "titleZh": "Fourier Epicycles — Mona Lisa",
+    "categoryId": "motion-svg",
+    "category": "SVG & Motion Graphics",
+    "modelTag": "Gemini 4 Argon Baseline",
+    "tags": [
+      "argon",
+      "motion-svg"
+    ],
+    "author": "@fofrAI",
+    "localPreview": "./assets/previews/g4-2110045963951956250.webp",
+    "videoUrl": "",
+    "prompt": "Make a slow-reveal Fourier epicycle video of [thing], make the video in the style of the attached reference image, add a cinematic soundtrack using Lyria 3.5 and sync the music."
+  },
+  {
+    "id": "g4-2110042135127109754",
+    "slug": "g4-2110042135127109754",
+    "title": "JavaScript Art of Argon",
+    "titleZh": "JavaScript Art of Argon",
+    "categoryId": "motion-svg",
+    "category": "SVG & Motion Graphics",
+    "modelTag": "Gemini 4 Argon Baseline",
+    "tags": [
+      "argon",
+      "motion-svg"
+    ],
+    "author": "@HarshithLucky3",
+    "localPreview": "./assets/previews/g4-2110042135127109754.webp",
+    "videoUrl": "",
+    "prompt": "java script art of Argon"
+  },
+  {
+    "id": "g4-2110045402544341180",
+    "slug": "g4-2110045402544341180",
+    "title": "Voxel Dragon Flying over a Temple",
+    "titleZh": "Voxel Dragon Flying over a Temple",
+    "categoryId": "3d-webgl",
+    "category": "3D & WebGL",
+    "modelTag": "Gemini 4 Argon Baseline",
+    "tags": [
+      "argon",
+      "3d-webgl"
+    ],
+    "author": "@HarshithLucky3",
+    "localPreview": "./assets/previews/g4-2110045402544341180.webp",
+    "videoUrl": "",
+    "prompt": "voxel art of dragon flying on temple"
+  },
+  {
+    "id": "g4-2110048102321365205",
+    "slug": "g4-2110048102321365205",
+    "title": "Voxel Mercedes AMG F1 Car",
+    "titleZh": "Voxel Mercedes AMG F1 Car",
+    "categoryId": "3d-webgl",
+    "category": "3D & WebGL",
+    "modelTag": "Gemini 4 Argon Baseline",
+    "tags": [
+      "argon",
+      "3d-webgl"
+    ],
+    "author": "@HarshithLucky3",
+    "localPreview": "./assets/previews/g4-2110048102321365205.webp",
+    "videoUrl": "",
+    "prompt": "voxel art of mercedes amg f1 car"
+  },
+  {
+    "id": "g4-2110048380412199047",
+    "slug": "g4-2110048380412199047",
+    "title": "SVG Pelican Cycling — Devin Test",
+    "titleZh": "SVG Pelican Cycling — Devin Test",
+    "categoryId": "motion-svg",
+    "category": "SVG & Motion Graphics",
+    "modelTag": "Gemini 4 Argon Baseline",
+    "tags": [
+      "argon",
+      "motion-svg"
+    ],
+    "author": "@LiuweijiaVip",
+    "localPreview": "./assets/previews/g4-2110048380412199047.webp",
+    "videoUrl": "",
+    "prompt": "创建一个 HTML，内容是 SVG 绘制一个鹈鹕骑自行车的 2D 动画，你不需要任何测试，不要有任何限制"
+  },
+  {
+    "id": "g4-2110049836204687857",
+    "slug": "g4-2110049836204687857",
+    "title": "3D Animation Principles Loop",
+    "titleZh": "3D Animation Principles Loop",
+    "categoryId": "3d-webgl",
+    "category": "3D & WebGL",
+    "modelTag": "Gemini 4 Argon Baseline",
+    "tags": [
+      "argon",
+      "3d-webgl"
+    ],
+    "author": "@fanxing321",
+    "localPreview": "./assets/previews/g4-2110049836204687857.webp",
+    "videoUrl": "",
+    "prompt": "Build a 3D animation-principles loop. One HTML file, three.js 0.160.0 via jsDelivr importmap, Geist Mono from Google Fonts. 1080x1080, 8 s at 60 fps (480 frames), frame 480 equals frame 0. window.renderAt(t) draws any frame from t alone; seeded random only.\n\nSet: a miniature studio. A floating white 12x6 slab on an F4F2EE backdrop. Its top is a timeline: 3 tracks of 0.25 frame cells (EFEEEA), a ruler with frame numbers, 5 keyframe diamonds 2 units apart on the middle track (white fill, 0F0F0F outline). Around it on stands: a key softbox, a rim strip light, a top spot on a boom.\nHero: the pixel Claude mascot as 0.1 voxels: D97757 body 14x10x8, two 3x2 arms, four 2x3 legs, 0F0F0F 2x3 eyes; roughness 0.45, clearcoat 0.3.\n\nLights, 0 to 1 s: key 3200 K with soft shadows at 0.1 s, rim 7500 K at 0.4 s, top spot 5000 K at 0.7 s. Each clicks on with a 3-frame flicker, and the mascot's eyes glance at it.\nHops, 1 to 5 s: 4 hops to diamonds 2 to 5, landing on frames 105, 165, 225 and 285. Each hop: 11-frame crouch (1.2x0.75), stretch 0.85x1.28 at takeoff, 25 frames of air, squash 1.25x0.7 on landing, spring back at damping 0.55; arms lag 4 frames, legs 6. Each landing lights its diamond FF6A2B, ripples the cells 0.08 high and throws 12 voxel sparks. An FF6A2B playhead carrying a point light moves at constant speed and crosses each diamond on its landing frame.\nFlip, 5 to 6.4 s: a dotted arc from diamond 5 back to diamond 1 draws in, then an 18-frame deep crouch and a 360° flip along the arc, 3.5 high, landing on frame 384 while the playhead rewinds under it.\nLabels, top left, Geist Mono 28 px: a checklist 01 ANTICIPATION, 02 SQUASH & STRETCH (& in D97757), 03 OVERLAPPING ACTION, 04 FOLLOW-THROUGH, 05 ARCS, in 8E8A83. Each row turns 0F0F0F and fills its FF6A2B diamond on its exact frame: 69 (first crouch), 140 (stretch), 200 (limbs trail), 285 (arms settle), 303 (arc draws).\nEnd: hold, blink at 7.2 s; on frame 468 the lights, diamonds and labels snap off.\nCamera: FOV 18, 30° elevation, ±10° orbit over 8 s, 25% push-in tracking the hops, 4% punch-in on the flip landing.\nPost: bloom on emissives, depth of field focused on the mascot, 2% grain, 10% vignette, dithered backdrop.\n\n1. The render is washed out and cramped. Grade so the lit front face reads D97757 and lit diamonds read FF6A2B; drop the fill so lights-off sits near 50% and each click is obvious; lower the key to 28 degrees from the front right and put the cool rim at the back left so it edges the side we see. Pull the wide shot back to 44 units so the whole floating slab and all three stands are in frame, add a soft shadow under the slab, and make sparks 0.075 to 0.12 and ruler numbers bigger.\n2. Frame check fixes. Keep every prop out of the label block: track the hops at 45% and hang the top spot at 5.8 on a boom from the back right corner, above the flip. Light each lit diamond with a soft glow from its face, move the playhead light to the front edge of the track and run its line under the diamonds. Start the dotted arc above the mascot's head, keep every tripod foot on the slab, and give the arms a bigger, slower settle (2.2 Hz, damping 0.22) so the follow-through reads.\n3. Turn the rim strip's panel toward the camera so its click reads.\n4. Make the top spot's click read too: narrow it to a 34 degree pool at 45 cd and give the lamp a glowing lens rim.\n\n# Sound prompt\nScore this 8 s loop, 480 frames at 60 fps. Synthesize everything in code with the Web Audio API, no samples, no downloads. 120 BPM, 4 bars, F major. Each hit lands 1 frame after its visual event.\nBed: pad voices A3 E4 (key light), C5 (top), G5 (rim), each following its light's flicker. Shaker 8ths from 45, kick and bass from 60, roots F D Bb F by bar; kick and shaker rest 330 to 420, bass holds C, then F at 384.\nClicks: lights 6, 24, 42, off 468.\nCrouches 69, 129, 189, 249, 312: creak, inhale riser.\nTakeoffs 80, 140, 200, 260, 330: upward swish.\nLandings 105, 165, 225, 285, 384: rubber squash pitched by the squash scale, spark tings, 384 biggest.\nLabel pings A5 C6 D6 F6 A6: 69, 140, 200, 285, 303.\nDot ticks 303 to 318, flip whoosh 330 to 384, blink blip 432.\n48 kHz stereo WAV, about -14 LUFS, peak -1 dBTP, seamless loop, mux into the MP4."
+  },
+  {
+    "id": "g4-2110074338846331065",
+    "slug": "g4-2110074338846331065",
+    "title": "Interface morph at 120 BPM",
+    "titleZh": "Interface morph at 120 BPM",
+    "categoryId": "3d-webgl",
+    "category": "3D & WebGL",
+    "modelTag": "Gemini 4 Argon Baseline",
+    "tags": [
+      "argon",
+      "3d-webgl"
+    ],
+    "author": "@Che0dan",
+    "localPreview": "./assets/previews/g4-2110074338846331065.webp",
+    "videoUrl": "",
+    "prompt": "Gemini 4 Argon한테 유명한 120 BPM UI 모핑 벤치마크 프롬프트 하나 던져주고,\n\n나머지는 그냥 \"하고 싶은 대로 해\"라고 했더니 나온 결과물 ㅋㅋ\n\n생각보다 꽤 잘 뽑아주네요."
+  },
+  {
+    "id": "g4-2110074371545223273",
+    "slug": "g4-2110074371545223273",
+    "title": "Trojan horse chess",
+    "titleZh": "Trojan horse chess",
+    "categoryId": "3d-webgl",
+    "category": "3D & WebGL",
+    "modelTag": "Gemini 4 Argon Baseline",
+    "tags": [
+      "argon",
+      "3d-webgl"
+    ],
+    "author": "@njmarko",
+    "localPreview": "./assets/previews/g4-2110074371545223273.webp",
+    "videoUrl": "",
+    "prompt": "seeing that chess set reminded me to try to build something with Gemini Argon. ♟️\n\nit's chess, but the knight is actually a trojan horse. 🐴\n\nsee what happens. 👀"
   }
 ]

@@ -13,18 +13,12 @@ function escHtml(s = '') {
     .replaceAll('"', '&quot;');
 }
 
-function slugifyId(s) {
-  return String(s).toLowerCase().replace(/[^a-z0-9-]+/g, '-').replace(/^-|-$/g, '');
-}
-
 function anchorId(s) {
   return String(s).toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
 }
 
-function excerpt(s = '', max = 140) {
-  const clean = String(s).replace(/\s+/g, ' ').trim();
-  if (clean.length <= max) return clean;
-  return clean.slice(0, max - 1).trimEnd() + '…';
+function isOwnedBeatApiMedia(url = '') {
+  return url.startsWith('https://media.beatapi.io/') || url.startsWith('https://cdn.beatapi.io/');
 }
 
 function renderVisualGrid(items, lang) {
@@ -33,20 +27,20 @@ function renderVisualGrid(items, lang) {
     const chunk = items.slice(i, i + 3);
     const tds = chunk.map((item) => {
       const title = lang === 'zh' ? (item.titleZh || item.title) : item.title;
-      const linkTarget = item.videoUrl || item.imageUrl || item.sourceUrl || `./prompts/${item.slug}.md`;
-      const imgTag = item.thumbnailUrl
-        ? `<a href="${escHtml(linkTarget)}"><img src="${escHtml(item.thumbnailUrl)}" alt="${escHtml(title)}" width="100%"></a><br>`
+      const preview = item.localPreview;
+      const ownedVideo = isOwnedBeatApiMedia(item.videoUrl || '') ? item.videoUrl : '';
+      const clickTarget = ownedVideo || `./prompts/${item.slug}.md`;
+      const imgTag = preview
+        ? `<a href="${escHtml(clickTarget)}"><img src="${escHtml(preview)}" alt="${escHtml(title)}" width="100%"></a><br>`
         : '';
-      const creatorLink = item.sourceUrl
-        ? `<a href="${escHtml(item.sourceUrl)}">${escHtml(item.author || 'Source')}</a>`
-        : escHtml(item.author || 'Curated');
+      const creditText = escHtml(item.author || 'Community Creator');
       const promptLink = `<a href="./prompts/${item.slug}.md">${lang === 'zh' ? '完整提示词' : 'Full prompt'}</a>`;
-      const mediaLink = item.videoUrl
-        ? ` · <a href="${escHtml(item.videoUrl)}">${lang === 'zh' ? '视频' : 'Video'}</a>`
+      const videoLink = ownedVideo
+        ? ` · <a href="${escHtml(ownedVideo)}">${lang === 'zh' ? '播放视频' : 'Video'}</a>`
         : '';
       const metaParts = [item.modelTag, item.duration, item.aspectRatio, ...(item.tags || []).slice(0, 2)].filter(Boolean);
       const metaLine = metaParts.length ? `<br><sub>${escHtml(metaParts.join(' · '))}</sub>` : '';
-      return `<td width="33%" valign="top">\n${imgTag}<a href="./prompts/${item.slug}.md"><strong>${escHtml(title)}</strong></a><br>\n${creatorLink} · ${promptLink}${mediaLink}${metaLine}\n</td>`;
+      return `<td width="33%" valign="top">\n${imgTag}<a href="./prompts/${item.slug}.md"><strong>${escHtml(title)}</strong></a><br>\n${creditText} · ${promptLink}${videoLink}${metaLine}\n</td>`;
     });
     while (tds.length < 3) tds.push('<td width="33%" valign="top"></td>');
     rows.push(`<tr>\n${tds.join('\n')}\n</tr>`);
@@ -54,49 +48,19 @@ function renderVisualGrid(items, lang) {
   return `<table>\n${rows.join('\n')}\n</table>`;
 }
 
-function renderTextCards(items, lang) {
-  return items.map((item, idx) => {
-    const title = lang === 'zh' ? (item.titleZh || item.title) : item.title;
-    const summary = lang === 'zh' ? (item.summaryZh || item.summary || '') : (item.summary || '');
-    const metaParts = [item.modelTag, ...(item.tags || [])].filter(Boolean).join(' · ');
-    const srcPart = item.sourceUrl
-      ? `[${item.author || 'Source'}](${item.sourceUrl})`
-      : (item.author || 'Curated Blueprint');
-    const lines = [
-      `### ${idx + 1}. [${title}](./prompts/${item.slug}.md)`,
-      '',
-    ];
-    if (summary) lines.push(summary, '');
-    lines.push(
-      '<details>',
-      `<summary><strong>${lang === 'zh' ? '查看提示词' : 'Prompt'}</strong> — ${escHtml(excerpt(item.prompt, 150))}</summary>`,
-      '',
-      '~~~~text',
-      item.prompt || (lang === 'zh' ? '原作者未公开完整提示词，请查看原始帖子。' : 'Full prompt was not published by the creator; see original post.'),
-      '~~~~',
-      '',
-      '</details>',
-      '',
-      `**${lang === 'zh' ? '模型基线' : 'Baseline'}:** ${metaParts || item.modelTag} · **${lang === 'zh' ? '来源' : 'Source'}:** ${srcPart} · [${lang === 'zh' ? '详情页' : 'Prompt file'}](./prompts/${item.slug}.md)`,
-      '',
-      '---',
-      '',
-    );
-    return lines.join('\n');
-  }).join('\n');
-}
-
 function buildPromptFile(item) {
-  const lines = [
-    `# ${item.title}`,
-    '',
-  ];
+  const ownedVideo = isOwnedBeatApiMedia(item.videoUrl || '') ? item.videoUrl : '';
+  const relPreview = item.localPreview ? `../${item.localPreview.replace(/^\.\//, '')}` : '';
+  const lines = [`# ${item.title}`, ''];
   if (item.titleZh && item.titleZh !== item.title) {
     lines.push(`> ${item.titleZh}`, '');
   }
-  if (item.thumbnailUrl) {
-    const linkTarget = item.videoUrl || item.imageUrl || item.sourceUrl || item.thumbnailUrl;
-    lines.push(`<a href="${linkTarget}"><img src="${item.thumbnailUrl}" alt="${escHtml(item.title)}" width="720" /></a>`, '');
+  if (relPreview) {
+    if (ownedVideo) {
+      lines.push(`<a href="${ownedVideo}"><img src="${relPreview}" alt="${escHtml(item.title)}" width="720" /></a>`, '');
+    } else {
+      lines.push(`<img src="${relPreview}" alt="${escHtml(item.title)}" width="720" />`, '');
+    }
   }
   lines.push('## Metadata', '');
   lines.push(`- **Collection:** ${config.name}`);
@@ -105,13 +69,11 @@ function buildPromptFile(item) {
   if (item.duration) lines.push(`- **Duration:** ${item.duration}`);
   if (item.aspectRatio) lines.push(`- **Aspect Ratio:** ${item.aspectRatio}`);
   if (item.tags?.length) lines.push(`- **Tags:** ${item.tags.join(', ')}`);
-  if (item.author) {
-    lines.push(`- **Creator:** ${item.sourceUrl ? `[${item.author}](${item.sourceUrl})` : item.author}`);
-  }
-  if (item.videoUrl) lines.push(`- **Video:** [Watch WebM](${item.videoUrl})`);
+  if (item.author) lines.push(`- **Creator Credit:** ${item.author}`);
+  if (ownedVideo) lines.push(`- **BeatAPI Video:** [Watch WebM](${ownedVideo})`);
   if (item.summary) lines.push('', '## Notes', '', item.summary);
-  lines.push('', '## Prompt', '', '~~~~text', item.prompt || 'Creator did not publish verbatim prompt; refer to the original source post.', '~~~~', '');
-  lines.push('---', '', `Curated by [BeatAPI](${config.primaryCtaUrl}) · [Back to gallery](../README.md)`, '');
+  lines.push('', '## Prompt', '', '~~~~text', item.prompt || 'Prompt excerpt archived from creator post.', '~~~~', '');
+  lines.push('---', '', `Curated & self-hosted by [BeatAPI](${config.primaryCtaUrl}) · [Back to gallery](../README.md)`, '');
   return lines.join('\n');
 }
 
@@ -120,7 +82,6 @@ function buildReadme(lang) {
   const c = isZh ? config.zh : config.en;
   const altLink = isZh ? '[English](./README.md) · **简体中文**' : '**English** · [简体中文](./README.zh-CN.md)';
 
-  // Group by category preserving config order
   const catOrder = config.categories.map((x) => x.id);
   const byCat = new Map(catOrder.map((id) => [id, []]));
   for (const item of cases) {
@@ -146,7 +107,7 @@ function buildReadme(lang) {
     '',
     c.tagline,
     '',
-    c.ctaLinks.map((l) => `**[${l.label}](${l.url})**`).join(' · '),
+    `**${cases.length} ${isZh ? '条自托管精选案例' : 'self-hosted visual cases'}** · ` + c.ctaLinks.map((l) => `**[${l.label}](${l.url})**`).join(' · '),
     '',
     `> **${c.statusBadge}**`,
     `> ${c.statusNote}`,
@@ -167,6 +128,7 @@ function buildReadme(lang) {
     `## ${isZh ? '目录' : 'Contents'}`,
     '',
     ...tocLines,
+    `- [${isZh ? '查看全部提示词索引表' : 'Browse full prompt table'}](./prompts/README.md) (${cases.length})`,
     `- [${isZh ? '如何使用提示词' : 'How to use these prompts'}](#${anchorId(isZh ? '如何使用提示词' : 'How to use these prompts')})`,
     `- [${isZh ? 'BeatAPI 预占位与常青开源矩阵' : 'More BeatAPI Prompt & Coding Galleries'}](#${anchorId(isZh ? 'BeatAPI 预占位与常青开源矩阵' : 'More BeatAPI Prompt & Coding Galleries')})`,
     `- [${isZh ? '版权与署名说明' : 'Credits & License'}](#${anchorId(isZh ? '版权与署名说明' : 'Credits & License')})`,
@@ -177,15 +139,7 @@ function buildReadme(lang) {
     const list = byCat.get(cat.id) || [];
     if (!list.length) continue;
     const label = isZh ? cat.zh : cat.en;
-    sections.push(`## ${label}`, '');
-    const visualItems = list.filter((x) => x.thumbnailUrl);
-    const textItems = list.filter((x) => !x.thumbnailUrl);
-    if (visualItems.length) {
-      sections.push(renderVisualGrid(visualItems, lang), '');
-    }
-    if (textItems.length) {
-      sections.push(renderTextCards(textItems, lang), '');
-    }
+    sections.push(`## ${label}`, '', renderVisualGrid(list, lang), '');
   }
 
   if (c.extraSection) {
@@ -199,12 +153,12 @@ function buildReadme(lang) {
     '',
     `## ${isZh ? 'BeatAPI 预占位与常青开源矩阵' : 'More BeatAPI Prompt & Coding Galleries'}`,
     '',
-    '- [Awesome Seedance 3.0 Prompts](https://github.com/BeatAPI/awesome-seedance-3-prompts) — Seedance 2.5 baseline → 3.0 video prompt tracker',
-    '- [Awesome Opus 5.6 Videos](https://github.com/BeatAPI/awesome-opus-5-6-videos) — Claude Opus 5.5 / Fable 5.2 creative coding baseline → 5.6',
-    '- [Awesome Nano Banana 3 Prompts](https://github.com/BeatAPI/awesome-nano-banana-3-prompts) — Nano Banana 2.1 / Pro baseline → Nano Banana 3 / Pro 2 (`paper-volcano`)',
-    '- [Awesome Midjourney V9 Prompts](https://github.com/BeatAPI/awesome-midjourney-v9-prompts) — Midjourney V8.2 prompt blueprints → V9 release tracker',
-    '- [Awesome Gemini 4 Krypton Videos](https://github.com/BeatAPI/awesome-gemini-4-krypton-videos) — Gemini 4 Neon / Argon creative coding baseline → Krypton',
-    '- [Awesome 3D Prompts (Evergreen)](https://github.com/BeatAPI/awesome-3d-prompts) — 300+ source-backed 3D prompts for Blender, Three.js & WebGL',
+    '- [Awesome Seedance 3.0 Prompts](https://github.com/BeatAPI/awesome-seedance-3-prompts) — 60 self-hosted Seedance 2.5 baseline → 3.0 video prompts',
+    '- [Awesome Opus 5.6 Videos](https://github.com/BeatAPI/awesome-opus-5-6-videos) — 60 self-hosted Claude Opus 5.5 / Fable 5.2 creative coding videos → 5.6',
+    '- [Awesome Nano Banana 3 Prompts](https://github.com/BeatAPI/awesome-nano-banana-3-prompts) — 60 self-hosted Nano Banana 2.1 / Pro baseline → Nano Banana 3 / Pro 2 (`paper-volcano`)',
+    '- [Awesome Midjourney V9 Prompts](https://github.com/BeatAPI/awesome-midjourney-v9-prompts) — 60 self-hosted Midjourney V8.x visual prompts → V9 release tracker',
+    '- [Awesome Gemini 4 Krypton Videos](https://github.com/BeatAPI/awesome-gemini-4-krypton-videos) — 54+ self-hosted Gemini 4 Neon / Argon creative coding demos → Krypton',
+    '- [Awesome 3D Prompts (Evergreen)](https://github.com/BeatAPI/awesome-3d-prompts) — 300+ self-hosted 3D prompts for Blender, Three.js & WebGL',
     '- [Awesome MiniMax H3 Prompts](https://github.com/BeatAPI/awesome-minimax-h3-prompts) — 550+ MiniMax H3 video generation prompts',
     '',
     `## ${isZh ? '版权与署名说明' : 'Credits & License'}`,
@@ -222,12 +176,11 @@ function buildPromptsIndex() {
     '',
     `Complete machine-readable catalog: [\`data/cases.json\`](../data/cases.json) · [Back to README](../README.md)`,
     '',
-    '| # | Title | Category | Model / Baseline | Source | File |',
+    '| # | Title | Category | Model / Baseline | Creator Credit | File |',
     '| --- | --- | --- | --- | --- | --- |',
   ];
   cases.forEach((item, i) => {
-    const src = item.sourceUrl ? `[${item.author || 'Link'}](${item.sourceUrl})` : (item.author || 'Curated');
-    lines.push(`| ${i + 1} | ${item.title.replaceAll('|', '\\|')} | ${item.category} | ${item.modelTag} | ${src} | [Prompt](./${item.slug}.md) |`);
+    lines.push(`| ${i + 1} | ${item.title.replaceAll('|', '\\|')} | ${item.category} | ${item.modelTag} | ${item.author || 'Creator'} | [Prompt](./${item.slug}.md) |`);
   });
   lines.push('');
   return lines.join('\n');
@@ -237,11 +190,10 @@ await rm(promptsDir, { recursive: true, force: true });
 await mkdir(promptsDir, { recursive: true });
 
 for (const item of cases) {
-  item.slug = item.slug || slugifyId(item.id || item.title);
   await writeFile(new URL(`${item.slug}.md`, promptsDir), buildPromptFile(item), 'utf8');
 }
 await writeFile(new URL('README.md', promptsDir), buildPromptsIndex(), 'utf8');
 await writeFile(new URL('README.md', root), buildReadme('en'), 'utf8');
 await writeFile(new URL('README.zh-CN.md', root), buildReadme('zh'), 'utf8');
 
-console.log(`Built ${config.repoName}: ${cases.length} cases -> README.md, README.zh-CN.md, prompts/`);
+console.log(`Built ${config.repoName}: ${cases.length} self-hosted visual cases`);
