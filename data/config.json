@@ -2,6 +2,8 @@
   "repoName": "awesome-gemini-4-krypton-videos",
   "name": "Awesome Gemini 4 Krypton Videos",
   "primaryCtaUrl": "https://beatapi.io/gemini-4-neon-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-gemini-4-krypton-videos",
+  "primaryCtaUrlZh": "https://beatapi.io/zh/gemini-4-neon-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-gemini-4-krypton-videos",
+  "heroMediaUrl": "./assets/readme-hero.webp",
   "categories": [
     {
       "id": "motion-svg",
@@ -21,25 +23,35 @@
   ],
   "en": {
     "title": "Awesome Gemini 4 Krypton Videos",
-    "tagline": "Curated **Gemini 4 Krypton** (`krypton-a`) creative coding videos, 3D WebGL worlds, SVG animations, and interactive demos — starting with verified **Gemini 4 Neon & Argon** baselines by [BeatAPI](https://beatapi.io).",
+    "tagline": "Curated **Gemini 4 Krypton** (`krypton-a`) creative coding videos, 3D WebGL worlds, SVG animations, and interactive demos — starting with verified **Gemini 4 Neon & Argon** baselines hosted by [BeatAPI](https://beatapi.io/gemini-4-neon-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-gemini-4-krypton-videos).",
     "statusBadge": "Pre-Release Tracker · Blind-Test Codename `krypton-a` · Gemini 4 Neon / Argon Baselines Ready",
-    "statusNote": "**Transparency note:** Google has shipped Gemini 4 Argon, Hydrogen, Carbon, and Neon (Nov 2026), while `krypton-a` stems from blind-test traces showing deep 3D/SVG coding & >22k thinking-token runs. All visual cards below are **BeatAPI self-hosted Gemini 4 Neon & Argon baselines** (with zero external links) ready for Day-1 testing.",
+    "statusNote": "**Transparency note:** Google has shipped Gemini 4 Argon, Hydrogen, Carbon, and Neon (Nov 2026), while `krypton-a` stems from blind-test traces showing deep 3D/SVG coding & >22k thinking-token runs. All visual cards above are **BeatAPI self-hosted Gemini 4 Neon & Argon baselines** ready for Day-1 testing.",
     "ctaLinks": [
       {
-        "label": "Gemini 4 Neon API on BeatAPI",
-        "url": "https://beatapi.io/gemini-4-neon-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-gemini-4-krypton-videos"
+        "label": "Gemini 4 Neon API",
+        "url": "https://beatapi.io/gemini-4-neon-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-gemini-4-krypton-videos",
+        "bold": true
       },
       {
-        "label": "Gemini 4 Carbon API",
-        "url": "https://beatapi.io/gemini-4-carbon-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-gemini-4-krypton-videos"
+        "label": "BeatAPI Gallery",
+        "url": "https://beatapi.io/gallery?utm_source=github&utm_medium=readme&utm_campaign=awesome-gemini-4-krypton-videos",
+        "bold": true
       },
       {
-        "label": "Full JSON Catalog",
+        "label": "Pricing",
+        "url": "https://beatapi.io/pricing?utm_source=github&utm_medium=readme&utm_campaign=awesome-gemini-4-krypton-videos"
+      },
+      {
+        "label": "API Docs",
+        "url": "https://docs.beatapi.io/quick-guide?utm_source=github&utm_medium=readme&utm_campaign=awesome-gemini-4-krypton-videos"
+      },
+      {
+        "label": "All Prompts",
+        "url": "./prompts/README.md"
+      },
+      {
+        "label": "JSON Catalog",
         "url": "./data/cases.json"
-      },
-      {
-        "label": "Submit a Krypton Case",
-        "url": "https://github.com/BeatAPI/awesome-gemini-4-krypton-videos/issues/new?template=prompt.yml"
       }
     ],
     "trackerTable": {
@@ -68,33 +80,43 @@
       ]
     },
     "howToUse": [
-      "Open any prompt below and copy the exact instruction shared by the creator on X.",
+      "Open any prompt above and copy the exact instruction shared by the creator on X.",
       "Run it today on [Gemini 4 Neon](https://beatapi.io/gemini-4-neon-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-gemini-4-krypton-videos) or [Gemini 4 Carbon](https://beatapi.io/gemini-4-carbon-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-gemini-4-krypton-videos) via BeatAPI.",
       "Save the rendered HTML/Three.js/SVG artifact as a baseline so you can compare it directly when Google launches the next Gemini 4 flagship."
     ],
-    "credits": "All preview thumbnails are self-hosted inside this repository with creator handle attribution and zero third-party links. See [LICENSE.md](./LICENSE.md)."
+    "credits": "All preview thumbnails are self-hosted by BeatAPI with creator handle attribution and zero third-party links. See [LICENSE.md](./LICENSE.md)."
   },
   "zh": {
     "title": "Awesome Gemini 4 Krypton Videos（中文版）",
-    "tagline": "由 [BeatAPI](https://beatapi.io) 维护的 **Gemini 4 Krypton**（盲测代号 `krypton-a`）创意编程视频、3D WebGL、SVG 动效与交互演示追踪库——当前先收录 **Gemini 4 Neon 与 Argon** 核验基线。",
+    "tagline": "由 [BeatAPI](https://beatapi.io/zh/gemini-4-neon-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-gemini-4-krypton-videos) 维护的 **Gemini 4 Krypton**（盲测代号 `krypton-a`）创意编程视频、3D WebGL、SVG 动效与交互演示追踪库——当前先收录 **Gemini 4 Neon 与 Argon** 核验基线。",
     "statusBadge": "预发布追踪中 · 盲测代号 `krypton-a` · Gemini 4 Neon / Argon 基线已就绪",
-    "statusNote": "**透明说明：** Google 目前正式发布的 Gemini 4 系列为 Argon、Hydrogen、Carbon 与 Neon，`krypton-a` 来自社区盲测轨迹。下方全部可视化卡片均已由 BeatAPI 下载并自托管在本仓库内（无外部链接），并如实标注为 **Gemini 4 Neon / Argon 基线**。",
+    "statusNote": "**透明说明：** Google 目前正式发布的 Gemini 4 系列为 Argon、Hydrogen、Carbon 与 Neon，`krypton-a` 来自社区盲测轨迹。上方全部可视化卡片均已由 BeatAPI 归档托管，并如实标注为 **Gemini 4 Neon / Argon 基线**。",
     "ctaLinks": [
       {
-        "label": "BeatAPI Gemini 4 Neon API",
-        "url": "https://beatapi.io/zh/gemini-4-neon-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-gemini-4-krypton-videos"
+        "label": "Gemini 4 Neon API",
+        "url": "https://beatapi.io/zh/gemini-4-neon-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-gemini-4-krypton-videos",
+        "bold": true
       },
       {
-        "label": "BeatAPI Gemini 4 Carbon API",
-        "url": "https://beatapi.io/zh/gemini-4-carbon-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-gemini-4-krypton-videos"
+        "label": "BeatAPI 在线画廊",
+        "url": "https://beatapi.io/zh/gallery?utm_source=github&utm_medium=readme&utm_campaign=awesome-gemini-4-krypton-videos",
+        "bold": true
+      },
+      {
+        "label": "实时定价",
+        "url": "https://beatapi.io/zh/pricing?utm_source=github&utm_medium=readme&utm_campaign=awesome-gemini-4-krypton-videos"
+      },
+      {
+        "label": "API 文档",
+        "url": "https://docs.beatapi.io/quick-guide?utm_source=github&utm_medium=readme&utm_campaign=awesome-gemini-4-krypton-videos"
+      },
+      {
+        "label": "全部提示词",
+        "url": "./prompts/README.md"
       },
       {
         "label": "JSON 数据源",
         "url": "./data/cases.json"
-      },
-      {
-        "label": "投稿 Krypton 案例",
-        "url": "https://github.com/BeatAPI/awesome-gemini-4-krypton-videos/issues/new?template=prompt.yml"
       }
     ],
     "trackerTable": {
@@ -123,11 +145,10 @@
       ]
     },
     "howToUse": [
-      "展开下方任意条目复制创作者在 X 上公开的原始指令。",
+      "打开上方任意案例复制创作者在 X 上公开的原始指令。",
       "现在即可通过 [BeatAPI Gemini 4 Neon](https://beatapi.io/zh/gemini-4-neon-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-gemini-4-krypton-videos) 或 [Carbon API](https://beatapi.io/zh/gemini-4-carbon-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-gemini-4-krypton-videos) 跑出基线 HTML / Three.js / SVG 作品。",
       "Google 官宣新一代 Gemini 4 旗舰当天，我们将第一时间补齐实测对比案例。"
     ],
-    "credits": "全部预览图均自托管在本仓库内并保留原作者署名，不含任何第三方链接。详见 [LICENSE.md](./LICENSE.md)。"
-  },
-  "heroMediaUrl": "https://media.beatapi.io/showcase/awesome-gemini-4-krypton-videos/readme-hero.webp"
+    "credits": "全部预览图均由 BeatAPI 归档托管并保留原作者署名，不含任何第三方链接。详见 [LICENSE.md](./LICENSE.md)。"
+  }
 }

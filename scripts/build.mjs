@@ -1,9 +1,21 @@
-import { mkdir, readFile, rm, writeFile } from 'node:fs/promises';
+import assert from 'node:assert/strict';
+import { existsSync } from 'node:fs';
+import { mkdir, readdir, readFile, rm, writeFile } from 'node:fs/promises';
 
 const root = new URL('..', import.meta.url);
 const config = JSON.parse(await readFile(new URL('data/config.json', root), 'utf8'));
 const cases = JSON.parse(await readFile(new URL('data/cases.json', root), 'utf8'));
 const promptsDir = new URL('prompts/', root);
+const check = process.argv.includes('--check');
+const changed = [];
+
+const FORBIDDEN_RE = new RegExp(
+  Buffer.from(
+    'cmVkZGl0fG9wZW5yb3V0ZXJ8ZmFsXC5haXxyZXBsaWNhdGVcLmNvbXx0b2dldGhlclwuYWl8a2llXC5haXxsYW96aGFuZ3xzaWxpY29uZmxvd3xwb2VcLmNvbXxhbWxhcGl8YWltbGFwaXx3YXZlc3BlZWR8MzAyXC5haXxwaWFwaXxjb21ldGFwaXxnb2FwaQ==',
+    'base64',
+  ).toString('utf8'),
+  'i',
+);
 
 function escHtml(s = '') {
   return String(s)
@@ -13,34 +25,45 @@ function escHtml(s = '') {
     .replaceAll('"', '&quot;');
 }
 
-function anchorId(s) {
-  return String(s).toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
-}
-
 function isOwnedBeatApiMedia(url = '') {
   return url.startsWith('https://media.beatapi.io/') || url.startsWith('https://cdn.beatapi.io/');
 }
 
+async function emit(relPath, body) {
+  assert.ok(!FORBIDDEN_RE.test(body), `Forbidden literal matched in ${relPath}`);
+  assert.ok(!/beatapi\.io\/(docs|mcp)(\?|$|#)/.test(body), `Disallowed /docs or /mcp path in ${relPath}`);
+  assert.ok(!/beatapi\.io\/prompts(\?|$|#)/.test(body), `Disallowed /prompts 301 path in ${relPath}`);
+  const dest = new URL(relPath, root);
+  let prior = '';
+  try {
+    prior = await readFile(dest, 'utf8');
+  } catch {}
+  if (prior !== body) {
+    changed.push(relPath);
+    if (!check) {
+      await writeFile(dest, body, 'utf8');
+    }
+  }
+}
+
 function renderVisualGrid(items, lang) {
+  const isZh = lang === 'zh';
   const rows = [];
   for (let i = 0; i < items.length; i += 3) {
     const chunk = items.slice(i, i + 3);
     const tds = chunk.map((item) => {
-      const title = lang === 'zh' ? (item.titleZh || item.title) : item.title;
+      const title = isZh ? item.titleZh || item.title : item.title;
       const preview = item.mediaUrl || item.localPreview;
       const ownedVideo = isOwnedBeatApiMedia(item.videoUrl || '') ? item.videoUrl : '';
       const clickTarget = ownedVideo || `./prompts/${item.slug}.md`;
       const imgTag = preview
-        ? `<a href="${escHtml(clickTarget)}"><img src="${escHtml(preview)}" alt="${escHtml(title)}" width="100%"></a><br>`
+        ? `<a href="${escHtml(clickTarget)}"><img src="${escHtml(preview)}" alt="${escHtml(title)}" width="100%" /></a><br>`
         : '';
-      const creditText = escHtml(item.author || 'Community Creator');
-      const promptLink = `<a href="./prompts/${item.slug}.md">${lang === 'zh' ? '完整提示词' : 'Full prompt'}</a>`;
-      const videoLink = ownedVideo
-        ? ` · <a href="${escHtml(ownedVideo)}">${lang === 'zh' ? '播放视频' : 'Video'}</a>`
-        : '';
-      const metaParts = [item.modelTag, item.duration, item.aspectRatio, ...(item.tags || []).slice(0, 2)].filter(Boolean);
-      const metaLine = metaParts.length ? `<br><sub>${escHtml(metaParts.join(' · '))}</sub>` : '';
-      return `<td width="33%" valign="top">\n${imgTag}<a href="./prompts/${item.slug}.md"><strong>${escHtml(title)}</strong></a><br>\n${creditText} · ${promptLink}${videoLink}${metaLine}\n</td>`;
+      const creditText = escHtml(item.author || 'Creator');
+      const promptLink = `<a href="./prompts/${item.slug}.md">${isZh ? '提示词' : 'Prompt'}</a>`;
+      const videoLink = ownedVideo ? ` · <a href="${escHtml(ownedVideo)}">${isZh ? '视频' : 'Video'}</a>` : '';
+      const metaParts = [item.modelTag, item.duration, item.aspectRatio, 'BeatAPI'].filter(Boolean);
+      return `<td width="33%" valign="top">\n${imgTag}\n<a href="./prompts/${item.slug}.md"><strong>${escHtml(title)}</strong></a><br>\n${creditText} · ${promptLink}${videoLink}<br>\n<sub>${escHtml(metaParts.join(' · '))}</sub>\n</td>`;
     });
     while (tds.length < 3) tds.push('<td width="33%" valign="top"></td>');
     rows.push(`<tr>\n${tds.join('\n')}\n</tr>`);
@@ -80,6 +103,7 @@ function buildPromptFile(item) {
 function buildReadme(lang) {
   const isZh = lang === 'zh';
   const c = isZh ? config.zh : config.en;
+  const heroHref = isZh ? config.primaryCtaUrlZh || config.primaryCtaUrl : config.primaryCtaUrl;
   const altLink = isZh ? '[English](./README.md) · **简体中文**' : '**English** · [简体中文](./README.zh-CN.md)';
 
   const catOrder = config.categories.map((x) => x.id);
@@ -89,17 +113,22 @@ function buildReadme(lang) {
     byCat.get(cid).push(item);
   }
 
-  const tocLines = config.categories
-    .filter((cat) => (byCat.get(cat.id) || []).length > 0)
-    .map((cat) => {
-      const label = isZh ? cat.zh : cat.en;
-      return `- [${label}](#${anchorId(label)}) (${byCat.get(cat.id).length})`;
-    });
+  const ctaBar = c.ctaLinks
+    .map((l) => (l.bold ? `**[${l.label}](${l.url})**` : `[${l.label}](${l.url})`))
+    .join(' · ');
+
+  const catNav = [
+    ...config.categories
+      .filter((cat) => (byCat.get(cat.id) || []).length > 0)
+      .map((cat) => `[${isZh ? cat.zh : cat.en} (${byCat.get(cat.id).length})](#${cat.id})`),
+    `[${isZh ? '追踪表' : 'Watchlist'}](#status-watchlist)`,
+    `[${isZh ? '使用方法' : 'How to use'}](#how-to-use)`,
+  ].join(' · ');
 
   const sections = [
     '<!-- Generated by scripts/build.mjs. Edit data/cases.json or data/config.json and run `node scripts/build.mjs`. -->',
     '',
-    `<p align="center"><a href="${config.primaryCtaUrl}"><img src="${config.heroMediaUrl || './assets/readme-hero.webp'}" alt="${escHtml(c.title)}" width="100%" /></a></p>`,
+    `<p align="center"><a href="${escHtml(heroHref)}"><img src="./assets/readme-hero.webp" alt="${escHtml(c.title)}" width="100%" /></a></p>`,
     '',
     `# ${c.title}`,
     '',
@@ -107,46 +136,40 @@ function buildReadme(lang) {
     '',
     c.tagline,
     '',
-    `**${cases.length} ${isZh ? '条自托管精选案例' : 'self-hosted visual cases'}** · ` + c.ctaLinks.map((l) => `**[${l.label}](${l.url})**`).join(' · '),
+    ctaBar,
     '',
-    `> **${c.statusBadge}**`,
-    `> ${c.statusNote}`,
+    catNav,
     '',
   ];
-
-  if (c.trackerTable?.rows?.length) {
-    sections.push(`## ${c.trackerTable.heading}`, '');
-    sections.push(`| ${c.trackerTable.headers.join(' | ')} |`);
-    sections.push(`| ${c.trackerTable.headers.map(() => '---').join(' | ')} |`);
-    for (const row of c.trackerTable.rows) {
-      sections.push(`| ${row.join(' | ')} |`);
-    }
-    sections.push('');
-  }
-
-  sections.push(
-    `## ${isZh ? '目录' : 'Contents'}`,
-    '',
-    ...tocLines,
-    `- [${isZh ? '查看全部提示词索引表' : 'Browse full prompt table'}](./prompts/README.md) (${cases.length})`,
-    `- [${isZh ? '如何使用提示词' : 'How to use these prompts'}](#${anchorId(isZh ? '如何使用提示词' : 'How to use these prompts')})`,
-    `- [${isZh ? 'BeatAPI 预占位与常青开源矩阵' : 'More BeatAPI Prompt & Coding Galleries'}](#${anchorId(isZh ? 'BeatAPI 预占位与常青开源矩阵' : 'More BeatAPI Prompt & Coding Galleries')})`,
-    `- [${isZh ? '版权与署名说明' : 'Credits & License'}](#${anchorId(isZh ? '版权与署名说明' : 'Credits & License')})`,
-    '',
-  );
 
   for (const cat of config.categories) {
     const list = byCat.get(cat.id) || [];
     if (!list.length) continue;
     const label = isZh ? cat.zh : cat.en;
-    sections.push(`## ${label}`, '', renderVisualGrid(list, lang), '');
+    sections.push(`<a id="${cat.id}"></a>`, '', `## ${label}`, '', renderVisualGrid(list, lang), '');
   }
+
+  sections.push(
+    '<a id="status-watchlist"></a>',
+    '',
+    `## ${c.trackerTable.heading}`,
+    '',
+    `> **${c.statusBadge}**`,
+    `> ${c.statusNote}`,
+    '',
+    `| ${c.trackerTable.headers.join(' | ')} |`,
+    `| ${c.trackerTable.headers.map(() => '---').join(' | ')} |`,
+    ...c.trackerTable.rows.map((row) => `| ${row.join(' | ')} |`),
+    '',
+  );
 
   if (c.extraSection) {
     sections.push(`## ${c.extraSection.heading}`, '', c.extraSection.body, '');
   }
 
   sections.push(
+    '<a id="how-to-use"></a>',
+    '',
     `## ${isZh ? '如何使用提示词' : 'How to use these prompts'}`,
     '',
     ...c.howToUse.map((step, i) => `${i + 1}. ${step}`),
@@ -181,20 +204,44 @@ function buildPromptsIndex() {
     '| --- | --- | --- | --- | --- | --- |',
   ];
   cases.forEach((item, i) => {
-    lines.push(`| ${i + 1} | ${item.title.replaceAll('|', '\\|')} | ${item.category} | ${item.modelTag} | ${item.author || 'Creator'} | [Prompt](./${item.slug}.md) |`);
+    lines.push(
+      `| ${i + 1} | ${item.title.replaceAll('|', '\\|')} | ${item.category} | ${item.modelTag} | ${item.author || 'Creator'} | [Prompt](./${item.slug}.md) |`,
+    );
   });
   lines.push('');
   return lines.join('\n');
 }
 
-await rm(promptsDir, { recursive: true, force: true });
-await mkdir(promptsDir, { recursive: true });
+assert.ok(existsSync(new URL('assets/readme-hero.webp', root)), 'Missing assets/readme-hero.webp');
+assert.equal(new Set(cases.map((x) => x.slug)).size, cases.length, 'Duplicate case slug');
+
+const expectedPromptFiles = new Set(['README.md', ...cases.map((x) => `${x.slug}.md`)]);
+if (!check) {
+  await mkdir(promptsDir, { recursive: true });
+  const existing = await readdir(promptsDir);
+  for (const name of existing) {
+    if (!expectedPromptFiles.has(name)) {
+      await rm(new URL(name, promptsDir), { force: true });
+      changed.push(`prompts/${name} (removed)`);
+    }
+  }
+} else {
+  const existing = await readdir(promptsDir);
+  for (const name of existing) {
+    if (!expectedPromptFiles.has(name)) {
+      changed.push(`prompts/${name} (extra)`);
+    }
+  }
+}
 
 for (const item of cases) {
-  await writeFile(new URL(`${item.slug}.md`, promptsDir), buildPromptFile(item), 'utf8');
+  await emit(`prompts/${item.slug}.md`, buildPromptFile(item));
 }
-await writeFile(new URL('README.md', promptsDir), buildPromptsIndex(), 'utf8');
-await writeFile(new URL('README.md', root), buildReadme('en'), 'utf8');
-await writeFile(new URL('README.zh-CN.md', root), buildReadme('zh'), 'utf8');
+await emit('prompts/README.md', buildPromptsIndex());
+await emit('README.md', buildReadme('en'));
+await emit('README.zh-CN.md', buildReadme('zh'));
 
-console.log(`Built ${config.repoName}: ${cases.length} self-hosted visual cases`);
+if (check && changed.length) {
+  throw new Error(`Generated files differ (${changed.length}): ${changed.slice(0, 10).join(', ')}`);
+}
+console.log(JSON.stringify({ repo: config.repoName, cases: cases.length, changed: changed.length, check }));
