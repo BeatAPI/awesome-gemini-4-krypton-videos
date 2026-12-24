@@ -8,7 +8,7 @@
 
 由 [BeatAPI](https://beatapi.io/zh/gemini-4-neon-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-gemini-4-krypton-videos) 维护的 **Gemini 4 Krypton**（盲测代号 `krypton-a`）创意编程视频、3D WebGL、SVG 动效与交互演示追踪库——当前先收录 **Gemini 4 Neon 与 Argon** 核验基线。
 
-**[Gemini 4 Neon API](https://beatapi.io/zh/gemini-4-neon-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-gemini-4-krypton-videos)** · **[BeatAPI 在线画廊](https://beatapi.io/zh/gallery?utm_source=github&utm_medium=readme&utm_campaign=awesome-gemini-4-krypton-videos)** · [实时定价](https://beatapi.io/zh/pricing?utm_source=github&utm_medium=readme&utm_campaign=awesome-gemini-4-krypton-videos) · [API 文档](https://docs.beatapi.io/quick-guide?utm_source=github&utm_medium=readme&utm_campaign=awesome-gemini-4-krypton-videos) · [全部提示词](./prompts/README.md) · [JSON 数据源](./data/cases.json)
+**[Gemini 4 Neon API](https://beatapi.io/zh/gemini-4-neon-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-gemini-4-krypton-videos)** · **[BeatAPI 在线画廊](https://beatapi.io/zh/gallery?utm_source=github&utm_medium=readme&utm_campaign=awesome-gemini-4-krypton-videos)** · [实时定价](https://beatapi.io/zh/pricing?utm_source=github&utm_medium=readme&utm_campaign=awesome-gemini-4-krypton-videos) · [API 文档](https://beatapi.io/docs/quick-guide?utm_source=github&utm_medium=readme&utm_campaign=awesome-gemini-4-krypton-videos) · [全部提示词](./prompts/README.md) · [JSON 数据源](./data/cases.json)
 
 [SVG、Canvas 与代码动效（基线） (14)](#motion-svg) · [3D、体素与 WebGL 场景（基线） (27)](#3d-webgl) · [小游戏、物理仿真与交互界面（基线） (13)](#games-interactive) · [追踪表](#status-watchlist) · [使用方法](#how-to-use)
 
